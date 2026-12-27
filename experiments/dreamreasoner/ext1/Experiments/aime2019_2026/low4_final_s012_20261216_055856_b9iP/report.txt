@@ -1,0 +1,63 @@
+SHA256 faeabe02b36e2ba19620325540cfcd1d173ed3b139d72faf62b3ce00cfadcbd9
+Verified 712 runs | 89 IDs | pilot 62 excluded
+
+======================================================================
+qumix_k4v4
+======================================================================
+Low/R0/R1/R2 [53, 53, 51, 50]
+Low 59.55% | mean Random 57.68%
+
+Low vs Random by ID
+delta +1.00 [2013, 2022]
+delta +0.67 [64, 77, 89, 2024, 2047]
+delta +0.33 [68, 70, 75, 82, 2016, 2031, 2045, 2048, 2060]
+delta -0.33 [61, 2006, 2011, 2014, 2052, 2058]
+delta -0.67 [78, 80, 2008, 2057]
+delta -1.00 [2038, 2055]
+
+======================================================================
+dllm_kvq_k4v4
+======================================================================
+Low/R0/R1/R2 [58, 55, 50, 51]
+Low 65.17% | mean Random 58.43%
+
+Low vs Random by ID
+delta +1.00 [82, 2057, 2058]
+delta +0.67 [64, 70, 73, 2011, 2031, 2061]
+delta +0.33 [75, 2030, 2037]
+delta -0.33 [2015, 2048]
+delta -0.67 [61, 2062]
+delta -1.00 []
+
+ ======================================================================
+primary
+======================================================================
+qumix_k4v4 vs_mean3 | W/L/T 16/12/61 | delta +1.87 pp | 95% CI [-4.87, +8.61] | p=0.67226499 Holm=0.67226499
+  Significant after Holm: False
+dllm_kvq_k4v4 vs_mean3 | W/L/T 12/4/73 | delta +6.74 pp | 95% CI [+1.12, +12.73] | p=0.03079224 Holm=0.06158447
+  Significant after Holm: False
+
+ ======================================================================
+mcnemar
+======================================================================
+qumix_k4v4 vs_R0 | W/L/T 7/7/75 | delta +0.00 pp | 95% CI [-7.87, +7.87] | p=1.00000000 Holm=1.00000000
+  Significant after Holm: False
+qumix_k4v4 vs_R1 | W/L/T 7/5/77 | delta +2.25 pp | 95% CI [-5.62, +10.11] | p=0.77441406 Holm=1.00000000
+  Significant after Holm: False
+qumix_k4v4 vs_R2 | W/L/T 11/8/70 | delta +3.37 pp | 95% CI [-5.62, +13.48] | p=0.64760590 Holm=1.00000000
+  Significant after Holm: False
+dllm_kvq_k4v4 vs_R0 | W/L/T 5/2/82 | delta +3.37 pp | 95% CI [-2.25, +8.99] | p=0.45312500 Holm=1.00000000
+  Significant after Holm: False
+dllm_kvq_k4v4 vs_R1 | W/L/T 11/3/75 | delta +8.99 pp | 95% CI [+1.12, +16.85] | p=0.05737305 Holm=0.28686523
+  Significant after Holm: False
+dllm_kvq_k4v4 vs_R2 | W/L/T 8/1/80 | delta +7.87 pp | 95% CI [+2.25, +14.61] | p=0.03906250 Holm=0.23437500
+  Significant after Holm: False
+
+ ======================================================================
+exploratory
+======================================================================
+both mean_by_ID | W/L/T 22/11/56 | delta +4.31 pp | 95% CI [-0.19, +8.80] | p=0.07670349 Holm=0.07670349
+  Significant after Holm: False
+
+Bootstrap 50000 | seed 20261216
+Results: /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/low4_final_s012_20261216_055856_b9iP

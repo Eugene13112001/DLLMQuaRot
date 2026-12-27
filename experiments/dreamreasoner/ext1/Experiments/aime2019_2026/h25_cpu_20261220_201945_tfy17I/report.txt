@@ -1,0 +1,132 @@
+H25 OFFLINE CPU ONLY
+H24-A AIME snapshot 7
+H24 archived traces 215
+H24 checks 29096
+H20 pairs 166
+Verified 10 /166
+Verified 20 /166
+Verified 30 /166
+Verified 40 /166
+Verified 50 /166
+Verified 60 /166
+Verified 70 /166
+Verified 80 /166
+Verified 90 /166
+Verified 100 /166
+Verified 110 /166
+Verified 120 /166
+Verified 130 /166
+Verified 140 /166
+Verified 150 /166
+Verified 160 /166
+
+========================================================================
+qumix_k4v4
+========================================================================
+BF16 groups | n control early late H17
+all 83 47 48 45 50
+short 37 31 29 30 29
+long 46 16 19 15 21
+
+========================================================================
+dllm_kvq_k4v4
+========================================================================
+BF16 groups | n control early late H17
+all 83 44 47 46 49
+short 37 29 27 30 28
+long 46 15 20 16 21
+
+========================================================================
+contrasts
+========================================================================
+mode | group | contrast | n | delta_pp | wins | losses | p | holm
+qumix_k4v4 | all | h17-control | 83 | 3.61446 | [70, 77, 88, 2016, 2022, 2027, 2044, 2060] | [78, 2033, 2041, 2046, 2055] | 0.58105 | 1
+qumix_k4v4 | all | early-control | 83 | 1.20482 | [77, 2014, 2016, 2022, 2044, 2060] | [78, 2041, 2046, 2055, 2061] | 1.0 | 1
+qumix_k4v4 | all | late-control | 83 | -2.40964 | [2016] | [2038, 2048, 2061] | 0.625 | 1
+qumix_k4v4 | all | h17-early | 83 | 2.40964 | [70, 88, 2027, 2061] | [2014, 2033] | 0.6875 | 1
+qumix_k4v4 | all | h17-late | 83 | 6.0241 | [70, 77, 88, 2022, 2027, 2038, 2044, 2048, 2060, 2061] | [78, 2033, 2041, 2046, 2055] | 0.30176 | 1
+qumix_k4v4 | all | early-late | 83 | 3.61446 | [77, 2014, 2022, 2038, 2044, 2048, 2060] | [78, 2041, 2046, 2055] | 0.54883 | 1
+dllm_kvq_k4v4 | all | h17-control | 83 | 6.0241 | [64, 70, 2011, 2030, 2031, 2045, 2054, 2056, 2058, 2060] | [71, 79, 89, 2038, 2062] | 0.30176 | 1
+dllm_kvq_k4v4 | all | early-control | 83 | 3.61446 | [64, 70, 2011, 2030, 2045, 2054, 2056, 2060] | [71, 79, 89, 2038, 2062] | 0.58105 | 1
+dllm_kvq_k4v4 | all | late-control | 83 | 2.40964 | [70, 73, 2032, 2056] | [2024, 2033] | 0.6875 | 1
+dllm_kvq_k4v4 | all | h17-early | 83 | 2.40964 | [2031, 2058] | [] | 0.5 | 1
+dllm_kvq_k4v4 | all | h17-late | 83 | 3.61446 | [64, 2011, 2024, 2030, 2031, 2033, 2045, 2054, 2058, 2060] | [71, 73, 79, 89, 2032, 2038, 2062] | 0.62906 | 1
+dllm_kvq_k4v4 | all | early-late | 83 | 1.20482 | [64, 2011, 2024, 2030, 2033, 2045, 2054, 2060] | [71, 73, 79, 89, 2032, 2038, 2062] | 1.0 | 1
+
+========================================================================
+interaction
+========================================================================
+mode | contrast | long_minus_short_pp | p | holm
+qumix_k4v4 | h17-control | 16.27497 | 0.0923 | 1
+qumix_k4v4 | early-control | 11.92714 | 0.22665 | 1
+qumix_k4v4 | late-control | 0.52879 | 1.0 | 1
+qumix_k4v4 | h17-early | 4.34783 | 0.68751 | 1
+qumix_k4v4 | h17-late | 15.74618 | 0.11842 | 1
+qumix_k4v4 | early-late | 11.39835 | 0.22656 | 1
+dllm_kvq_k4v4 | h17-control | 15.74618 | 0.11842 | 1
+dllm_kvq_k4v4 | early-control | 16.27497 | 0.0923 | 1
+dllm_kvq_k4v4 | late-control | -0.52879 | 1.0 | 1
+dllm_kvq_k4v4 | h17-early | -0.52879 | 1.0 | 1
+dllm_kvq_k4v4 | h17-late | 16.27497 | 0.14349 | 1
+dllm_kvq_k4v4 | early-late | 16.80376 | 0.11853 | 1
+
+========================================================================
+drift
+========================================================================
+mode | no_tail_cycle | metric | n | first | second | up | down | p | holm
+qumix_k4v4 | False | checks | 26 | 23.82249 | 18.93968 | 9 | 17 | 0.16864 | 1
+qumix_k4v4 | False | prop | 26 | 9.221 | 7.73738 | 11 | 15 | 0.5572 | 1
+qumix_k4v4 | False | swaps | 26 | 6.44156 | 5.22085 | 11 | 14 | 0.69004 | 1
+qumix_k4v4 | False | shift_pp | 20 | 2.31532 | 2.77092 | 13 | 7 | 0.26318 | 1
+qumix_k4v4 | False | peak_pp | 20 | 1.31909 | 1.75794 | 12 | 8 | 0.50344 | 1
+qumix_k4v4 | True | checks | 19 | 26.1616 | 25.90461 | 9 | 10 | 1.0 | 1
+qumix_k4v4 | True | prop | 19 | 9.97122 | 10.58799 | 11 | 8 | 0.64761 | 1
+qumix_k4v4 | True | swaps | 19 | 7.02868 | 7.14433 | 11 | 7 | 0.48068 | 1
+qumix_k4v4 | True | shift_pp | 19 | 2.29348 | 2.85508 | 13 | 6 | 0.16707 | 1
+qumix_k4v4 | True | peak_pp | 19 | 1.31167 | 1.78879 | 12 | 7 | 0.35928 | 1
+dllm_kvq_k4v4 | False | checks | 25 | 24.76562 | 17.8418 | 6 | 19 | 0.01463 | 0.29267
+dllm_kvq_k4v4 | False | prop | 25 | 7.90039 | 5.85938 | 7 | 17 | 0.06391 | 1
+dllm_kvq_k4v4 | False | swaps | 25 | 4.56055 | 3.45703 | 8 | 16 | 0.15159 | 1
+dllm_kvq_k4v4 | False | shift_pp | 20 | 1.26975 | 1.25158 | 10 | 10 | 1.0 | 1
+dllm_kvq_k4v4 | False | peak_pp | 20 | 0.51877 | 0.54413 | 8 | 12 | 0.50344 | 1
+dllm_kvq_k4v4 | True | checks | 17 | 27.12833 | 23.89706 | 5 | 12 | 0.14346 | 1
+dllm_kvq_k4v4 | True | prop | 17 | 8.53056 | 7.88431 | 6 | 10 | 0.4545 | 1
+dllm_kvq_k4v4 | True | swaps | 17 | 4.79665 | 4.68176 | 7 | 9 | 0.80362 | 1
+dllm_kvq_k4v4 | True | shift_pp | 17 | 1.24344 | 1.21426 | 8 | 9 | 1.0 | 1
+dllm_kvq_k4v4 | True | peak_pp | 17 | 0.49797 | 0.46834 | 6 | 11 | 0.33231 | 1
+
+========================================================================
+H25 FROZEN POLICY SIMULATION
+========================================================================
+
+AIME qumix_k4v4
+H17 n 83 swaps 2915 added 0 removed 0 unchanged 83
+strict_early n 83 swaps 2626 added 0 removed 289 unchanged 8
+strict_late n 83 swaps 2730 added 0 removed 185 unchanged 54
+relax_late n 83 swaps 3231 added 316 removed 0 unchanged 54
+strict_all n 83 swaps 2441 added 0 removed 474 unchanged 7
+
+AIME dllm_kvq_k4v4
+H17 n 83 swaps 2247 added 0 removed 0 unchanged 83
+strict_early n 83 swaps 1946 added 0 removed 301 unchanged 11
+strict_late n 83 swaps 2030 added 0 removed 217 unchanged 52
+relax_late n 83 swaps 2590 added 343 removed 0 unchanged 49
+strict_all n 83 swaps 1729 added 0 removed 518 unchanged 10
+
+Omni qumix_k4v4
+H17 n 25 swaps 864 added 0 removed 0 unchanged 25
+strict_early n 25 swaps 758 added 0 removed 106 unchanged 3
+strict_late n 25 swaps 800 added 0 removed 64 unchanged 15
+relax_late n 25 swaps 941 added 77 removed 0 unchanged 16
+strict_all n 25 swaps 694 added 0 removed 170 unchanged 3
+
+Omni dllm_kvq_k4v4
+H17 n 24 swaps 552 added 0 removed 0 unchanged 24
+strict_early n 24 swaps 459 added 0 removed 93 unchanged 2
+strict_late n 24 swaps 512 added 0 removed 40 unchanged 16
+relax_late n 24 swaps 612 added 60 removed 0 unchanged 15
+strict_all n 24 swaps 419 added 0 removed 133 unchanged 2
+
+Verified 505 traces
+Frozen rules do not predict accuracy
+H25 CPU COMPLETE

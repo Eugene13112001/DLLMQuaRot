@@ -1,0 +1,11 @@
+{
+  "H35": "dream_h35_bf_audit_24576_v1/h35.zip",
+  "H35_sha": "0694b473b1c8b857f25a4367cb5aa12ffe1a3fc397fae9aa949e6df86f9f6253",
+  "H39": "h39_offline_20261222_211407_LZTTym.zip",
+  "H39_sha": "7b594764c6f50617f7c5991aec25941e740f2a19e85ecb6c61a25884556e7fe7",
+  "cap": 24576,
+  "block": 32,
+  "threshold": 0.9,
+  "rule": "H17 gate unchanged. Replace margin>=0.01 by margin/(gap+0.001)>=1. Use Q token at selected position.",
+  "reuse": "Identical selected positions on every pass, same deterministic execution. After first divergence diagnostic only."
+}

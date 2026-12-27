@@ -1,0 +1,34 @@
+bench Q/K A B C D E F G H ? | fixed spoiled incl missing BF
+AIME Q 6 3 9 2 2 37 19 5 0 | 8 5
+AIME K 8 4 9 2 1 34 20 5 0 | 10 5
+Omni Q 8 1 7 5 7 17 38 6 112 | 13 8
+Omni K 8 5 7 6 5 13 37 8 112 | 14 10
+MATH Q 16 5 11 4 5 370 67 11 11 | 20 12
+MATH K 8 5 8 4 2 381 67 14 11 | 12 7
+LCB Q 11 6 6 7 3 52 58 4 28 | 18 9
+LCB K 5 7 8 3 6 54 53 8 31 | 9 13
+All Q 41 15 33 18 17 476 182 26 151 | 59 34
+All K 29 21 32 15 14 482 177 35 154 | 45 35
+ExtraA Q 0 0 0 0 0 0 0 0 6 | 0 0
+ExtraA K 0 0 0 0 0 0 0 0 6 | 0 0
+ExtraO Q 0 1 1 0 0 5 3 0 0 | 0 1
+ExtraO K 2 0 2 0 0 3 3 0 0 | 2 0
+H64 sec/run 384.37 N 52
+opposite 12 [('LCB', '10'), ('LCB', '110'), ('LCB', '132'), ('LCB', '55'), ('MATH', 'test/geometry/817.json'), ('MATH', 'test/intermediate_algebra/1279.json'), ('MATH', 'test/intermediate_algebra/1544.json'), ('MATH', 'test/prealgebra/1930.json'), ('MATH', 'test/precalculus/697.json'), ('Omni', '1527'), ('Omni', '1793'), ('Omni', '2654')]
+AIME paired 83 both changed/same gain/same loss/opp 2 2 0 0
+Omni paired 89 both changed/same gain/same loss/opp 7 3 1 3
+MATH paired 489 both changed/same gain/same loss/opp 9 2 2 5
+LCB paired 140 both changed/same gain/same loss/opp 8 2 2 4
+All paired 801 both changed/same gain/same loss/opp 26 9 5 12
+set pairs ids overlap runs MiB_1+2x6 checks swaps missing_metrics GPUh_proxy
+A 70 62 8 202 910 8485 1984 0 21.6
+B 36 34 2 106 468 3584 807 0 11.3
+E 31 28 3 90 403 6109 1404 0 9.6
+ABE 137 118 19 392 1781 18178 4195 0 41.9
+ABDE 170 144 26 484 2210 24323 5732 0 51.7
+ABCDEFGH 1613 812 801 4038 20969 124872 28690 0 431.1
+pairedABE 234 117 117 585 3042 30219 6903 0 62.5
+OPP 24 12 12 60 312 3134 752 0 6.4
+Origin Counter({'legacy_EOS_conditional': 41, 'H48': 38, 'H37': 35, 'H45': 23})
+Unknown Counter({(True, True, True): 269, (True, False, False): 24, (False, False, True): 7, (False, True, False): 4, (True, False, True): 1})
+H17 vs native, no D. H48 preliminary. 4x32x4096 BF16 per state, 13 snapshots per fork. Proxy uses mean H64 seconds, no timing claims.

@@ -1,0 +1,17 @@
+Verified 87/178 | no pilot 62
+qumix_k4v4 n=44 balanced=19
+control: correct 23/44 BF calls 0 changed 0
+bf_rank: correct 23/44 BF calls 141248 changed 14822
+selective: correct 23/44 BF calls 36036 changed 5835
+random: correct 26/44 BF calls 26993 changed 3573
+selective vs random: wins [74] losses [71, 77, 2009, 2016] exact p=0.375
+selective vs control: wins [61, 65, 69, 70, 2006] losses [64, 71, 78, 82, 2009] exact p=1
+selective vs bf_rank: wins [61, 65, 68, 69, 86] losses [71, 77, 82, 2009, 2016] exact p=1
+dllm_kvq_k4v4 n=43 balanced=18
+control: correct 27/43 BF calls 0 changed 0
+bf_rank: correct 26/43 BF calls 123451 changed 5823
+selective: correct 26/43 BF calls 37504 changed 3162
+random: correct 30/43 BF calls 26580 changed 1825
+selective vs random: wins [83] losses [82, 86, 87, 89, 2016] exact p=0.21875
+selective vs control: wins [64, 70, 2015] losses [86, 87, 89, 2016] exact p=1
+selective vs bf_rank: wins [2006, 2015] losses [86, 87] exact p=1

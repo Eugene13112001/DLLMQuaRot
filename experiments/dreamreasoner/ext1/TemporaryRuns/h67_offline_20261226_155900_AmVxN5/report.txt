@@ -1,0 +1,390 @@
+H67 CPU 2026-12-26T15:59:00Z 3.11.18 2.4.6 published 49 /200 c07d1aadf80f4d314b865d89a5b78a33d8405ef2ed49c9c9c596f445b9adab26
+Verified 1 / 49 code035_qumix_k4v4 states 469 total 469
+Verified 2 / 49 code035_dllm_kvq_k4v4 states 113 total 582
+Verified 3 / 49 omni008_qumix_k4v4 states 85 total 667
+Verified 4 / 49 omni008_dllm_kvq_k4v4 states 181 total 848
+Verified 5 / 49 math016_qumix_k4v4 states 66 total 914
+Verified 6 / 49 math016_dllm_kvq_k4v4 states 45 total 959
+Verified 7 / 49 omni016_qumix_k4v4 states 128 total 1087
+Verified 8 / 49 omni016_dllm_kvq_k4v4 states 183 total 1270
+Verified 9 / 49 math013_qumix_k4v4 states 1 total 1271
+Verified 10 / 49 math013_dllm_kvq_k4v4 states 2 total 1273
+Verified 11 / 49 code014_qumix_k4v4 states 223 total 1496
+Verified 12 / 49 code014_dllm_kvq_k4v4 states 640 total 2136
+Verified 13 / 49 omni001_qumix_k4v4 states 355 total 2491
+Verified 14 / 49 omni001_dllm_kvq_k4v4 states 183 total 2674
+Verified 15 / 49 code006_qumix_k4v4 states 92 total 2766
+Verified 16 / 49 code006_dllm_kvq_k4v4 states 88 total 2854
+Verified 17 / 49 code048_qumix_k4v4 states 186 total 3040
+Verified 18 / 49 code048_dllm_kvq_k4v4 states 147 total 3187
+Verified 19 / 49 code004_qumix_k4v4 states 195 total 3382
+Verified 20 / 49 code004_dllm_kvq_k4v4 states 253 total 3635
+Verified 21 / 49 omni004_qumix_k4v4 states 202 total 3837
+Verified 22 / 49 omni004_dllm_kvq_k4v4 states 384 total 4221
+Verified 23 / 49 code024_qumix_k4v4 states 478 total 4699
+Verified 24 / 49 code024_dllm_kvq_k4v4 states 482 total 5181
+Verified 25 / 49 code025_qumix_k4v4 states 217 total 5398
+Verified 26 / 49 code025_dllm_kvq_k4v4 states 162 total 5560
+Verified 27 / 49 code047_qumix_k4v4 states 430 total 5990
+Verified 28 / 49 code047_dllm_kvq_k4v4 states 572 total 6562
+Verified 29 / 49 omni029_qumix_k4v4 states 192 total 6754
+Verified 30 / 49 omni029_dllm_kvq_k4v4 states 118 total 6872
+Verified 31 / 49 code010_qumix_k4v4 states 398 total 7270
+Verified 32 / 49 code010_dllm_kvq_k4v4 states 288 total 7558
+Verified 33 / 49 code028_qumix_k4v4 states 503 total 8061
+Verified 34 / 49 code028_dllm_kvq_k4v4 states 416 total 8477
+Verified 35 / 49 code041_qumix_k4v4 states 238 total 8715
+Verified 36 / 49 code041_dllm_kvq_k4v4 states 196 total 8911
+Verified 37 / 49 omni012_qumix_k4v4 states 194 total 9105
+Verified 38 / 49 omni012_dllm_kvq_k4v4 states 241 total 9346
+Verified 39 / 49 code012_qumix_k4v4 states 530 total 9876
+Verified 40 / 49 code012_dllm_kvq_k4v4 states 527 total 10403
+Verified 41 / 49 omni006_qumix_k4v4 states 559 total 10962
+Verified 42 / 49 omni006_dllm_kvq_k4v4 states 635 total 11597
+Verified 43 / 49 code000_qumix_k4v4 states 223 total 11820
+Verified 44 / 49 code000_dllm_kvq_k4v4 states 189 total 12009
+Verified 45 / 49 code029_qumix_k4v4 states 121 total 12130
+Verified 46 / 49 code029_dllm_kvq_k4v4 states 189 total 12319
+Verified 47 / 49 omni017_qumix_k4v4 states 202 total 12521
+Verified 48 / 49 omni017_dllm_kvq_k4v4 states 184 total 12705
+Verified 49 / 49 omni024_qumix_k4v4 states 351 total 13056
+Full width 4096 CPU threads 2 scratch GiB 6.73876953125
+Folds 5 train tasks 23 val tasks 2 states 13056 gate 9198 extra 3858
+CTL_qumix_k4v4_fold0 epoch 1 train CE 1.03542
+CTL_qumix_k4v4_fold0 epoch 10 train CE 0.87201
+CTL_qumix_k4v4_fold1 epoch 1 train CE 1.01817
+CTL_qumix_k4v4_fold1 epoch 10 train CE 0.85292
+CTL_qumix_k4v4_fold2 epoch 1 train CE 1.07129
+CTL_qumix_k4v4_fold2 epoch 10 train CE 0.9017
+CTL_qumix_k4v4_fold3 epoch 1 train CE 1.04763
+CTL_qumix_k4v4_fold3 epoch 10 train CE 0.88086
+CTL_qumix_k4v4_fold4 epoch 1 train CE 1.02335
+CTL_qumix_k4v4_fold4 epoch 10 train CE 0.86599
+CTL_qumix_k4v4_final epoch 1 train CE 1.01861
+CTL_qumix_k4v4_final epoch 10 train CE 0.87246
+CTL qumix_k4v4 -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 64.018 fixed 0 spoiled 0 macro pp 0.0
+CTL qumix_k4v4 -> qumix_k4v4 OOF gate 4486 base 53.856 model 53.856 fixed 0 spoiled 0 macro pp 0.0
+CTL_dllm_kvq_k4v4_fold0 epoch 1 train CE 0.66407
+CTL_dllm_kvq_k4v4_fold0 epoch 10 train CE 0.62416
+CTL_dllm_kvq_k4v4_fold1 epoch 1 train CE 0.68726
+CTL_dllm_kvq_k4v4_fold1 epoch 10 train CE 0.6404
+CTL_dllm_kvq_k4v4_fold2 epoch 1 train CE 0.69388
+CTL_dllm_kvq_k4v4_fold2 epoch 10 train CE 0.64858
+CTL_dllm_kvq_k4v4_fold3 epoch 1 train CE 0.67453
+CTL_dllm_kvq_k4v4_fold3 epoch 10 train CE 0.62454
+CTL_dllm_kvq_k4v4_fold4 epoch 1 train CE 0.67922
+CTL_dllm_kvq_k4v4_fold4 epoch 10 train CE 0.63469
+CTL_dllm_kvq_k4v4_final epoch 1 train CE 0.67402
+CTL_dllm_kvq_k4v4_final epoch 10 train CE 0.63566
+CTL dllm_kvq_k4v4 -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 63.994 fixed 8 spoiled 9 macro pp 0.1047
+CTL dllm_kvq_k4v4 -> qumix_k4v4 OOF gate 4486 base 53.856 model 53.856 fixed 9 spoiled 9 macro pp 0.0031
+CTL_both_fold0 epoch 1 train CE 0.81371
+CTL_both_fold0 epoch 10 train CE 0.75284
+CTL_both_fold1 epoch 1 train CE 0.80732
+CTL_both_fold1 epoch 10 train CE 0.74672
+CTL_both_fold2 epoch 1 train CE 0.84612
+CTL_both_fold2 epoch 10 train CE 0.77628
+CTL_both_fold3 epoch 1 train CE 0.82768
+CTL_both_fold3 epoch 10 train CE 0.76134
+CTL_both_fold4 epoch 1 train CE 0.80279
+CTL_both_fold4 epoch 10 train CE 0.75338
+CTL_both_final epoch 1 train CE 0.83214
+CTL_both_final epoch 10 train CE 0.75639
+CTL both -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 63.738 fixed 41 spoiled 53 macro pp -0.0478
+CTL both -> qumix_k4v4 OOF gate 4486 base 53.856 model 53.946 fixed 37 spoiled 33 macro pp 0.0683
+A_qumix_k4v4_fold0 epoch 1 train CE 1.07189
+A_qumix_k4v4_fold0 epoch 10 train CE 0.96575
+A_qumix_k4v4_fold1 epoch 1 train CE 1.05976
+A_qumix_k4v4_fold1 epoch 10 train CE 0.94585
+A_qumix_k4v4_fold2 epoch 1 train CE 1.1132
+A_qumix_k4v4_fold2 epoch 10 train CE 1.00104
+A_qumix_k4v4_fold3 epoch 1 train CE 1.1063
+A_qumix_k4v4_fold3 epoch 10 train CE 0.98501
+A_qumix_k4v4_fold4 epoch 1 train CE 1.06855
+A_qumix_k4v4_fold4 epoch 10 train CE 0.95308
+A_qumix_k4v4_final epoch 1 train CE 1.08368
+A_qumix_k4v4_final epoch 10 train CE 0.96885
+A qumix_k4v4 -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 63.202 fixed 108 spoiled 143 macro pp -1.1109
+A qumix_k4v4 -> qumix_k4v4 OOF gate 4486 base 53.856 model 53.344 fixed 112 spoiled 135 macro pp -1.0284
+A_dllm_kvq_k4v4_fold0 epoch 1 train CE 0.69063
+A_dllm_kvq_k4v4_fold0 epoch 10 train CE 0.59038
+A_dllm_kvq_k4v4_fold1 epoch 1 train CE 0.70817
+A_dllm_kvq_k4v4_fold1 epoch 10 train CE 0.60519
+A_dllm_kvq_k4v4_fold2 epoch 1 train CE 0.72023
+A_dllm_kvq_k4v4_fold2 epoch 10 train CE 0.61107
+A_dllm_kvq_k4v4_fold3 epoch 1 train CE 0.69319
+A_dllm_kvq_k4v4_fold3 epoch 10 train CE 0.60139
+A_dllm_kvq_k4v4_fold4 epoch 1 train CE 0.71067
+A_dllm_kvq_k4v4_fold4 epoch 10 train CE 0.60105
+A_dllm_kvq_k4v4_final epoch 1 train CE 0.70743
+A_dllm_kvq_k4v4_final epoch 10 train CE 0.60467
+A dllm_kvq_k4v4 -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 63.086 fixed 74 spoiled 114 macro pp -0.669
+A dllm_kvq_k4v4 -> qumix_k4v4 OOF gate 4486 base 53.856 model 53.099 fixed 78 spoiled 112 macro pp -0.7723
+A_both_fold0 epoch 1 train CE 0.88561
+A_both_fold0 epoch 10 train CE 0.78981
+A_both_fold1 epoch 1 train CE 0.88473
+A_both_fold1 epoch 10 train CE 0.78021
+A_both_fold2 epoch 1 train CE 0.92248
+A_both_fold2 epoch 10 train CE 0.81966
+A_both_fold3 epoch 1 train CE 0.90519
+A_both_fold3 epoch 10 train CE 0.80091
+A_both_fold4 epoch 1 train CE 0.89471
+A_both_fold4 epoch 10 train CE 0.78972
+A_both_final epoch 1 train CE 0.89571
+A_both_final epoch 10 train CE 0.79519
+A both -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 63.062 fixed 125 spoiled 166 macro pp -1.2139
+A both -> qumix_k4v4 OOF gate 4486 base 53.856 model 53.054 fixed 109 spoiled 145 macro pp -1.1626
+B_qumix_k4v4_fold0 epoch 1 train CE 1.07115
+B_qumix_k4v4_fold0 epoch 10 train CE 0.9522
+B_qumix_k4v4_fold1 epoch 1 train CE 1.06042
+B_qumix_k4v4_fold1 epoch 10 train CE 0.93056
+B_qumix_k4v4_fold2 epoch 1 train CE 1.11267
+B_qumix_k4v4_fold2 epoch 10 train CE 0.98949
+B_qumix_k4v4_fold3 epoch 1 train CE 1.10578
+B_qumix_k4v4_fold3 epoch 10 train CE 0.96746
+B_qumix_k4v4_fold4 epoch 1 train CE 1.06827
+B_qumix_k4v4_fold4 epoch 10 train CE 0.94314
+B_qumix_k4v4_final epoch 1 train CE 1.08268
+B_qumix_k4v4_final epoch 10 train CE 0.95521
+B qumix_k4v4 -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 63.155 fixed 96 spoiled 133 macro pp -1.0395
+B qumix_k4v4 -> qumix_k4v4 OOF gate 4486 base 53.856 model 54.102 fixed 133 spoiled 122 macro pp -0.0872
+B_dllm_kvq_k4v4_fold0 epoch 1 train CE 0.69144
+B_dllm_kvq_k4v4_fold0 epoch 10 train CE 0.57276
+B_dllm_kvq_k4v4_fold1 epoch 1 train CE 0.70898
+B_dllm_kvq_k4v4_fold1 epoch 10 train CE 0.59764
+B_dllm_kvq_k4v4_fold2 epoch 1 train CE 0.7185
+B_dllm_kvq_k4v4_fold2 epoch 10 train CE 0.6038
+B_dllm_kvq_k4v4_fold3 epoch 1 train CE 0.69259
+B_dllm_kvq_k4v4_fold3 epoch 10 train CE 0.59109
+B_dllm_kvq_k4v4_fold4 epoch 1 train CE 0.70982
+B_dllm_kvq_k4v4_fold4 epoch 10 train CE 0.58726
+B_dllm_kvq_k4v4_final epoch 1 train CE 0.707
+B_dllm_kvq_k4v4_final epoch 10 train CE 0.59375
+B dllm_kvq_k4v4 -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 62.806 fixed 58 spoiled 110 macro pp -1.6625
+B dllm_kvq_k4v4 -> qumix_k4v4 OOF gate 4486 base 53.856 model 53.567 fixed 85 spoiled 98 macro pp -0.431
+B_both_fold0 epoch 1 train CE 0.88442
+B_both_fold0 epoch 10 train CE 0.77054
+B_both_fold1 epoch 1 train CE 0.88442
+B_both_fold1 epoch 10 train CE 0.7669
+B_both_fold2 epoch 1 train CE 0.92183
+B_both_fold2 epoch 10 train CE 0.80254
+B_both_fold3 epoch 1 train CE 0.90463
+B_both_fold3 epoch 10 train CE 0.78792
+B_both_fold4 epoch 1 train CE 0.89345
+B_both_fold4 epoch 10 train CE 0.77116
+B_both_final epoch 1 train CE 0.89533
+B_both_final epoch 10 train CE 0.77817
+B both -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 62.876 fixed 110 spoiled 159 macro pp -1.5349
+B both -> qumix_k4v4 OOF gate 4486 base 53.856 model 53.745 fixed 144 spoiled 149 macro pp -0.7304
+C_qumix_k4v4_fold0 epoch 1 train CE 1.07175
+C_qumix_k4v4_fold0 epoch 10 train CE 0.91761
+C_qumix_k4v4_fold1 epoch 1 train CE 1.06022
+C_qumix_k4v4_fold1 epoch 10 train CE 0.89844
+C_qumix_k4v4_fold2 epoch 1 train CE 1.11271
+C_qumix_k4v4_fold2 epoch 10 train CE 0.95387
+C_qumix_k4v4_fold3 epoch 1 train CE 1.10497
+C_qumix_k4v4_fold3 epoch 10 train CE 0.9372
+C_qumix_k4v4_fold4 epoch 1 train CE 1.0687
+C_qumix_k4v4_fold4 epoch 10 train CE 0.91174
+C_qumix_k4v4_final epoch 1 train CE 1.08356
+C_qumix_k4v4_final epoch 10 train CE 0.92684
+C qumix_k4v4 -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 62.573 fixed 140 spoiled 202 macro pp -1.7076
+C qumix_k4v4 -> qumix_k4v4 OOF gate 4486 base 53.856 model 52.72 fixed 141 spoiled 192 macro pp -1.8233
+C_dllm_kvq_k4v4_fold0 epoch 1 train CE 0.69058
+C_dllm_kvq_k4v4_fold0 epoch 10 train CE 0.53493
+C_dllm_kvq_k4v4_fold1 epoch 1 train CE 0.71273
+C_dllm_kvq_k4v4_fold1 epoch 10 train CE 0.55916
+C_dllm_kvq_k4v4_fold2 epoch 1 train CE 0.72
+C_dllm_kvq_k4v4_fold2 epoch 10 train CE 0.57065
+C_dllm_kvq_k4v4_fold3 epoch 1 train CE 0.6935
+C_dllm_kvq_k4v4_fold3 epoch 10 train CE 0.56179
+C_dllm_kvq_k4v4_fold4 epoch 1 train CE 0.71326
+C_dllm_kvq_k4v4_fold4 epoch 10 train CE 0.54989
+C_dllm_kvq_k4v4_final epoch 1 train CE 0.71033
+C_dllm_kvq_k4v4_final epoch 10 train CE 0.56129
+C dllm_kvq_k4v4 -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 62.852 fixed 124 spoiled 174 macro pp -1.3961
+C dllm_kvq_k4v4 -> qumix_k4v4 OOF gate 4486 base 53.856 model 53.411 fixed 143 spoiled 163 macro pp -0.5967
+C_both_fold0 epoch 1 train CE 0.88564
+C_both_fold0 epoch 10 train CE 0.7441
+C_both_fold1 epoch 1 train CE 0.88596
+C_both_fold1 epoch 10 train CE 0.74277
+C_both_fold2 epoch 1 train CE 0.92228
+C_both_fold2 epoch 10 train CE 0.77563
+C_both_fold3 epoch 1 train CE 0.9058
+C_both_fold3 epoch 10 train CE 0.76691
+C_both_fold4 epoch 1 train CE 0.89443
+C_both_fold4 epoch 10 train CE 0.74422
+C_both_final epoch 1 train CE 0.89755
+C_both_final epoch 10 train CE 0.75669
+C both -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 61.944 fixed 157 spoiled 246 macro pp -2.0972
+C both -> qumix_k4v4 OOF gate 4486 base 53.856 model 52.742 fixed 182 spoiled 232 macro pp -1.6339
+D_qumix_k4v4_fold0 epoch 1 train CE 1.07071
+D_qumix_k4v4_fold0 epoch 10 train CE 0.93709
+D_qumix_k4v4_fold1 epoch 1 train CE 1.06
+D_qumix_k4v4_fold1 epoch 10 train CE 0.91783
+D_qumix_k4v4_fold2 epoch 1 train CE 1.11216
+D_qumix_k4v4_fold2 epoch 10 train CE 0.9787
+D_qumix_k4v4_fold3 epoch 1 train CE 1.10468
+D_qumix_k4v4_fold3 epoch 10 train CE 0.95975
+D_qumix_k4v4_fold4 epoch 1 train CE 1.06702
+D_qumix_k4v4_fold4 epoch 10 train CE 0.93052
+D_qumix_k4v4_final epoch 1 train CE 1.08284
+D_qumix_k4v4_final epoch 10 train CE 0.94455
+D qumix_k4v4 -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 63.505 fixed 136 spoiled 158 macro pp -0.3779
+D qumix_k4v4 -> qumix_k4v4 OOF gate 4486 base 53.856 model 53.767 fixed 128 spoiled 132 macro pp -0.4716
+D_dllm_kvq_k4v4_fold0 epoch 1 train CE 0.68891
+D_dllm_kvq_k4v4_fold0 epoch 10 train CE 0.5479
+D_dllm_kvq_k4v4_fold1 epoch 1 train CE 0.7087
+D_dllm_kvq_k4v4_fold1 epoch 10 train CE 0.57633
+D_dllm_kvq_k4v4_fold2 epoch 1 train CE 0.71831
+D_dllm_kvq_k4v4_fold2 epoch 10 train CE 0.58515
+D_dllm_kvq_k4v4_fold3 epoch 1 train CE 0.69349
+D_dllm_kvq_k4v4_fold3 epoch 10 train CE 0.58164
+D_dllm_kvq_k4v4_fold4 epoch 1 train CE 0.70966
+D_dllm_kvq_k4v4_fold4 epoch 10 train CE 0.57009
+D_dllm_kvq_k4v4_final epoch 1 train CE 0.70916
+D_dllm_kvq_k4v4_final epoch 10 train CE 0.57682
+D dllm_kvq_k4v4 -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 63.668 fixed 107 spoiled 122 macro pp -0.3452
+D dllm_kvq_k4v4 -> qumix_k4v4 OOF gate 4486 base 53.856 model 53.344 fixed 111 spoiled 134 macro pp -0.6667
+D_both_fold0 epoch 1 train CE 0.88341
+D_both_fold0 epoch 10 train CE 0.75678
+D_both_fold1 epoch 1 train CE 0.88439
+D_both_fold1 epoch 10 train CE 0.75217
+D_both_fold2 epoch 1 train CE 0.92083
+D_both_fold2 epoch 10 train CE 0.79132
+D_both_fold3 epoch 1 train CE 0.90436
+D_both_fold3 epoch 10 train CE 0.77767
+D_both_fold4 epoch 1 train CE 0.89273
+D_both_fold4 epoch 10 train CE 0.76084
+D_both_final epoch 1 train CE 0.89551
+D_both_final epoch 10 train CE 0.76707
+D both -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 63.412 fixed 164 spoiled 190 macro pp -0.8249
+D both -> qumix_k4v4 OOF gate 4486 base 53.856 model 53.879 fixed 171 spoiled 170 macro pp -0.1443
+E_qumix_k4v4_fold0 epoch 1 train CE 1.07456
+E_qumix_k4v4_fold0 epoch 10 train CE 0.63115
+E_qumix_k4v4_fold1 epoch 1 train CE 1.06287
+E_qumix_k4v4_fold1 epoch 10 train CE 0.59052
+E_qumix_k4v4_fold2 epoch 1 train CE 1.11627
+E_qumix_k4v4_fold2 epoch 10 train CE 0.65539
+E_qumix_k4v4_fold3 epoch 1 train CE 1.11027
+E_qumix_k4v4_fold3 epoch 10 train CE 0.62242
+E_qumix_k4v4_fold4 epoch 1 train CE 1.07066
+E_qumix_k4v4_fold4 epoch 10 train CE 0.59648
+E_qumix_k4v4_final epoch 1 train CE 1.08631
+E_qumix_k4v4_final epoch 10 train CE 0.61193
+E qumix_k4v4 -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 55.605 fixed 489 spoiled 850 macro pp -7.8375
+E qumix_k4v4 -> qumix_k4v4 OOF gate 4486 base 53.856 model 49.108 fixed 535 spoiled 748 macro pp -6.2378
+E_dllm_kvq_k4v4_fold0 epoch 1 train CE 0.68312
+E_dllm_kvq_k4v4_fold0 epoch 10 train CE 0.36721
+E_dllm_kvq_k4v4_fold1 epoch 1 train CE 0.7061
+E_dllm_kvq_k4v4_fold1 epoch 10 train CE 0.37391
+E_dllm_kvq_k4v4_fold2 epoch 1 train CE 0.71424
+E_dllm_kvq_k4v4_fold2 epoch 10 train CE 0.3878
+E_dllm_kvq_k4v4_fold3 epoch 1 train CE 0.69357
+E_dllm_kvq_k4v4_fold3 epoch 10 train CE 0.35936
+E_dllm_kvq_k4v4_fold4 epoch 1 train CE 0.70274
+E_dllm_kvq_k4v4_fold4 epoch 10 train CE 0.37906
+E_dllm_kvq_k4v4_final epoch 1 train CE 0.70027
+E_dllm_kvq_k4v4_final epoch 10 train CE 0.36027
+E dllm_kvq_k4v4 -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 58.518 fixed 337 spoiled 573 macro pp -5.9576
+E dllm_kvq_k4v4 -> qumix_k4v4 OOF gate 4486 base 53.856 model 51.516 fixed 412 spoiled 517 macro pp -2.6558
+E_both_fold0 epoch 1 train CE 0.88586
+E_both_fold0 epoch 10 train CE 0.49724
+E_both_fold1 epoch 1 train CE 0.8855
+E_both_fold1 epoch 10 train CE 0.48196
+E_both_fold2 epoch 1 train CE 0.92024
+E_both_fold2 epoch 10 train CE 0.49328
+E_both_fold3 epoch 1 train CE 0.90662
+E_both_fold3 epoch 10 train CE 0.47045
+E_both_fold4 epoch 1 train CE 0.89227
+E_both_fold4 epoch 10 train CE 0.47681
+E_both_final epoch 1 train CE 0.8974
+E_both_final epoch 10 train CE 0.46697
+E both -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 54.579 fixed 494 spoiled 899 macro pp -9.4528
+E both -> qumix_k4v4 OOF gate 4486 base 53.856 model 49.733 fixed 586 spoiled 771 macro pp -5.2718
+F_qumix_k4v4_fold0 epoch 1 train CE 1.07461
+F_qumix_k4v4_fold0 epoch 10 train CE 0.16328
+F_qumix_k4v4_fold1 epoch 1 train CE 1.0627
+F_qumix_k4v4_fold1 epoch 10 train CE 0.18963
+F_qumix_k4v4_fold2 epoch 1 train CE 1.1163
+F_qumix_k4v4_fold2 epoch 10 train CE 0.18269
+F_qumix_k4v4_fold3 epoch 1 train CE 1.10992
+F_qumix_k4v4_fold3 epoch 10 train CE 0.17652
+F_qumix_k4v4_fold4 epoch 1 train CE 1.07076
+F_qumix_k4v4_fold4 epoch 10 train CE 0.16579
+F_qumix_k4v4_final epoch 1 train CE 1.08661
+F_qumix_k4v4_final epoch 10 train CE 0.16428
+F qumix_k4v4 -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 48.613 fixed 573 spoiled 1234 macro pp -14.2172
+F qumix_k4v4 -> qumix_k4v4 OOF gate 4486 base 53.856 model 46.433 fixed 701 spoiled 1034 macro pp -8.4935
+F_dllm_kvq_k4v4_fold0 epoch 1 train CE 0.68308
+F_dllm_kvq_k4v4_fold0 epoch 10 train CE 0.12099
+F_dllm_kvq_k4v4_fold1 epoch 1 train CE 0.70607
+F_dllm_kvq_k4v4_fold1 epoch 10 train CE 0.15892
+F_dllm_kvq_k4v4_fold2 epoch 1 train CE 0.71412
+F_dllm_kvq_k4v4_fold2 epoch 10 train CE 0.14972
+F_dllm_kvq_k4v4_fold3 epoch 1 train CE 0.69356
+F_dllm_kvq_k4v4_fold3 epoch 10 train CE 0.11414
+F_dllm_kvq_k4v4_fold4 epoch 1 train CE 0.70265
+F_dllm_kvq_k4v4_fold4 epoch 10 train CE 0.2353
+F_dllm_kvq_k4v4_final epoch 1 train CE 0.70004
+F_dllm_kvq_k4v4_final epoch 10 train CE 0.13494
+F dllm_kvq_k4v4 -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 55.022 fixed 435 spoiled 821 macro pp -9.2563
+F dllm_kvq_k4v4 -> qumix_k4v4 OOF gate 4486 base 53.856 model 49.71 fixed 559 spoiled 745 macro pp -4.3679
+F_both_fold0 epoch 1 train CE 0.88576
+F_both_fold0 epoch 10 train CE 0.13182
+F_both_fold1 epoch 1 train CE 0.88572
+F_both_fold1 epoch 10 train CE 0.17262
+F_both_fold2 epoch 1 train CE 0.92048
+F_both_fold2 epoch 10 train CE 0.15172
+F_both_fold3 epoch 1 train CE 0.90646
+F_both_fold3 epoch 10 train CE 0.13836
+F_both_fold4 epoch 1 train CE 0.89273
+F_both_fold4 epoch 10 train CE 0.1641
+F_both_final epoch 1 train CE 0.8975
+F_both_final epoch 10 train CE 0.13616
+F both -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 50.804 fixed 498 spoiled 1065 macro pp -12.4732
+F both -> qumix_k4v4 OOF gate 4486 base 53.856 model 47.815 fixed 628 spoiled 899 macro pp -7.3599
+G_qumix_k4v4_fold0 epoch 1 train CE 1.06401
+G_qumix_k4v4_fold0 epoch 10 train CE 0.70112
+G_qumix_k4v4_fold1 epoch 1 train CE 1.05408
+G_qumix_k4v4_fold1 epoch 10 train CE 0.66803
+G_qumix_k4v4_fold2 epoch 1 train CE 1.1062
+G_qumix_k4v4_fold2 epoch 10 train CE 0.72875
+G_qumix_k4v4_fold3 epoch 1 train CE 1.09943
+G_qumix_k4v4_fold3 epoch 10 train CE 0.69686
+G_qumix_k4v4_fold4 epoch 1 train CE 1.06024
+G_qumix_k4v4_fold4 epoch 10 train CE 0.67873
+G_qumix_k4v4_final epoch 1 train CE 1.0699
+G_qumix_k4v4_final epoch 10 train CE 0.67706
+G qumix_k4v4 -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 53.391 fixed 702 spoiled 1158 macro pp -6.1829
+G qumix_k4v4 -> qumix_k4v4 OOF gate 4486 base 53.856 model 48.752 fixed 851 spoiled 1080 macro pp -7.3225
+G_dllm_kvq_k4v4_fold0 epoch 1 train CE 0.68172
+G_dllm_kvq_k4v4_fold0 epoch 10 train CE 0.40429
+G_dllm_kvq_k4v4_fold1 epoch 1 train CE 0.70524
+G_dllm_kvq_k4v4_fold1 epoch 10 train CE 0.42904
+G_dllm_kvq_k4v4_fold2 epoch 1 train CE 0.71261
+G_dllm_kvq_k4v4_fold2 epoch 10 train CE 0.41986
+G_dllm_kvq_k4v4_fold3 epoch 1 train CE 0.69248
+G_dllm_kvq_k4v4_fold3 epoch 10 train CE 0.39134
+G_dllm_kvq_k4v4_fold4 epoch 1 train CE 0.70161
+G_dllm_kvq_k4v4_fold4 epoch 10 train CE 0.437
+G_dllm_kvq_k4v4_final epoch 1 train CE 0.69795
+G_dllm_kvq_k4v4_final epoch 10 train CE 0.4029
+G dllm_kvq_k4v4 -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 58.378 fixed 377 spoiled 619 macro pp -6.0572
+G dllm_kvq_k4v4 -> qumix_k4v4 OOF gate 4486 base 53.856 model 51.672 fixed 461 spoiled 559 macro pp -3.4284
+G_both_fold0 epoch 1 train CE 0.8679
+G_both_fold0 epoch 10 train CE 0.57125
+G_both_fold1 epoch 1 train CE 0.86996
+G_both_fold1 epoch 10 train CE 0.55627
+G_both_fold2 epoch 1 train CE 0.90603
+G_both_fold2 epoch 10 train CE 0.57142
+G_both_fold3 epoch 1 train CE 0.89069
+G_both_fold3 epoch 10 train CE 0.55074
+G_both_fold4 epoch 1 train CE 0.87504
+G_both_fold4 epoch 10 train CE 0.54108
+G_both_final epoch 1 train CE 0.87711
+G_both_final epoch 10 train CE 0.5471
+G both -> dllm_kvq_k4v4 OOF gate 4291 base 64.018 model 53.274 fixed 606 spoiled 1067 macro pp -10.831
+G both -> qumix_k4v4 OOF gate 4486 base 53.856 model 49.22 fixed 719 spoiled 927 macro pp -6.3395
+Saved models 144 final 24 paired task folds 5 invalid jobs 0
+Frozen BF16 rank agreement only. Validation results in summary.csv.

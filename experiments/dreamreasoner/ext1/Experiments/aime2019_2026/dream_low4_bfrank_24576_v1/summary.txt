@@ -1,0 +1,5 @@
+Checked 356/356 | pending 0 | missing []
+qumix_k4v4 low_4_0 89/89 control24=51 correct=54 extended=16 cap24=10 fixed_by_extension=[2052] lost_by_extension=[]
+qumix_k4v4 bf_rank 89/89 control24=51 correct=48 extended=14 cap24=12 fixed_by_extension=[] lost_by_extension=[]
+dllm_kvq_k4v4 low_4_0 89/89 control24=50 correct=58 extended=11 cap24=5 fixed_by_extension=[] lost_by_extension=[]
+dllm_kvq_k4v4 bf_rank 89/89 control24=50 correct=55 extended=13 cap24=8 fixed_by_extension=[2024] lost_by_extension=[]

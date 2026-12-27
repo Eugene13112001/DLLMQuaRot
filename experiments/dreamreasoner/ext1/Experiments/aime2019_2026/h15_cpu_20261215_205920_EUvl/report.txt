@@ -1,0 +1,41 @@
+dllm_kvq_k4v4 70 passes 5489
+dllm_kvq_k4v4 80 passes 11469
+dllm_kvq_k4v4 2005 passes 19498
+dllm_kvq_k4v4 2015 passes 24299
+dllm_kvq_k4v4 2025 passes 34220
+dllm_kvq_k4v4 2035 passes 43258
+dllm_kvq_k4v4 2045 passes 47271
+dllm_kvq_k4v4 2055 passes 56170
+
+=================================================================
+dllm_kvq_k4v4
+Eligible passes: 64879
+=================================================================
+dllm_kvq_k4v4 switch 64879 base 0.0848 AP gap 0.3888 now 0.3994 history 0.4037
+dllm_kvq_k4v4 second 64879 base 0.0724 AP gap 0.3329 now 0.3428 history 0.3498
+threshold 0.4 events 1906 IDs 88 second 799 stay 1009 other 98
+threshold 0.5 events 168 IDs 54 second 77 stay 81 other 10
+threshold 0.6 events 10 IDs 8 second 4 stay 5 other 1
+qumix_k4v4 60 passes 89
+qumix_k4v4 71 passes 6198
+qumix_k4v4 81 passes 14339
+qumix_k4v4 2006 passes 22818
+qumix_k4v4 2016 passes 29901
+qumix_k4v4 2026 passes 39587
+qumix_k4v4 2036 passes 47996
+qumix_k4v4 2046 passes 52659
+qumix_k4v4 2056 passes 60394
+
+=================================================================
+qumix_k4v4
+Eligible passes: 69589
+=================================================================
+qumix_k4v4 switch 69589 base 0.1606 AP gap 0.4227 now 0.4511 history 0.4521
+qumix_k4v4 second 69589 base 0.1187 AP gap 0.3128 now 0.3298 history 0.3359
+threshold 0.4 events 2833 IDs 88 second 1206 stay 1359 other 268
+threshold 0.5 events 445 IDs 83 second 202 stay 224 other 19
+threshold 0.6 events 45 IDs 33 second 20 stay 22 other 3
+
+Finished
+Traces: 178
+Results: /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/h15_cpu_20261215_205920_EUvl

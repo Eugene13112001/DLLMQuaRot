@@ -1,0 +1,33 @@
+Verified 24/24
+
+ID 78 | qumix_k4v4
+q_control    answer=23 correct=1 length=6207 changed=0 clean=0 first_diff=None
+bf_control   answer=19 correct=0 length=15284 changed=0 clean=0 first_diff=None
+q_bf1        answer=23 correct=1 length=6207 changed=0 clean=0 first_diff=None
+bf_q1        answer=19 correct=0 length=15284 changed=0 clean=0 first_diff=None
+q_bf4        answer=23 correct=1 length=6475 changed=9 clean=8 first_diff=5
+bf_q4        answer=23 correct=1 length=5804 changed=7 clean=6 first_diff=6
+
+ID 78 | dllm_kvq_k4v4
+q_control    answer=23 correct=1 length=7939 changed=0 clean=0 first_diff=None
+bf_control   answer=19 correct=0 length=15284 changed=0 clean=0 first_diff=None
+q_bf1        answer=23 correct=1 length=7939 changed=0 clean=0 first_diff=None
+bf_q1        answer=19 correct=0 length=15284 changed=0 clean=0 first_diff=None
+q_bf4        answer=23 correct=1 length=15531 changed=5 clean=5 first_diff=75
+bf_q4        answer=23 correct=1 length=4892 changed=6 clean=6 first_diff=75
+
+ID 80 | qumix_k4v4
+q_control    answer=211 correct=1 length=3064 changed=0 clean=0 first_diff=None
+bf_control   answer=None correct=0 length=8287 changed=0 clean=0 first_diff=None
+q_bf1        answer=None correct=0 length=16384 changed=1 clean=1 first_diff=5
+bf_q1        answer=None correct=0 length=8287 changed=0 clean=0 first_diff=None
+q_bf4        answer=None correct=0 length=16384 changed=5 clean=5 first_diff=5
+bf_q4        answer=211 correct=1 length=8468 changed=4 clean=4 first_diff=59
+
+ID 80 | dllm_kvq_k4v4
+q_control    answer=211 correct=1 length=3728 changed=0 clean=0 first_diff=None
+bf_control   answer=None correct=0 length=8287 changed=0 clean=0 first_diff=None
+q_bf1        answer=211 correct=1 length=3728 changed=0 clean=0 first_diff=None
+bf_q1        answer=None correct=0 length=8287 changed=0 clean=0 first_diff=None
+q_bf4        answer=211 correct=1 length=3728 changed=3 clean=3 first_diff=None
+bf_q4        answer=None correct=0 length=8287 changed=2 clean=2 first_diff=None

@@ -1,0 +1,47 @@
+H35 SHA256 0694b473b1c8b857f25a4367cb5aa12ffe1a3fc397fae9aa949e6df86f9f6253 BF lengths SHA256 6ca97c174a119813c85909319c51ccd9968c11702d1034eb4bc0b1183bc0f253 seed 59001 bootstrap 5000 3.11.18 (main, Oct 26 2026, 15:28:55) [GCC 13.3.0] 2.4.6 Linux-5.15.0-160-generic-x86_64-with-glibc2.39
+Verified 20 /226
+Verified 40 /226
+Verified 60 /226
+Verified 80 /226
+Verified 100 /226
+Verified 120 /226
+Verified 140 /226
+Verified 160 /226
+Verified 180 /226
+Verified 200 /226
+Verified 220 /226
+Verified 226/226 | passes 756531 gate 31138
+Off-pair checks included: 2501 of 31138 | 113 tasks
+within qumix_k4v4 A net 47 H17 886 swaps 1603 pair AUC 0.5929513610449172 vs H17 pp -5.442 CI -6.3253 -4.5782
+cross_quant dllm_kvq_k4v4 A net -213 H17 660 swaps 1645 pair AUC 0.5923109573078897 vs H17 pp -5.5531 CI -6.421 -4.6197
+within qumix_k4v4 B net 103 H17 886 swaps 1104 pair AUC 0.5944505492178125 vs H17 pp -5.0788 CI -5.952 -4.3005
+cross_quant dllm_kvq_k4v4 B net -122 H17 660 swaps 1173 pair AUC 0.5979749338110312 vs H17 pp -4.9742 CI -5.6805 -4.2123
+within qumix_k4v4 C net 84 H17 886 swaps 1722 pair AUC 0.5934490245478771 vs H17 pp -5.202 CI -6.0742 -4.3702
+cross_quant dllm_kvq_k4v4 C net -234 H17 660 swaps 1843 pair AUC 0.5931349909210872 vs H17 pp -5.6867 CI -6.5216 -4.8119
+within qumix_k4v4 D net 852 H17 886 swaps 4240 pair AUC 0.7059625317769617 vs H17 pp -0.2205 CI -0.7327 0.2997
+cross_quant dllm_kvq_k4v4 D net 561 H17 660 swaps 3705 pair AUC 0.7308963486564668 vs H17 pp -0.6297 CI -1.1784 -0.0767
+cross_bench qumix_k4v4 A net 22 H17 886 swaps 1659 pair AUC 0.5863452308418056 vs H17 pp -5.6042 CI -6.5515 -4.759
+both dllm_kvq_k4v4 A net -225 H17 660 swaps 1698 pair AUC 0.5902429463296236 vs H17 pp -5.6294 CI -6.4826 -4.7346
+cross_bench qumix_k4v4 B net 108 H17 886 swaps 1076 pair AUC 0.5930734750904068 vs H17 pp -5.0464 CI -5.9044 -4.2457
+both dllm_kvq_k4v4 B net -128 H17 660 swaps 1076 pair AUC 0.6004213079238482 vs H17 pp -5.0124 CI -5.7527 -4.218
+cross_bench qumix_k4v4 C net 54 H17 886 swaps 1973 pair AUC 0.5850109941655013 vs H17 pp -5.3966 CI -6.3118 -4.5394
+both dllm_kvq_k4v4 C net -296 H17 660 swaps 1980 pair AUC 0.5886696832482795 vs H17 pp -6.081 CI -6.9499 -5.2396
+cross_bench qumix_k4v4 D net 854 H17 886 swaps 3974 pair AUC 0.6985917480555944 vs H17 pp -0.2076 CI -0.744 0.3884
+both dllm_kvq_k4v4 D net 535 H17 660 swaps 3359 pair AUC 0.7229223128229052 vs H17 pp -0.7951 CI -1.3397 -0.2296
+cross_quant qumix_k4v4 A net -3 H17 886 swaps 145 pair AUC 0.581585447171491 vs H17 pp -5.7664 CI -6.481 -5.0636
+within dllm_kvq_k4v4 A net -23 H17 660 swaps 153 pair AUC 0.6060780539058497 vs H17 pp -4.3445 CI -5.0403 -3.6431
+cross_quant qumix_k4v4 B net 3 H17 886 swaps 23 pair AUC 0.5847211419039893 vs H17 pp -5.7274 CI -6.4621 -5.0433
+within dllm_kvq_k4v4 B net -7 H17 660 swaps 30 pair AUC 0.6094198758300351 vs H17 pp -4.2427 CI -4.8755 -3.5428
+cross_quant qumix_k4v4 C net -10 H17 886 swaps 183 pair AUC 0.5821810694359077 vs H17 pp -5.8118 CI -6.5481 -5.1175
+within dllm_kvq_k4v4 C net -12 H17 660 swaps 178 pair AUC 0.6059888911338326 vs H17 pp -4.2745 CI -4.9382 -3.571
+cross_quant qumix_k4v4 D net 844 H17 886 swaps 3937 pair AUC 0.7016534609606245 vs H17 pp -0.2724 CI -0.7043 0.1603
+within dllm_kvq_k4v4 D net 678 H17 660 swaps 3264 pair AUC 0.7379565531298693 vs H17 pp 0.1145 CI -0.3018 0.5364
+both qumix_k4v4 A net 10 H17 886 swaps 181 pair AUC 0.5830945560655624 vs H17 pp -5.682 CI -6.3842 -4.9916
+cross_bench dllm_kvq_k4v4 A net -22 H17 660 swaps 176 pair AUC 0.6013233000737555 vs H17 pp -4.3381 CI -5.0382 -3.6347
+both qumix_k4v4 B net 4 H17 886 swaps 75 pair AUC 0.5850136694161555 vs H17 pp -5.721 CI -6.4603 -5.0167
+cross_bench dllm_kvq_k4v4 B net -15 H17 660 swaps 74 pair AUC 0.6023255260910795 vs H17 pp -4.2936 CI -4.9523 -3.6042
+both qumix_k4v4 C net -16 H17 886 swaps 131 pair AUC 0.5848763175888144 vs H17 pp -5.8507 CI -6.6136 -5.1484
+cross_bench dllm_kvq_k4v4 C net -12 H17 660 swaps 131 pair AUC 0.6025392156428986 vs H17 pp -4.2745 CI -4.8916 -3.6162
+both qumix_k4v4 D net 814 H17 886 swaps 4023 pair AUC 0.7003136062579464 vs H17 pp -0.467 CI -0.9175 0.0129
+cross_bench dllm_kvq_k4v4 D net 619 H17 660 swaps 3368 pair AUC 0.7366059819064095 vs H17 pp -0.2608 CI -0.7431 0.2428
+COMPLETE: 31138 checks x 16 predictions, 32 comparisons. No generation. Local top-position agreement only.

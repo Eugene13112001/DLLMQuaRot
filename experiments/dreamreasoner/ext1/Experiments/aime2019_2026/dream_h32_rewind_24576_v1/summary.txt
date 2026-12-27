@@ -1,0 +1,26 @@
+Checked 95/95 | remaining 0 | shared cap 24576
+Native 19/19 no_edit=18 cut_without_repeat=1 escape_vs_cut=0 terminal=18 correct=[]
+Second 19/19 no_edit=1 cut_without_repeat=1 escape_vs_cut=2 terminal=17 correct=['aime_2015_qumix_k4v4', 'omni_1074_dllm_kvq_k4v4']
+Random 19/19 no_edit=0 cut_without_repeat=1 escape_vs_cut=9 terminal=10 correct=['aime_2015_qumix_k4v4', 'aime_2046_qumix_k4v4', 'aime_2058_qumix_k4v4', 'omni_1074_dllm_kvq_k4v4', 'omni_1650_dllm_kvq_k4v4']
+RandomBefore 19/19 no_edit=0 cut_without_repeat=1 escape_vs_cut=9 terminal=10 correct=['aime_2015_qumix_k4v4', 'aime_2046_qumix_k4v4', 'aime_2058_qumix_k4v4', 'omni_1074_dllm_kvq_k4v4', 'omni_1650_dllm_kvq_k4v4']
+EarlyRewind 19/19 no_edit=0 cut_without_repeat=0 escape_vs_cut=9 terminal=10 correct=['aime_2015_qumix_k4v4', 'aime_2046_qumix_k4v4', 'aime_2058_qumix_k4v4', 'omni_1074_dllm_kvq_k4v4', 'omni_1650_dllm_kvq_k4v4']
+aime qumix_k4v4 Native n=7 correct=0 terminal=7
+aime qumix_k4v4 Second n=7 correct=1 terminal=6
+aime qumix_k4v4 Random n=7 correct=3 terminal=2
+aime qumix_k4v4 RandomBefore n=7 correct=3 terminal=2
+aime qumix_k4v4 EarlyRewind n=7 correct=3 terminal=2
+aime dllm_kvq_k4v4 Native n=8 correct=0 terminal=7
+aime dllm_kvq_k4v4 Second n=8 correct=0 terminal=8
+aime dllm_kvq_k4v4 Random n=8 correct=0 terminal=6
+aime dllm_kvq_k4v4 RandomBefore n=8 correct=0 terminal=6
+aime dllm_kvq_k4v4 EarlyRewind n=8 correct=0 terminal=6
+omni qumix_k4v4 Native n=1 correct=0 terminal=1
+omni qumix_k4v4 Second n=1 correct=0 terminal=1
+omni qumix_k4v4 Random n=1 correct=0 terminal=1
+omni qumix_k4v4 RandomBefore n=1 correct=0 terminal=1
+omni qumix_k4v4 EarlyRewind n=1 correct=0 terminal=1
+omni dllm_kvq_k4v4 Native n=3 correct=0 terminal=3
+omni dllm_kvq_k4v4 Second n=3 correct=1 terminal=2
+omni dllm_kvq_k4v4 Random n=3 correct=2 terminal=1
+omni dllm_kvq_k4v4 RandomBefore n=3 correct=2 terminal=1
+omni dllm_kvq_k4v4 EarlyRewind n=3 correct=2 terminal=1

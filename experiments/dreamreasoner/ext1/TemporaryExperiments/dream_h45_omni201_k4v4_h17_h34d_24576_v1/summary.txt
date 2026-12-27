@@ -1,0 +1,6 @@
+Checked 446/1005 | remaining 559 | D replays 30
+bf16 89/201 correct=33 final=33
+qumix_k4v4_control 90/201 correct=31 final=31
+qumix_k4v4_h17 89/201 correct=36 final=36
+dllm_kvq_k4v4_control 89/201 correct=31 final=31
+dllm_kvq_k4v4_h17 89/201 correct=35 final=38

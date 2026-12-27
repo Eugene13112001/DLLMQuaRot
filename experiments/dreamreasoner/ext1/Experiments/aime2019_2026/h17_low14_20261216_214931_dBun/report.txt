@@ -1,0 +1,20 @@
+Token IDs only No such file or directory (os error 2)
+69 qumix_k4v4 missed first 43/24 sample_skip diff 300 L/H swaps 3 2 {'gap>0.02': 1, 'margin<0.01': 1, 'L_unmatched': 1}
+89 qumix_k4v4 missed first 131/15 gap>0.02 diff 151 L/H swaps 4 13 {'gap>0.02': 1, 'L_unmatched': 3}
+2013 qumix_k4v4 missed first 63/9 local_keeps_Q diff 698 L/H swaps 4 40 {'local_keeps_Q': 1, 'same_swap': 2, 'L_unmatched': 1}
+2047 qumix_k4v4 missed first 251/8 gap>0.02 diff 476 L/H swaps 4 3 {'gap>0.02': 2, 'local_keeps_Q': 2}
+2041 qumix_k4v4 spoiled first 38/12 local_keeps_Q diff 51 L/H swaps 4 6 {'local_keeps_Q': 1, 'L_unmatched': 3}
+2046 qumix_k4v4 spoiled first -11/5 prefix<32 diff 317 L/H swaps 4 13 {'prefix<32': 2, 'gap>0.02': 1, 'L_unmatched': 1}
+73 dllm_kvq_k4v4 missed first 106/4 margin<0.01 diff 111 L/H swaps 4 58 {'margin<0.01': 1, 'L_unmatched': 3}
+82 dllm_kvq_k4v4 missed first 284/13 sample_skip diff 554 L/H swaps 4 13 {'same_swap': 2, 'L_unmatched': 2}
+2023 dllm_kvq_k4v4 missed first 203/6 margin<0.01 diff 491 L/H swaps 4 4 {'margin<0.01': 1, 'gap>0.02': 2, 'local_keeps_Q': 1}
+2031 dllm_kvq_k4v4 missed first 136/8 BF_keeps_Q diff 258 L/H swaps 4 66 {'local_keeps_Q': 1, 'L_unmatched': 3}
+71 dllm_kvq_k4v4 spoiled first 114/1 margin<0.01 diff 195 L/H swaps 4 6 {'same_swap': 1, 'margin<0.01': 2, 'local_keeps_Q': 1}
+79 dllm_kvq_k4v4 spoiled first 44/5 gap>0.02 diff 45 L/H swaps 4 8 {'gap>0.02': 1, 'L_unmatched': 3}
+89 dllm_kvq_k4v4 spoiled first 3/1 prefix<32 diff 306 L/H swaps 4 29 {'prefix<32': 1, 'L_unmatched': 3}
+2038 dllm_kvq_k4v4 spoiled first 37/14 BF_keeps_Q diff 64 L/H swaps 4 12 {'L_unmatched': 4}
+missed first divergence Counter({'sample_skip': 2, 'gap>0.02': 2, 'margin<0.01': 2, 'local_keeps_Q': 1, 'BF_keeps_Q': 1})
+missed Low swaps Counter({'L_unmatched': 13, 'gap>0.02': 6, 'local_keeps_Q': 5, 'same_swap': 4, 'margin<0.01': 3})
+spoiled first divergence Counter({'prefix<32': 2, 'local_keeps_Q': 1, 'margin<0.01': 1, 'gap>0.02': 1, 'BF_keeps_Q': 1})
+spoiled Low swaps Counter({'L_unmatched': 14, 'prefix<32': 3, 'local_keeps_Q': 2, 'gap>0.02': 2, 'margin<0.01': 2, 'same_swap': 1})
+Verified 14 /14 | errors 0

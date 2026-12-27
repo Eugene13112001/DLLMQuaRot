@@ -1,0 +1,29 @@
+H57 ZIP verified 520d8f586cf51fc5395a0675fddd0d9b256a9ef702f945eb01cc5de2727baa62
+Frozen 54 targets + 696 controls, 1500 rows
+Checked 100 / 1500 errors 0
+Checked 200 / 1500 errors 0
+Checked 300 / 1500 errors 0
+Checked 400 / 1500 errors 0
+Checked 500 / 1500 errors 0
+Checked 600 / 1500 errors 0
+Checked 700 / 1500 errors 0
+Checked 800 / 1500 errors 0
+Checked 900 / 1500 errors 0
+Checked 1000 / 1500 errors 0
+Checked 1100 / 1500 errors 0
+Checked 1200 / 1500 errors 0
+Checked 1300 / 1500 errors 0
+Checked 1400 / 1500 errors 0
+Checked 1500 / 1500 errors 0
+Q control {'n': 696, 'fixed': 24, 'spoiled': 25, 'bf_native_traces': 230, 'edits': 554, 'splits': 230, 'position_comparable': 210, 'position_restored': 2, 'before': 0, 'at': 2, 'after': 212}
+K control {'n': 696, 'fixed': 21, 'spoiled': 24, 'bf_native_traces': 230, 'edits': 535, 'splits': 230, 'position_comparable': 203, 'position_restored': 1, 'before': 0, 'at': 1, 'after': 213}
+Q lost {'n': 33, 'fixed': 27, 'spoiled': 0, 'bf_native_traces': 16, 'edits': 32, 'splits': 16, 'position_comparable': 14, 'position_restored': 0, 'before': 0, 'at': 0, 'after': 16}
+K retained {'n': 33, 'fixed': 0, 'spoiled': 6, 'bf_native_traces': 16, 'edits': 31, 'splits': 16, 'position_comparable': 14, 'position_restored': 1, 'before': 0, 'at': 1, 'after': 15}
+Q retained {'n': 21, 'fixed': 0, 'spoiled': 3, 'bf_native_traces': 15, 'edits': 21, 'splits': 15, 'position_comparable': 15, 'position_restored': 0, 'before': 0, 'at': 1, 'after': 14}
+K lost {'n': 21, 'fixed': 12, 'spoiled': 0, 'bf_native_traces': 15, 'edits': 21, 'splits': 15, 'position_comparable': 14, 'position_restored': 1, 'before': 0, 'at': 1, 'after': 14}
+OOF {'mode': 'Q', 'scheme': 'hold_benchmark', 'dataset': 'all', 'n': 607, 'fixed': 51, 'spoiled': 28, 'auc_fixed_spoiled': 0.5623249299719888, 'enabled': 486, 'always_net': 23, 'routed_net': 20}
+OOF {'mode': 'Q', 'scheme': 'hold_task', 'dataset': 'all', 'n': 607, 'fixed': 51, 'spoiled': 28, 'auc_fixed_spoiled': 0.49859943977591037, 'enabled': 478, 'always_net': 23, 'routed_net': 20}
+OOF {'mode': 'K', 'scheme': 'hold_benchmark', 'dataset': 'all', 'n': 587, 'fixed': 33, 'spoiled': 30, 'auc_fixed_spoiled': 0.4171717171717172, 'enabled': 330, 'always_net': 3, 'routed_net': 2}
+OOF {'mode': 'K', 'scheme': 'hold_task', 'dataset': 'all', 'n': 587, 'fixed': 33, 'spoiled': 30, 'auc_fixed_spoiled': 0.296969696969697, 'enabled': 351, 'always_net': 3, 'routed_net': -4}
+H58 scanned 1500 target rows 108 read/analysis errors 0 missing traces are listed in cases.csv
+Descriptive and exploratory only. No GPU, generation or solution execution.

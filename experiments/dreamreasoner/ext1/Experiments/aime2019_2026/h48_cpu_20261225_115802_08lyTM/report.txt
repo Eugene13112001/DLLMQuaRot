@@ -1,0 +1,16 @@
+H48 preliminary, one saved generation per arm; H21 routed. Not official scores.
+{"level": "all", "arm": "bf16", "n": 152, "graded": 151, "passed": 75, "review": 1, "pct": 49.669, "loops": 8, "PASS": 75, "WRONG": 54, "UNFINISHED": 7, "RUNTIME": 10, "SYNTAX": 5, "CPU_OR_KILL": 1}
+{"level": "all", "arm": "qumix_k4v4_control", "n": 152, "graded": 151, "passed": 66, "review": 1, "pct": 43.709, "loops": 14, "PASS": 66, "WRONG": 52, "RUNTIME": 11, "UNFINISHED": 16, "MEMORY": 1, "SYNTAX": 5, "CPU_OR_KILL": 1}
+{"level": "all", "arm": "qumix_k4v4_h17", "n": 152, "graded": 149, "passed": 74, "review": 3, "pct": 49.664, "loops": 10, "PASS": 74, "UNFINISHED": 10, "WRONG": 49, "MEMORY": 1, "RUNTIME": 12, "CPU_OR_KILL": 3, "SYNTAX": 3}
+{"level": "all", "arm": "dllm_kvq_k4v4_control", "n": 152, "graded": 149, "passed": 78, "review": 3, "pct": 52.349, "loops": 7, "PASS": 78, "RUNTIME": 15, "WRONG": 45, "SYNTAX": 3, "UNFINISHED": 8, "CPU_OR_KILL": 3}
+{"level": "all", "arm": "dllm_kvq_k4v4_h17", "n": 152, "graded": 148, "passed": 71, "review": 4, "pct": 47.973, "loops": 10, "PASS": 71, "WRONG": 44, "RUNTIME": 17, "UNFINISHED": 11, "CPU_OR_KILL": 3, "MEMORY": 1, "SYNTAX": 4, "ENV_REVIEW": 1}
+{"level": "all", "arm": "qumix_k4v4_h21", "n": 152, "graded": 149, "passed": 74, "review": 3, "pct": 49.664, "loops": 10, "PASS": 74, "UNFINISHED": 10, "WRONG": 49, "MEMORY": 1, "RUNTIME": 12, "CPU_OR_KILL": 3, "SYNTAX": 3}
+{"level": "all", "arm": "dllm_kvq_k4v4_h21", "n": 152, "graded": 149, "passed": 77, "review": 3, "pct": 51.678, "loops": 5, "PASS": 77, "RUNTIME": 17, "WRONG": 45, "SYNTAX": 4, "UNFINISHED": 6, "CPU_OR_KILL": 3}
+{"level": "all", "before": "bf16", "after": "qumix_k4v4_control", "n": 150, "wins": 8, "losses": 17, "delta_pp": -6.0, "p": 0.10775214433670044}
+{"level": "all", "before": "qumix_k4v4_control", "after": "qumix_k4v4_h17", "n": 148, "wins": 18, "losses": 9, "delta_pp": 6.081, "p": 0.12207812070846558, "holm2": 0.24415624141693115}
+{"level": "all", "before": "qumix_k4v4_control", "after": "qumix_k4v4_h21", "n": 148, "wins": 18, "losses": 9, "delta_pp": 6.081, "p": 0.12207812070846558}
+{"level": "all", "before": "qumix_k4v4_h17", "after": "qumix_k4v4_h21", "n": 149, "wins": 0, "losses": 0, "delta_pp": 0.0, "p": 1.0}
+{"level": "all", "before": "bf16", "after": "dllm_kvq_k4v4_control", "n": 148, "wins": 16, "losses": 13, "delta_pp": 2.027, "p": 0.711071103811264}
+{"level": "all", "before": "dllm_kvq_k4v4_control", "after": "dllm_kvq_k4v4_h17", "n": 145, "wins": 9, "losses": 13, "delta_pp": -2.759, "p": 0.5234670639038086, "holm2": 0.5234670639038086}
+{"level": "all", "before": "dllm_kvq_k4v4_control", "after": "dllm_kvq_k4v4_h21", "n": 149, "wins": 0, "losses": 1, "delta_pp": -0.671, "p": 1.0}
+{"level": "all", "before": "dllm_kvq_k4v4_h17", "after": "dllm_kvq_k4v4_h21", "n": 145, "wins": 12, "losses": 9, "delta_pp": 2.069, "p": 0.6636238098144531}

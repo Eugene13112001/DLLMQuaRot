@@ -1,0 +1,61 @@
+Verified qumix_k4v4 15417 fixed 2216 spoiled 1330 full net 886
+Verified dllm_kvq_k4v4 15721 fixed 1758 spoiled 1098 full net 660
+CPU H61 3.11.18 (main, Oct 26 2026, 15:28:55) [GCC 13.3.0] 2.4.6 Linux-5.15.0-160-generic-x86_64-with-glibc2.39 H60 b64b755c4732a270052035ec97291b8f131f0da98b5e499fe03653afa0dc2559
+Fit qumix_k4v4_task_0 9609 calibration 2697 test 6270
+Fit qumix_k4v4_task_1 9660 calibration 2240 test 8030
+Fit qumix_k4v4_task_2 10565 calibration 2222 test 4960
+Fit qumix_k4v4_task_3 9487 calibration 2846 test 5700
+Fit qumix_k4v4_task_4 10887 calibration 1455 test 6178
+within qumix_k4v4 10 actual 7.62% net 128 / 886 retained 14.45% uniform expected 67.5
+within qumix_k4v4 20 actual 16.49% net 243 / 886 retained 27.43% uniform expected 146.1
+within qumix_k4v4 30 actual 25.91% net 369 / 886 retained 41.65% uniform expected 229.6
+cross_quant dllm_kvq_k4v4 10 actual 7.39% net 94 / 660 retained 14.24% uniform expected 48.8
+cross_quant dllm_kvq_k4v4 20 actual 15.85% net 176 / 660 retained 26.67% uniform expected 104.6
+cross_quant dllm_kvq_k4v4 30 actual 25.30% net 286 / 660 retained 43.33% uniform expected 167.0
+Fit qumix_k4v4_bench_aime 3101 calibration 1197 test 22737
+Fit qumix_k4v4_bench_omni 9088 calibration 2031 test 8401
+cross_bench qumix_k4v4 10 actual 8.24% net 120 / 886 retained 13.54% uniform expected 73.0
+cross_bench qumix_k4v4 20 actual 17.54% net 276 / 886 retained 31.15% uniform expected 155.4
+cross_bench qumix_k4v4 30 actual 27.03% net 394 / 886 retained 44.47% uniform expected 239.5
+both dllm_kvq_k4v4 10 actual 8.28% net 88 / 660 retained 13.33% uniform expected 54.7
+both dllm_kvq_k4v4 20 actual 17.62% net 222 / 660 retained 33.64% uniform expected 116.3
+both dllm_kvq_k4v4 30 actual 27.12% net 297 / 660 retained 45.00% uniform expected 179.0
+Fit dllm_kvq_k4v4_task_0 9735 calibration 2827 test 6270
+Fit dllm_kvq_k4v4_task_1 9250 calibration 1958 test 8030
+Fit dllm_kvq_k4v4_task_2 11084 calibration 2307 test 4960
+Fit dllm_kvq_k4v4_task_3 9584 calibration 3521 test 5700
+Fit dllm_kvq_k4v4_task_4 9590 calibration 3028 test 6178
+cross_quant qumix_k4v4 10 actual 8.06% net 72 / 886 retained 8.13% uniform expected 71.4
+cross_quant qumix_k4v4 20 actual 17.29% net 231 / 886 retained 26.07% uniform expected 153.2
+cross_quant qumix_k4v4 30 actual 26.97% net 353 / 886 retained 39.84% uniform expected 239.0
+within dllm_kvq_k4v4 10 actual 8.32% net 143 / 660 retained 21.67% uniform expected 54.9
+within dllm_kvq_k4v4 20 actual 17.66% net 238 / 660 retained 36.06% uniform expected 116.6
+within dllm_kvq_k4v4 30 actual 27.25% net 319 / 660 retained 48.33% uniform expected 179.9
+Fit dllm_kvq_k4v4_bench_aime 3287 calibration 816 test 22737
+Fit dllm_kvq_k4v4_bench_omni 7956 calibration 3662 test 8401
+both qumix_k4v4 10 actual 8.03% net 110 / 886 retained 12.42% uniform expected 71.1
+both qumix_k4v4 20 actual 17.43% net 261 / 886 retained 29.46% uniform expected 154.4
+both qumix_k4v4 30 actual 26.80% net 390 / 886 retained 44.02% uniform expected 237.4
+cross_bench dllm_kvq_k4v4 10 actual 8.08% net 103 / 660 retained 15.61% uniform expected 53.4
+cross_bench dllm_kvq_k4v4 20 actual 17.45% net 199 / 660 retained 30.15% uniform expected 115.2
+cross_bench dllm_kvq_k4v4 30 actual 27.01% net 349 / 660 retained 52.88% uniform expected 178.3
+Within-quantizer results: target, rule, actual %, fixed, spoiled, net/full, retained % [95% CI]
+qumix_k4v4 10 capped 7.62 236 108 128 886 14.4 9.930815331928345 19.254001691976512
+qumix_k4v4 10 threshold 9.87 290 138 152 886 17.2 11.858965222348917 23.011090981365605
+qumix_k4v4 10 top 9.99 292 139 153 886 17.3 11.918054041130784 23.225182634016754
+qumix_k4v4 20 capped 16.49 467 224 243 886 27.4 22.186773113627968 32.73398891747527
+qumix_k4v4 20 threshold 19.19 539 252 287 886 32.4 26.40841259679288 38.63482565504365
+qumix_k4v4 20 top 19.99 550 258 292 886 33.0 26.741291464428414 39.303126678302895
+qumix_k4v4 30 capped 25.91 722 353 369 886 41.6 35.30120126313993 48.28796244525207
+qumix_k4v4 30 threshold 29.42 804 399 405 886 45.7 39.21788919094474 52.727828179966664
+qumix_k4v4 30 top 29.99 812 412 400 886 45.1 38.772674978799195 51.59142243704744
+dllm_kvq_k4v4 10 capped 8.32 251 108 143 660 21.7 16.749270525012072 26.676664646217496
+dllm_kvq_k4v4 10 threshold 10.29 309 145 164 660 24.8 19.41740093048304 30.137394693239358
+dllm_kvq_k4v4 10 top 9.99 299 146 153 660 23.2 17.67850566986205 28.4470926681881
+dllm_kvq_k4v4 20 capped 17.66 472 234 238 660 36.1 29.959715032363267 42.915130598478314
+dllm_kvq_k4v4 20 threshold 19.93 529 273 256 660 38.8 32.39430770670535 46.052691936262676
+dllm_kvq_k4v4 20 top 19.99 528 271 257 660 38.9 32.29006451879232 46.678065441333054
+dllm_kvq_k4v4 30 capped 27.25 689 370 319 660 48.3 41.04738150639084 55.76468582750101
+dllm_kvq_k4v4 30 threshold 29.83 753 399 354 660 53.6 46.606429784534015 61.34511240393593
+dllm_kvq_k4v4 30 top 29.98 754 401 353 660 53.5 46.617287404092075 61.30452601568068
+COMPLETE: 31138 frozen checks. Local BF agreement only. No GPU or new generations.

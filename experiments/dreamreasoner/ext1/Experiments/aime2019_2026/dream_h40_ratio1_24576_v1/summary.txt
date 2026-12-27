@@ -1,0 +1,6 @@
+Checked 226/226 | reuse 15 | GPU done 211/211 | remaining 0
+aime qumix_k4v4 n=83 control=47 H17=50 Ratio1=48 fixed_vs_H17=3 spoiled_vs_H17=5 review=0
+aime dllm_kvq_k4v4 n=83 control=44 H17=49 Ratio1=42 fixed_vs_H17=3 spoiled_vs_H17=10 review=0
+omni qumix_k4v4 n=30 control=13 H17=17 Ratio1=18 fixed_vs_H17=2 spoiled_vs_H17=1 review=2
+omni dllm_kvq_k4v4 n=30 control=13 H17=13 Ratio1=14 fixed_vs_H17=1 spoiled_vs_H17=0 review=4
+First pass mismatch vs offline: []

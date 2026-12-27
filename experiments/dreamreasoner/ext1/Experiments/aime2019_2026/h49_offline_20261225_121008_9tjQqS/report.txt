@@ -1,0 +1,88 @@
+H49 CPU 2026-12-25T12:10:08Z 3.11.18 2.4.6
+omni /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/dream_omni30_k4v4_h17_h21_24576_v1
+lcb /tmp/evgeniystep-dream-1043-v1/dream_h23_lcb_v6_175_k4v4_24576_v1
+math /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/dream_h43_math500_h17_h34d_24576_v1
+h44 /tmp/evgeniystep-dream-1043-v1/dream_h44_math500_native_24576_v1
+h45 /tmp/evgeniystep-dream-1043-v1/dream_h45_omni201_k4v4_h17_h34d_24576_v1
+h37 /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/dream_h37_native_rewind_24576_v2
+Snapshot 1950 task/quantizer pairs
+H48 snapshots [{'path': '/data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/h48_cpu_20261225_115802_08lyTM/per_id.csv', 'sha': '0e7ff086d8a51f1b9dc745b5dc632e4e205351986b982c0a56dd12deca35fe18', 'finished': 0}]
+Checked 100 / 1950 issues 0
+Checked 200 / 1950 issues 0
+Checked 300 / 1950 issues 0
+Checked 400 / 1950 issues 0
+Checked 500 / 1950 issues 0
+Checked 600 / 1950 issues 0
+Checked 700 / 1950 issues 0
+Checked 800 / 1950 issues 0
+Checked 900 / 1950 issues 0
+Checked 1000 / 1950 issues 0
+Checked 1100 / 1950 issues 0
+Checked 1200 / 1950 issues 0
+Checked 1300 / 1950 issues 0
+Checked 1400 / 1950 issues 0
+Checked 1500 / 1950 issues 0
+Checked 1600 / 1950 issues 0
+Checked 1700 / 1950 issues 0
+Checked 1800 / 1950 issues 0
+Checked 1900 / 1950 issues 0
+H49 H17+D vs native+D | both known only | positive favors H17
+
+ AIME83 qumix_k4v4 paired 83 / 83 native+D -> H17+D 49 -> 53 W/L/T 9 5 69
+ delta pp 4.8193 CI95 (-3.6145, 13.253) p 0.42395 Holm8 1.0
+ bounds all n 83 net 4 4 pp 4.819 4.819
+ bounds both_baselines_graded n 83 net 4 4 pp 4.819 4.819
+  native {'reuse': 83}
+  h17 {'reuse': 83}
+
+ AIME83 dllm_kvq_k4v4 paired 83 / 83 native+D -> H17+D 48 -> 51 W/L/T 9 6 68
+ delta pp 3.6145 CI95 (-6.0241, 13.253) p 0.607239 Holm8 1.0
+ bounds all n 83 net 3 3 pp 3.614 3.614
+ bounds both_baselines_graded n 83 net 3 3 pp 3.614 3.614
+  native {'reuse': 83}
+  h17 {'reuse': 83}
+
+ Omni201 qumix_k4v4 paired 28 / 201 native+D -> H17+D 12 -> 16 W/L/T 7 3 18
+ delta pp 14.2857 CI95 (-7.1429, 35.7143) p 0.34375 Holm8 1.0
+ bounds all n 201 net -168 176 pp -83.582 87.562
+ bounds both_baselines_graded n 29 net 3 4 pp 10.345 13.793
+  native {'reuse': 29, 'replay': 1, 'missing_base': 171}
+  h17 {'reuse': 29, 'missing_base': 172}
+
+ Omni201 dllm_kvq_k4v4 paired 27 / 201 native+D -> H17+D 15 -> 12 W/L/T 0 3 24
+ delta pp -11.1111 CI95 (-22.2222, 0.0) p 0.25 Holm8 1.0
+ bounds all n 201 net -176 169 pp -87.562 84.08
+ bounds both_baselines_graded n 29 net -4 -2 pp -13.793 -6.897
+  native {'reuse': 28, 'replay': 2, 'missing_base': 171}
+  h17 {'reuse': 29, 'missing_base': 172}
+
+ MATH500 qumix_k4v4 paired 488 / 500 native+D -> H17+D 398 -> 403 W/L/T 15 10 463
+ delta pp 1.0246 CI95 (-1.0246, 3.0738) p 0.424356 Holm8 1.0
+ bounds all n 500 net 1 13 pp 0.2 2.6
+ bounds both_baselines_graded n 500 net 1 13 pp 0.2 2.6
+  native {'reuse': 488, 'replay': 11, 'review_missing_trace': 1}
+  h17 {'reuse': 500}
+
+ MATH500 dllm_kvq_k4v4 paired 494 / 500 native+D -> H17+D 410 -> 412 W/L/T 9 7 478
+ delta pp 0.4049 CI95 (-1.2146, 2.0243) p 0.803619 Holm8 1.0
+ bounds all n 500 net -1 5 pp -0.2 1.0
+ bounds both_baselines_graded n 500 net -1 5 pp -0.2 1.0
+  native {'reuse': 494, 'replay': 6}
+  h17 {'reuse': 500}
+
+ LCB175 qumix_k4v4 paired 64 / 175 native+D -> H17+D 31 -> 37 W/L/T 8 2 54
+ delta pp 9.375 CI95 (0.0, 18.75) p 0.109375 Holm8 0.875
+ bounds all n 175 net -98 111 pp -56.0 63.429
+ bounds both_baselines_graded n 78 net -2 14 pp -2.564 17.949
+  native {'reuse': 71, 'replay': 14, 'grade_needed': 67, 'missing_base': 23}
+  h17 {'reuse': 70, 'replay': 11, 'grade_needed': 71, 'missing_base': 23}
+
+ LCB175 dllm_kvq_k4v4 paired 64 / 175 native+D -> H17+D 36 -> 34 W/L/T 5 7 52
+ delta pp -3.125 CI95 (-14.0625, 7.8125) p 0.774414 Holm8 1.0
+ bounds all n 175 net -103 104 pp -58.857 59.429
+ bounds both_baselines_graded n 75 net -4 7 pp -5.333 9.333
+  native {'reuse': 74, 'replay': 7, 'grade_needed': 71, 'missing_base': 23}
+  h17 {'reuse': 69, 'replay': 10, 'grade_needed': 73, 'missing_base': 23}
+Unique branch inventory (includes pilot and extra) Counter({'reuse': 2765, 'missing_base': 778, 'grade_needed': 282, 'replay': 62, 'outside_H17': 12, 'review_missing_trace': 1})
+Issues 0 conditional legacy rows 488
+Missing replays are unknown. Available pairs may overrepresent nonloops. H48 preliminary. No GPU or candidate execution. See design.json.

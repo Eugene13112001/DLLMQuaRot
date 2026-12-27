@@ -1,0 +1,6 @@
+Checked 113/113 | remaining 0
+aime 83 reused=7 swaps=2540
+omni 30 reused=4 swaps=821
+AIME correct 53
+Omni-MATH pilot | cap 24576 | H21 offline | last boxed answer
+qumix_k4v4_h24a 16/30 review=4 mean_length=7678.2

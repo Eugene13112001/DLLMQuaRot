@@ -1,0 +1,14 @@
+Checked 41/41 | remaining 0 | native reuse 318 | cap 24576 incl discarded
+matched aime bf16 graded=83/83 correct=55->56 fixed=['82'] spoiled=[]
+matched aime qumix_k4v4 graded=83/83 correct=47->49 fixed=['89', '2047'] spoiled=[]
+matched aime dllm_kvq_k4v4 graded=83/83 correct=44->48 fixed=['82', '2027', '2056', '2058'] spoiled=[]
+matched omni bf16 graded=30/30 correct=18->18 fixed=[] spoiled=[]
+matched omni qumix_k4v4 graded=30/30 correct=13->13 fixed=[] spoiled=[]
+matched omni dllm_kvq_k4v4 graded=30/30 correct=13->17 fixed=['120', '1563', '1838', '2656'] spoiled=[]
+all aime bf16 graded=89/89 correct=60->61 fixed=['82'] spoiled=[]
+all aime qumix_k4v4 graded=90/90 correct=51->53 fixed=['89', '2047'] spoiled=[]
+all aime dllm_kvq_k4v4 graded=90/90 correct=50->54 fixed=['82', '2027', '2056', '2058'] spoiled=[]
+all omni bf16 graded=30/30 correct=18->18 fixed=[] spoiled=[]
+all omni qumix_k4v4 graded=30/30 correct=13->13 fixed=[] spoiled=[]
+all omni dllm_kvq_k4v4 graded=30/30 correct=13->17 fixed=['120', '1563', '1838', '2656'] spoiled=[]
+Only completed pairs. Pilot 62 excluded from matched. Automatic grading, check manual cases.

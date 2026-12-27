@@ -1,0 +1,91 @@
+aime bf16 files 89 missing []
+aime qumix_k4v4 files 90 missing []
+aime dllm_kvq_k4v4 files 90 missing []
+omni bf16 files 30 missing []
+omni qumix_k4v4 files 30 missing []
+omni dllm_kvq_k4v4 files 30 missing []
+aime_61_bf16 replay end 15225 position 14895 correct 0
+Checked 20 / 359
+aime_82_bf16 replay end 1361 position 1043 correct 0
+Checked 40 / 359
+aime_2034_bf16 replay end 5824 position 5526 correct 0
+Checked 60 / 359
+aime_2046_bf16 replay end 817 position 553 correct 0
+aime_2051_bf16 replay end 9307 position 9020 correct 0
+Checked 80 / 359
+Checked 100 / 359
+aime_89_qumix_k4v4 replay end 7264 position 6939 correct 0
+Checked 120 / 359
+aime_2012_qumix_k4v4 replay end 3232 position 2928 correct 0
+Checked 140 / 359
+aime_2027_qumix_k4v4 replay end 1637 position 1315 correct 0
+aime_2034_qumix_k4v4 recover_pass end 22182 position None correct 0
+Checked 160 / 359
+aime_2047_qumix_k4v4 replay end 898 position 599 correct 0
+aime_2051_qumix_k4v4 replay end 12393 position 12096 correct 0
+aime_2052_qumix_k4v4 replay end 7555 position 7257 correct 0
+aime_2058_qumix_k4v4 replay end 1338 position 1026 correct 0
+aime_2060_qumix_k4v4 recover_pass end 21611 position None correct 0
+aime_2062_qumix_k4v4 replay end 1507 position 1182 correct 0
+aime_2063_qumix_k4v4 recover_pass end 23027 position None correct 0
+Checked 180 / 359
+aime_62_dllm_kvq_k4v4 replay end 811 position 505 correct 0
+aime_65_dllm_kvq_k4v4 replay end 2314 position 1997 correct 0
+Checked 200 / 359
+aime_82_dllm_kvq_k4v4 replay end 1565 position 1275 correct 0
+aime_85_dllm_kvq_k4v4 recover_pass end 23972 position None correct 0
+aime_2011_dllm_kvq_k4v4 replay end 3832 position 3504 correct 0
+aime_2012_dllm_kvq_k4v4 replay end 2452 position 2160 correct 0
+Checked 220 / 359
+aime_2023_dllm_kvq_k4v4 replay end 1966 position 1674 correct 0
+aime_2027_dllm_kvq_k4v4 replay end 563 position 253 correct 0
+aime_2031_dllm_kvq_k4v4 replay end 10808 position 10530 correct 0
+Checked 240 / 359
+aime_2051_dllm_kvq_k4v4 replay end 3417 position 3103 correct 0
+Checked 260 / 359
+aime_2056_dllm_kvq_k4v4 replay end 4555 position 4269 correct 0
+aime_2058_dllm_kvq_k4v4 replay end 1431 position 1132 correct 0
+Checked 280 / 359
+omni_2530_bf16 replay end 586 position 308 correct 0
+omni_4354_bf16 replay end 3151 position 2847 correct 0
+omni_120_qumix_k4v4 replay end 11396 position 11099 correct 1
+Checked 300 / 359
+omni_2330_qumix_k4v4 replay end 2351 position 2031 correct 0
+omni_2530_qumix_k4v4 replay end 584 position 308 correct 0
+omni_2656_qumix_k4v4 replay end 2814 position 2595 correct 0
+omni_3222_qumix_k4v4 replay end 12458 position 12130 correct 0
+Checked 320 / 359
+omni_120_dllm_kvq_k4v4 replay end 3769 position 3429 correct 0
+omni_1563_dllm_kvq_k4v4 replay end 3461 position 3150 correct 0
+Checked 340 / 359
+omni_1838_dllm_kvq_k4v4 replay end 737 position 429 correct 0
+omni_2330_dllm_kvq_k4v4 replay end 22226 position 21903 correct 0
+omni_2530_dllm_kvq_k4v4 replay end 576 position 273 correct 0
+omni_2656_dllm_kvq_k4v4 replay end 3088 position 2787 correct 0
+all_saved aime bf16 n 89 correct 60 ungraded 0 cycles 5 alarms 5 FP 0 / 84 miss 0 risk 0 reuse 84 replay 5 recover 0
+all_saved aime qumix_k4v4 n 90 correct 51 ungraded 0 cycles 11 alarms 11 FP 0 / 79 miss 0 risk 0 reuse 79 replay 8 recover 3
+all_saved aime dllm_kvq_k4v4 n 90 correct 50 ungraded 0 cycles 11 alarms 12 FP 1 / 79 miss 0 risk 0 reuse 78 replay 11 recover 1
+all_saved omni bf16 n 30 correct 18 ungraded 0 cycles 2 alarms 2 FP 0 / 28 miss 0 risk 0 reuse 28 replay 2 recover 0
+all_saved omni qumix_k4v4 n 30 correct 13 ungraded 0 cycles 4 alarms 5 FP 1 / 26 miss 0 risk 1 reuse 25 replay 5 recover 0
+all_saved omni dllm_kvq_k4v4 n 30 correct 13 ungraded 0 cycles 6 alarms 6 FP 0 / 24 miss 0 risk 0 reuse 24 replay 6 recover 0
+paired_AIME89 aime bf16 n 89 correct 60 ungraded 0 cycles 5 alarms 5 FP 0 / 84 miss 0 risk 0 reuse 84 replay 5 recover 0
+paired_AIME89 aime qumix_k4v4 n 89 correct 51 ungraded 0 cycles 11 alarms 11 FP 0 / 78 miss 0 risk 0 reuse 78 replay 8 recover 3
+paired_AIME89 aime dllm_kvq_k4v4 n 89 correct 50 ungraded 0 cycles 11 alarms 11 FP 0 / 78 miss 0 risk 0 reuse 78 replay 10 recover 1
+matched_H17 aime bf16 n 83 correct 55 ungraded 0 cycles 4 alarms 4 FP 0 / 79 miss 0 risk 0 reuse 79 replay 4 recover 0
+matched_H17 aime qumix_k4v4 n 83 correct 47 ungraded 0 cycles 11 alarms 11 FP 0 / 72 miss 0 risk 0 reuse 72 replay 8 recover 3
+matched_H17 aime dllm_kvq_k4v4 n 83 correct 44 ungraded 0 cycles 11 alarms 11 FP 0 / 72 miss 0 risk 0 reuse 72 replay 10 recover 1
+matched_H17 omni bf16 n 30 correct 18 ungraded 0 cycles 2 alarms 2 FP 0 / 28 miss 0 risk 0 reuse 28 replay 2 recover 0
+matched_H17 omni qumix_k4v4 n 30 correct 13 ungraded 0 cycles 4 alarms 5 FP 1 / 26 miss 0 risk 1 reuse 25 replay 5 recover 0
+matched_H17 omni dllm_kvq_k4v4 n 30 correct 13 ungraded 0 cycles 6 alarms 6 FP 0 / 24 miss 0 risk 0 reuse 24 replay 6 recover 0
+pilot_62 aime qumix_k4v4 n 1 correct 0 ungraded 0 cycles 0 alarms 0 FP 0 / 1 miss 0 risk 0 reuse 1 replay 0 recover 0
+pilot_62 aime dllm_kvq_k4v4 n 1 correct 0 ungraded 0 cycles 0 alarms 1 FP 1 / 1 miss 0 risk 0 reuse 0 replay 1 recover 0
+Verified 359 / 359 errors 0
+all actions {'no_alarm': 318, 'replay': 37, 'recover_pass': 4}
+Correct at risk ['omni_120_qumix_k4v4']
+Need pass recovery ['aime_2034_qumix_k4v4', 'aime_2060_qumix_k4v4', 'aime_2063_qumix_k4v4', 'aime_85_dllm_kvq_k4v4']
+main actions {'no_alarm': 300, 'replay': 35, 'recover_pass': 4}
+Correct at risk ['omni_120_qumix_k4v4']
+Need pass recovery ['aime_2034_qumix_k4v4', 'aime_2060_qumix_k4v4', 'aime_2063_qumix_k4v4', 'aime_85_dllm_kvq_k4v4']
+H34-D outcomes on H17 cannot be used for native BF16 or K4/V4 continuations.
+FP = alarm without terminal repeat. Risk is not a measured loss. No GPU or new predictions.
+COMPLETE

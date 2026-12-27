@@ -1,0 +1,21 @@
+{
+  "allowed_gpus": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "compute_mode": "Default",
+  "disk_reserve_gib": 20,
+  "dispatcher_sha256": "df477372b96b2eeac98f25baedeaddac51c7e45edd20a09ddba77682c708602e",
+  "experiment": "H82-A",
+  "fcntl_fix": true,
+  "manager_sha256": "17f01d91d825abf1b5b2683bbd2cb44fe9a7625129af1dd9401a63ad2e945884",
+  "max_workers": 5,
+  "minimum_free_vram_gib": 48,
+  "original_engine_sha256": "1240202bcbe604556e3335ae24252e69815e36104b761896af5eb69a675946f5",
+  "original_script_sha256": "d26ed8ac32d54fc975fa3d27c98e2550ddd7ef0261196543a85dce879bd24528",
+  "scientific_protocol_sha256": "ddac829811e88d5c5cba48a1f97cf96aed26b6860c7f0d85430af1ed234b70d5",
+  "timestamp": 1798355579.0318856
+}

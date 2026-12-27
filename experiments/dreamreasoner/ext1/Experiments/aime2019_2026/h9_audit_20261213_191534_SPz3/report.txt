@@ -1,0 +1,68 @@
+Only S set() Only R set()
+Pairs 87 IDs 44
+Verified 10
+Verified 20
+Verified 30
+Verified 40
+Verified 50
+Verified 60
+Verified 70
+Verified 80
+
+=================================================================
+all
+=================================================================
+All n 87 C/S/R 50 49 56 R wins/losses 9 2
+Equal calls n 37 C/S/R 23 21 23 R wins/losses 4 2
+Fewer calls R n 50 C/S/R 27 28 33 R wins/losses 5 0
+Both parsed n 62 C/S/R 47 49 52 R wins/losses 5 2
+First swap S n 53 C/S/R 30 28 33 R wins/losses 6 1
+First swap R n 34 C/S/R 20 21 23 R wins/losses 3 1
+First Counter({'S': 53, 'R': 34})
+S calls 73540 swaps 8997 early/low/digit % 29.5 100.0 11.0 mean gap 0.0351 NFE 311946
+R calls 53573 swaps 5398 early/low/digit % 28.3 50.6 13.9 mean gap 0.0391 NFE 286298
+Unused calls 19967 R beyond schedule 37
+Paired sign-flip p by ID 0.0918
+
+=================================================================
+qumix_k4v4
+=================================================================
+All n 44 C/S/R 23 23 26 R wins/losses 4 1
+Equal calls n 19 C/S/R 10 9 11 R wins/losses 3 1
+Fewer calls R n 25 C/S/R 13 14 15 R wins/losses 1 0
+Both parsed n 30 C/S/R 21 23 24 R wins/losses 2 1
+First swap S n 28 C/S/R 15 14 17 R wins/losses 3 0
+First swap R n 16 C/S/R 8 9 9 R wins/losses 1 1
+First Counter({'S': 28, 'R': 16})
+S calls 36036 swaps 5835 early/low/digit % 29.4 100.0 11.2 mean gap 0.0443 NFE 157995
+R calls 26993 swaps 3573 early/low/digit % 27.5 49.7 13.7 mean gap 0.0501 NFE 152775
+Unused calls 9043 R beyond schedule 19
+Paired sign-flip p by ID 0.375
+
+=================================================================
+dllm_kvq_k4v4
+=================================================================
+All n 43 C/S/R 27 26 30 R wins/losses 5 1
+Equal calls n 18 C/S/R 13 12 12 R wins/losses 1 1
+Fewer calls R n 25 C/S/R 14 14 18 R wins/losses 4 0
+Both parsed n 32 C/S/R 26 26 28 R wins/losses 3 1
+First swap S n 25 C/S/R 15 14 16 R wins/losses 3 1
+First swap R n 18 C/S/R 12 12 14 R wins/losses 2 0
+First Counter({'S': 25, 'R': 18})
+S calls 37504 swaps 3162 early/low/digit % 29.6 100.0 10.6 mean gap 0.0181 NFE 153951
+R calls 26580 swaps 1825 early/low/digit % 29.8 52.4 14.4 mean gap 0.0176 NFE 133523
+Unused calls 10924 R beyond schedule 18
+Paired sign-flip p by ID 0.21875
+
+Disagreements
+2009_qumix_k4v4 winner R control 1 answers S/R 9 279 length 3610 4393 calls 312 312 first S hidden 27 top 0.447265625
+2016_dllm_kvq_k4v4 winner R control 1 answers S/R None 510 length 16384 5660 calls 1612 1141 first S hidden 27 top 0.5
+2016_qumix_k4v4 winner R control 0 answers S/R None 510 length 16384 9115 calls 1014 1014 first S hidden 5 top 0.419921875
+71_qumix_k4v4 winner R control 1 answers S/R 336 294 length 1398 1726 calls 214 214 first S hidden 29 top 0.55859375
+74_qumix_k4v4 winner S control 1 answers S/R 480 80 length 3005 3166 calls 355 355 first R hidden 26 top 0.828125
+77_qumix_k4v4 winner R control 0 answers S/R None 601 length 16384 4074 calls 1513 365 first R hidden 20 top 0.796875
+82_dllm_kvq_k4v4 winner R control 0 answers S/R None 236 length 16384 3447 calls 1132 626 first R hidden 28 top 0.71484375
+83_dllm_kvq_k4v4 winner S control 1 answers S/R 45 90 length 4248 6704 calls 449 449 first S hidden 25 top 0.55078125
+86_dllm_kvq_k4v4 winner R control 1 answers S/R 60 55 length 1288 1413 calls 116 115 first S hidden 8 top 0.4140625
+87_dllm_kvq_k4v4 winner R control 1 answers S/R 629 699 length 7333 3314 calls 682 218 first R hidden 25 top 0.75390625
+89_dllm_kvq_k4v4 winner R control 1 answers S/R 512 902 length 2074 5735 calls 492 492 first S hidden 32 top 0.408203125

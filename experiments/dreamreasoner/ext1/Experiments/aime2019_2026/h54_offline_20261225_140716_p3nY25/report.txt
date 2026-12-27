@@ -1,0 +1,98 @@
+H54 frozen H51 rows 1950 first edits 1251 H53 scores 1444
+Scanned 50 / 1950 read issues 0
+Scanned 100 / 1950 read issues 0
+Scanned 150 / 1950 read issues 0
+Scanned 200 / 1950 read issues 0
+Scanned 250 / 1950 read issues 0
+Scanned 300 / 1950 read issues 0
+Scanned 350 / 1950 read issues 0
+Scanned 400 / 1950 read issues 0
+Scanned 450 / 1950 read issues 0
+Scanned 500 / 1950 read issues 0
+Scanned 550 / 1950 read issues 0
+Scanned 600 / 1950 read issues 0
+Scanned 650 / 1950 read issues 0
+Scanned 700 / 1950 read issues 0
+Scanned 750 / 1950 read issues 0
+Scanned 800 / 1950 read issues 0
+Scanned 850 / 1950 read issues 0
+Scanned 900 / 1950 read issues 0
+Scanned 950 / 1950 read issues 0
+Scanned 1000 / 1950 read issues 0
+Scanned 1050 / 1950 read issues 0
+Scanned 1100 / 1950 read issues 0
+Scanned 1150 / 1950 read issues 0
+Scanned 1200 / 1950 read issues 0
+Scanned 1250 / 1950 read issues 0
+Scanned 1300 / 1950 read issues 0
+Scanned 1350 / 1950 read issues 0
+Scanned 1400 / 1950 read issues 0
+Scanned 1450 / 1950 read issues 0
+Scanned 1500 / 1950 read issues 0
+Scanned 1550 / 1950 read issues 0
+Scanned 1600 / 1950 read issues 0
+Scanned 1650 / 1950 read issues 0
+Scanned 1700 / 1950 read issues 0
+Scanned 1750 / 1950 read issues 0
+Scanned 1800 / 1950 read issues 0
+Scanned 1850 / 1950 read issues 0
+Scanned 1900 / 1950 read issues 0
+Scanned 1950 / 1950 read issues 0
+Q inventory 975 prefix {'missing': 684, 'verified': 273, 'no_edit': 18} BF split types {'position': 263, 'token': 22, 'missing': 690}
+Q edit before/at/after native BF split 0 4 258 median signed delay 89.0
+K inventory 975 prefix {'missing': 196, 'verified': 616, 'no_edit': 163} BF split types {'position': 253, 'token': 32, 'missing': 690}
+K edit before/at/after native BF split 0 4 259 median signed delay 97.0
+plain paired 755
+plain Q within benchmark long-short pp 11.715 CI [2.008,21.408] {'AIME': [37, 46], 'LCB': [74, 67], 'MATH': [468, 21], 'Omni': [10, 21]}
+plain K within benchmark long-short pp 5.994 CI [-3.801,15.659] {'AIME': [37, 46], 'LCB': [74, 67], 'MATH': [468, 21], 'Omni': [10, 21]}
+plain interaction within benchmark long-short pp 5.721 CI [-8.580,19.958] {'AIME': [37, 46], 'LCB': [74, 67], 'MATH': [468, 21], 'Omni': [10, 21]}
+plain Q all 762 fixed/spoiled 54 29 pp 3.281
+plain Q short 592 fixed/spoiled 25 18 pp 1.182
+plain Q long 159 fixed/spoiled 29 9 pp 12.579
+plain Q paired 755 fixed/spoiled 51 29 pp 2.914
+plain Q 0 -> 1 n 54 initial Dice 0.13672325398111249 median split 13.5 delay 69.0
+plain Q 1 -> 0 n 29 initial Dice 0.2142724129622238 median split 9.0 delay 145.0
+plain K all 760 fixed/spoiled 33 30 pp 0.395
+plain K short 590 fixed/spoiled 14 15 pp -0.169
+plain K long 159 fixed/spoiled 19 15 pp 2.516
+plain K paired 755 fixed/spoiled 33 30 pp 0.397
+plain K 0 -> 1 n 33 initial Dice 0.1447021186496861 median split 9.0 delay 82.0
+plain K 1 -> 0 n 30 initial Dice 0.16964019334795974 median split 10.0 delay 59.0
+LOBO plain Q all 762 native/H17/routed 522 547 540 on 417
+LOBO plain Q verified_edit 257 native/H17/routed 109 132 123 on 205
+LOBO plain K all 760 native/H17/routed 543 546 543 on 412
+LOBO plain K verified_edit 597 native/H17/routed 393 396 393 on 412
+rewind paired 710
+rewind Q within benchmark long-short pp 14.544 CI [4.666,24.696] {'AIME': [37, 46], 'LCB': [67, 46], 'MATH': [460, 16], 'Omni': [9, 19]}
+rewind K within benchmark long-short pp 1.519 CI [-8.918,11.883] {'AIME': [37, 46], 'LCB': [67, 46], 'MATH': [460, 16], 'Omni': [9, 19]}
+rewind interaction within benchmark long-short pp 13.025 CI [-1.557,28.229] {'AIME': [37, 46], 'LCB': [67, 46], 'MATH': [460, 16], 'Omni': [9, 19]}
+rewind Q all 728 fixed/spoiled 47 25 pp 3.022
+rewind Q short 580 fixed/spoiled 21 16 pp 0.862
+rewind Q long 138 fixed/spoiled 26 7 pp 13.768
+rewind Q paired 710 fixed/spoiled 44 24 pp 2.817
+rewind Q 0 -> 1 n 47 initial Dice 0.16049821088570615 median split 11.0 delay 65.0
+rewind Q 1 -> 0 n 25 initial Dice 0.22352359473403255 median split 9.0 delay 145.0
+rewind K all 736 fixed/spoiled 25 30 pp -0.679
+rewind K short 582 fixed/spoiled 10 14 pp -0.687
+rewind K long 143 fixed/spoiled 15 16 pp -0.699
+rewind K paired 710 fixed/spoiled 24 29 pp -0.704
+rewind K 0 -> 1 n 25 initial Dice 0.18576323930244554 median split 10.0 delay 73.5
+rewind K 1 -> 0 n 30 initial Dice 0.16298027913782562 median split 11.0 delay 76.0
+LOBO rewind Q all 728 native/H17/routed 522 544 539 on 337
+LOBO rewind Q verified_edit 225 native/H17/routed 109 127 121 on 138
+LOBO rewind K all 736 native/H17/routed 549 544 551 on 323
+LOBO rewind K verified_edit 574 native/H17/routed 399 394 401 on 323
+Retrospective Dice distance HC0 {'endpoint': 'plain', 'mode': 'Q', 'baseline': 'all', 'n': 744, 'gain_pp_per_01_distance': np.float64(-0.09514891496036343), 'lo': np.float64(-0.9114049180846456), 'hi': np.float64(0.7211070881639187)}
+Retrospective Dice distance HC0 {'endpoint': 'plain', 'mode': 'Q', 'baseline': 0, 'n': 229, 'gain_pp_per_01_distance': np.float64(4.593212283409127), 'lo': np.float64(2.582818951625546), 'hi': np.float64(6.603605615192707)}
+Retrospective Dice distance HC0 {'endpoint': 'plain', 'mode': 'Q', 'baseline': 1, 'n': 515, 'gain_pp_per_01_distance': np.float64(-1.577715555862994), 'lo': np.float64(-2.3073057216952053), 'hi': np.float64(-0.8481253900307828)}
+Retrospective Dice distance HC0 {'endpoint': 'plain', 'mode': 'K', 'baseline': 'all', 'n': 744, 'gain_pp_per_01_distance': np.float64(-0.6759730227319921), 'lo': np.float64(-1.413682105256374), 'hi': np.float64(0.061736059792389664)}
+Retrospective Dice distance HC0 {'endpoint': 'plain', 'mode': 'K', 'baseline': 0, 'n': 209, 'gain_pp_per_01_distance': np.float64(2.465958733738164), 'lo': np.float64(0.5448684207947982), 'hi': np.float64(4.387049046681531)}
+Retrospective Dice distance HC0 {'endpoint': 'plain', 'mode': 'K', 'baseline': 1, 'n': 535, 'gain_pp_per_01_distance': np.float64(-1.6539321272824579), 'lo': np.float64(-2.366877516907053), 'hi': np.float64(-0.9409867376578627)}
+Retrospective Dice distance HC0 {'endpoint': 'rewind', 'mode': 'Q', 'baseline': 'all', 'n': 700, 'gain_pp_per_01_distance': np.float64(0.005590064062384789), 'lo': np.float64(-0.7312883602749944), 'hi': np.float64(0.742468488399764)}
+Retrospective Dice distance HC0 {'endpoint': 'rewind', 'mode': 'Q', 'baseline': 0, 'n': 190, 'gain_pp_per_01_distance': np.float64(4.199251068805604), 'lo': np.float64(2.0108683215062735), 'hi': np.float64(6.387633816104934)}
+Retrospective Dice distance HC0 {'endpoint': 'rewind', 'mode': 'Q', 'baseline': 1, 'n': 510, 'gain_pp_per_01_distance': np.float64(-1.096547785424148), 'lo': np.float64(-1.7157443091733324), 'hi': np.float64(-0.47735126167496367)}
+Retrospective Dice distance HC0 {'endpoint': 'rewind', 'mode': 'K', 'baseline': 'all', 'n': 700, 'gain_pp_per_01_distance': np.float64(-1.1391755244496413), 'lo': np.float64(-1.8628286974154502), 'hi': np.float64(-0.4155223514838327)}
+Retrospective Dice distance HC0 {'endpoint': 'rewind', 'mode': 'K', 'baseline': 0, 'n': 167, 'gain_pp_per_01_distance': np.float64(1.3357202160139998), 'lo': np.float64(-0.6689776105382145), 'hi': np.float64(3.3404180425662138)}
+Retrospective Dice distance HC0 {'endpoint': 'rewind', 'mode': 'K', 'baseline': 1, 'n': 533, 'gain_pp_per_01_distance': np.float64(-1.7786324199674342), 'lo': np.float64(-2.5154704124571885), 'hi': np.float64(-1.0417944274776798)}
+Exploratory. CIs nominal, repeated looks. Unavailable split times omitted. No code execution of candidates. LOBO simulated at first edit, not a local causal effect.
+COMPLETE errors 0 see inventory.csv for coverage

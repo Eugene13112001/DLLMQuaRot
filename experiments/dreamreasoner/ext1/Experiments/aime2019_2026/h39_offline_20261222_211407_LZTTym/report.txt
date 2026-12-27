@@ -1,0 +1,56 @@
+H35 SHA256 0694b473b1c8b857f25a4367cb5aa12ffe1a3fc397fae9aa949e6df86f9f6253 BF lengths SHA256 6ca97c174a119813c85909319c51ccd9968c11702d1034eb4bc0b1183bc0f253 seed 20261223 bootstrap 50000 permutations 100000 3.11.18 (main, Oct 26 2026, 15:28:55) [GCC 13.3.0] 2.4.6 Linux-5.15.0-160-generic-x86_64-with-glibc2.39
+Verified 20 /226
+Verified 40 /226
+Verified 60 /226
+Verified 80 /226
+Verified 100 /226
+Verified 120 /226
+Verified 140 /226
+Verified 160 /226
+Verified 180 /226
+Verified 200 /226
+Verified 220 /226
+Verified 226/226 | passes 756531 gate 31138
+Events 31138 proposals 11128 H17 swaps 7008
+qumix_k4v4 H17 {'mode': 'qumix_k4v4', 'ds': 'all', 'rule': 'H17', 'mean_pp': np.float64(6.439559474540567), 'q_match_pct': np.float64(54.66148955440225), 'new_match_pct': np.float64(61.10104902894281), 'tasks': 113, 'active_tasks': 113, 'checks': 15417, 'swaps': 3981, 'fixed': 2216, 'spoiled': 1330, 'other': 435, 'net': 886, 'per100_swaps': 22.255714644561667, 'per100_checks': 5.746902769669845}
+qumix_k4v4 margin015 {'mode': 'qumix_k4v4', 'ds': 'all', 'rule': 'margin015', 'mean_pp': np.float64(6.0431091327637825), 'q_match_pct': np.float64(54.66148955440225), 'new_match_pct': np.float64(60.70459868716605), 'tasks': 113, 'active_tasks': 113, 'checks': 15417, 'swaps': 3299, 'fixed': 1909, 'spoiled': 1045, 'other': 345, 'net': 864, 'per100_swaps': 26.189754471051835, 'per100_checks': 5.604203152364273}
+dllm_kvq_k4v4 H17 {'mode': 'dllm_kvq_k4v4', 'ds': 'all', 'rule': 'H17', 'mean_pp': np.float64(3.7077171264601736), 'q_match_pct': np.float64(64.17827878304327), 'new_match_pct': np.float64(67.88599590950345), 'tasks': 113, 'active_tasks': 113, 'checks': 15721, 'swaps': 3027, 'fixed': 1758, 'spoiled': 1098, 'other': 171, 'net': 660, 'per100_swaps': 21.80376610505451, 'per100_checks': 4.198206220978309}
+dllm_kvq_k4v4 margin015 {'mode': 'dllm_kvq_k4v4', 'ds': 'all', 'rule': 'margin015', 'mean_pp': np.float64(3.9845959755636047), 'q_match_pct': np.float64(64.17827878304327), 'new_match_pct': np.float64(68.16287475860688), 'tasks': 113, 'active_tasks': 113, 'checks': 15721, 'swaps': 2320, 'fixed': 1430, 'spoiled': 781, 'other': 109, 'net': 649, 'per100_swaps': 27.974137931034484, 'per100_checks': 4.128236117295337}
+margin qumix_k4v4 all margin015_vs_010 n=102 delta=+22.7871 CI95=[+10.7509,+35.0501] p=0.000379996 Holm=0.000379996
+features qumix_k4v4 all margin015_all n=113 delta=+28.0626 CI95=[+20.3336,+35.6903] p=9.9999e-06 Holm=0.000119999
+features qumix_k4v4 all gap_le010 n=113 delta=+7.5506 CI95=[-0.9883,+16.3841] p=0.095619 Holm=0.191238
+features qumix_k4v4 all ratio_ge2 n=113 delta=+22.4142 CI95=[+13.7603,+30.5809] p=9.9999e-06 Holm=0.000119999
+features qumix_k4v4 all hidden_le16 n=113 delta=-0.7952 CI95=[-9.1679,+7.9527] p=0.857481 Holm=0.857481
+features qumix_k4v4 all margin015_no_tie n=102 delta=+25.5178 CI95=[+13.3020,+37.8405] p=8.99991e-05 Holm=0.000629994
+features qumix_k4v4 all margin015_same_tokens n=98 delta=+19.6849 CI95=[+5.6935,+33.8469] p=0.00701993 Holm=0.0280797
+fixed_rules qumix_k4v4 all H17-native n=113 delta=+6.4396 CI95=[+5.1090,+7.8037] p=9.9999e-06 Holm=9.9999e-05
+fixed_rules qumix_k4v4 all margin015-H17 n=113 delta=-0.3965 CI95=[-0.9360,+0.1365] p=0.150758 Holm=0.753792
+fixed_rules qumix_k4v4 all all_proposals-H17 n=113 delta=-0.1296 CI95=[-1.1798,+0.9590] p=0.821032 Holm=1
+fixed_rules qumix_k4v4 all ratio_2-H17 n=113 delta=-0.8761 CI95=[-1.6144,-0.1439] p=0.0195598 Holm=0.136919
+fixed_rules qumix_k4v4 all H17_ratio_2-H17 n=113 delta=-0.8946 CI95=[-1.5320,-0.2535] p=0.00647994 Holm=0.0518395
+margin dllm_kvq_k4v4 all margin015_vs_010 n=101 delta=+26.4004 CI95=[+14.8110,+38.2109] p=1.99998e-05 Holm=3.99996e-05
+features dllm_kvq_k4v4 all margin015_all n=112 delta=+32.3364 CI95=[+24.0549,+40.9517] p=9.9999e-06 Holm=0.000119999
+features dllm_kvq_k4v4 all gap_le010 n=110 delta=+15.3333 CI95=[+6.4640,+23.8754] p=0.000709993 Holm=0.00354996
+features dllm_kvq_k4v4 all ratio_ge2 n=111 delta=+31.6937 CI95=[+23.8691,+39.4388] p=9.9999e-06 Holm=0.000119999
+features dllm_kvq_k4v4 all hidden_le16 n=113 delta=-7.8930 CI95=[-15.9924,-0.0480] p=0.0569494 Holm=0.170848
+features dllm_kvq_k4v4 all margin015_no_tie n=101 delta=+29.5938 CI95=[+17.9994,+41.2356] p=1.99998e-05 Holm=0.000159998
+features dllm_kvq_k4v4 all margin015_same_tokens n=101 delta=+26.4147 CI95=[+14.1280,+38.8676] p=0.000109999 Holm=0.000659993
+fixed_rules dllm_kvq_k4v4 all H17-native n=113 delta=+3.7077 CI95=[+2.1580,+5.0824] p=9.9999e-06 Holm=9.9999e-05
+fixed_rules dllm_kvq_k4v4 all margin015-H17 n=113 delta=+0.2769 CI95=[-0.3526,+0.9926] p=0.445666 Holm=1
+fixed_rules dllm_kvq_k4v4 all all_proposals-H17 n=113 delta=-1.0628 CI95=[-2.3729,+0.0287] p=0.0795492 Holm=0.477295
+fixed_rules dllm_kvq_k4v4 all ratio_2-H17 n=113 delta=+0.1156 CI95=[-0.6854,+0.9704] p=0.789822 Holm=1
+fixed_rules dllm_kvq_k4v4 all H17_ratio_2-H17 n=113 delta=+0.0228 CI95=[-0.7155,+0.8317] p=0.95484 Holm=1
+transfer qumix_k4v4 omni shared_ratio_1-H17 n=30 delta=+1.4013 CI95=[-0.4794,+4.0892] p=0.288067 Holm=1
+transfer dllm_kvq_k4v4 omni shared_ratio_1-H17 n=30 delta=+1.1253 CI95=[-0.5099,+3.2816] p=0.308807 Holm=1
+transfer qumix_k4v4 omni qumix_k4v4_ratio_0.5-H17 n=30 delta=+0.4094 CI95=[-1.7143,+3.2139] p=0.853891 Holm=1
+transfer dllm_kvq_k4v4 omni dllm_kvq_k4v4_ratio_1-H17 n=30 delta=+1.1253 CI95=[-0.5103,+3.2762] p=0.308307 Holm=1
+transfer qumix_k4v4 aime shared_ratio_1.5-H17 n=83 delta=-0.4457 CI95=[-1.3194,+0.5022] p=0.351926 Holm=1
+transfer dllm_kvq_k4v4 aime shared_ratio_1.5-H17 n=83 delta=-0.2501 CI95=[-1.1547,+0.6339] p=0.595244 Holm=1
+transfer qumix_k4v4 aime qumix_k4v4_ratio_1.5-H17 n=83 delta=-0.4457 CI95=[-1.3161,+0.5141] p=0.353986 Holm=1
+transfer dllm_kvq_k4v4 aime dllm_kvq_k4v4_H17_ratio_1-H17 n=83 delta=+0.3261 CI95=[-0.0972,+0.7517] p=0.138739 Holm=1
+Shared transfer {'train': 'aime', 'test': 'omni', 'train_mode': 'shared', 'test_mode': 'qumix_k4v4', 'rule': 'ratio_1', 'train_pp': np.float64(5.869553066263702), 'test_pp': np.float64(7.240695911536139), 'baseline_pp': np.float64(5.839410329223864), 'diff_pp': np.float64(1.4012855823122747), 'swaps': 1094, 'tasks': 30}
+Shared transfer {'train': 'aime', 'test': 'omni', 'train_mode': 'shared', 'test_mode': 'dllm_kvq_k4v4', 'rule': 'ratio_1', 'train_pp': np.float64(5.869553066263702), 'test_pp': np.float64(2.590637130295855), 'baseline_pp': np.float64(1.4653348301654565), 'diff_pp': np.float64(1.1253023001303981), 'swaps': 826, 'tasks': 30}
+Shared transfer {'train': 'omni', 'test': 'aime', 'train_mode': 'shared', 'test_mode': 'qumix_k4v4', 'rule': 'ratio_1.5', 'train_pp': np.float64(4.961411978777158), 'test_pp': np.float64(6.210786747889413), 'baseline_pp': np.float64(6.656480852365881), 'diff_pp': np.float64(-0.4456941044764684), 'swaps': 2596, 'tasks': 83}
+Shared transfer {'train': 'omni', 'test': 'aime', 'train_mode': 'shared', 'test_mode': 'dllm_kvq_k4v4', 'rule': 'ratio_1.5', 'train_pp': np.float64(4.961411978777158), 'test_pp': np.float64(4.268108668252635), 'baseline_pp': np.float64(4.518216751626939), 'diff_pp': np.float64(-0.2501080833743031), 'swaps': 1970, 'tasks': 83}
+Selected rules maximize equal-task gain per check, ties favor fewer swaps. All results on frozen H17 states only. No new answer or speed estimates.
+COMPLETE

@@ -1,0 +1,344 @@
+2026-12-18 20:25:23.660439+00:00
+H17 rows: 149 /166
+H19 rows: 278 /332
+BF16 short: 37 long: 46
+Bootstrap: 50000
+
+============================================================================
+qumix_k4v4 | complete 65 /83
+============================================================================
+
+----------------------------------------------------------------------------
+ALL | n=65
+----------------------------------------------------------------------------
+IDs: [63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2033, 2037, 2038, 2039, 2040, 2041, 2042, 2044, 2045, 2048, 2049, 2050, 2051]
+Method     Correct    Accuracy   Delta pp   Fixed   Spoiled
+BF16        44/65        67.69%     +7.69      10       5
+K4V4        39/65        60.00%     +0.00       0       0
+H17         43/65        66.15%     +6.15       7       3
+H19A        40/65        61.54%     +1.54       4       3
+H19B        42/65        64.62%     +4.62       5       2
+
+Paired comparisons | exact McNemar
+H17 vs K4V4        W/L=7/3 delta=+6.15 pp CI [-3.08, +15.38] p=0.34375
+  Wins: [70, 77, 88, 2016, 2022, 2027, 2044]
+  Loss: [78, 2033, 2041]
+H19A vs K4V4       W/L=4/3 delta=+1.54 pp CI [-6.15, +9.23] p=1.00000
+H19B vs K4V4       W/L=5/2 delta=+4.62 pp CI [-3.08, +12.31] p=0.45312
+H19B vs H19A       W/L=5/3 delta=+3.08 pp CI [-4.62, +12.31] p=0.72656
+  Wins: [77, 2022, 2030, 2038, 2044]
+  Loss: [80, 88, 2018]
+H19B vs H17        W/L=3/4 delta=-1.54 pp CI [-9.23, +6.15] p=1.00000
+H17 vs H19A        W/L=7/4 delta=+4.62 pp CI [-4.62, +13.85] p=0.54883
+
+Factorial effects
+  Order only: H17-C             +6.15 pp  95% CI [-3.08, +15.38]
+  Token only: A-C               +1.54 pp  95% CI [-6.15, +9.23]
+  Order added: B-A              +3.08 pp  95% CI [-4.62, +12.31]
+  Token added: B-H17            -1.54 pp  95% CI [-9.23, +6.15]
+  Order average                 +4.62 pp  95% CI [-2.31, +11.54]
+  Token average                 +0.00 pp  95% CI [-5.38, +5.38]
+  Interaction: B-A-H17+C        -3.08 pp  95% CI [-15.38, +7.69]
+
+Four baseline groups
+Both correct         n= 34 C/H17/A/B=34/32/32/33
+Lost BF16            n= 10 C/H17/A/B=0/5/1/3
+Only K4V4 correct    n=  5 C/H17/A/B=5/4/4/4
+Both wrong           n= 16 C/H17/A/B=0/2/3/2
+
+Generation diagnostics
+H17      mean length=6379 mean NFE+checks=3324 cap24=6 cycles=2
+H19A     mean length=6986 mean NFE+checks=3475 cap24=4 cycles=4
+H19B     mean length=6737 mean NFE+checks=3383 cap24=5 cycles=4
+
+----------------------------------------------------------------------------
+SHORT BF16 <4096 | n=32
+----------------------------------------------------------------------------
+IDs: [65, 66, 67, 68, 69, 71, 72, 75, 79, 83, 84, 86, 87, 89, 2007, 2008, 2010, 2020, 2021, 2023, 2025, 2026, 2028, 2029, 2031, 2037, 2038, 2039, 2040, 2041, 2042, 2050]
+Method     Correct    Accuracy   Delta pp   Fixed   Spoiled
+BF16        29/32        90.62%     +6.25       3       1
+K4V4        27/32        84.38%     +0.00       0       0
+H17         26/32        81.25%     -3.12       0       1
+H19A        26/32        81.25%     -3.12       1       2
+H19B        27/32        84.38%     +0.00       1       1
+
+Paired comparisons | exact McNemar
+H17 vs K4V4        W/L=0/1 delta=-3.12 pp CI [-9.38, +0.00] p=1.00000
+  Wins: []
+  Loss: [2041]
+H19A vs K4V4       W/L=1/2 delta=-3.12 pp CI [-12.50, +6.25] p=1.00000
+H19B vs K4V4       W/L=1/1 delta=+0.00 pp CI [-9.38, +9.38] p=1.00000
+H19B vs H19A       W/L=1/0 delta=+3.12 pp CI [+0.00, +9.38] p=1.00000
+  Wins: [2038]
+  Loss: []
+H19B vs H17        W/L=1/0 delta=+3.12 pp CI [+0.00, +9.38] p=1.00000
+H17 vs H19A        W/L=1/1 delta=+0.00 pp CI [-9.38, +9.38] p=1.00000
+
+Factorial effects
+  Order only: H17-C             -3.12 pp  95% CI [-9.38, +0.00]
+  Token only: A-C               -3.12 pp  95% CI [-12.50, +6.25]
+  Order added: B-A              +3.12 pp  95% CI [+0.00, +9.38]
+  Token added: B-H17            +3.12 pp  95% CI [+0.00, +9.38]
+  Order average                 +0.00 pp  95% CI [-4.69, +4.69]
+  Token average                 +0.00 pp  95% CI [-6.25, +7.81]
+  Interaction: B-A-H17+C        +6.25 pp  95% CI [+0.00, +15.62]
+
+Four baseline groups
+Both correct         n= 26 C/H17/A/B=26/25/24/25
+Lost BF16            n=  3 C/H17/A/B=0/0/0/0
+Only K4V4 correct    n=  1 C/H17/A/B=1/1/1/1
+Both wrong           n=  2 C/H17/A/B=0/0/1/1
+
+Generation diagnostics
+H17      mean length=2256 mean NFE+checks=1202 cap24=0 cycles=0
+H19A     mean length=3271 mean NFE+checks=1488 cap24=1 cycles=1
+H19B     mean length=3243 mean NFE+checks=1383 cap24=1 cycles=1
+
+Mechanism patterns
+Only order fixes             0 []
+Only token fixes             1 [65]
+Both separately fix          0 []
+Only combination fixes       0 []
+Order spoils                 1 [2041]
+Token spoils                 2 [2038, 2041]
+Adding order helps           1 [2038]
+Adding order hurts           0 []
+
+----------------------------------------------------------------------------
+LONG BF16 >=4096 | n=33
+----------------------------------------------------------------------------
+IDs: [63, 64, 70, 73, 74, 76, 77, 78, 80, 81, 82, 85, 88, 2009, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2024, 2027, 2030, 2033, 2044, 2045, 2048, 2049, 2051]
+Method     Correct    Accuracy   Delta pp   Fixed   Spoiled
+BF16        15/33        45.45%     +9.09       7       4
+K4V4        12/33        36.36%     +0.00       0       0
+H17         17/33        51.52%    +15.15       7       2
+H19A        14/33        42.42%     +6.06       3       1
+H19B        15/33        45.45%     +9.09       4       1
+
+Paired comparisons | exact McNemar
+H17 vs K4V4        W/L=7/2 delta=+15.15 pp CI [-3.03, +33.33] p=0.17969
+  Wins: [70, 77, 88, 2016, 2022, 2027, 2044]
+  Loss: [78, 2033]
+H19A vs K4V4       W/L=3/1 delta=+6.06 pp CI [-6.06, +18.18] p=0.62500
+H19B vs K4V4       W/L=4/1 delta=+9.09 pp CI [-3.03, +21.21] p=0.37500
+H19B vs H19A       W/L=4/3 delta=+3.03 pp CI [-12.12, +18.18] p=1.00000
+  Wins: [77, 2022, 2030, 2044]
+  Loss: [80, 88, 2018]
+H19B vs H17        W/L=2/4 delta=-6.06 pp CI [-21.21, +9.09] p=0.68750
+H17 vs H19A        W/L=6/3 delta=+9.09 pp CI [-9.09, +27.27] p=0.50781
+
+Factorial effects
+  Order only: H17-C            +15.15 pp  95% CI [-3.03, +33.33]
+  Token only: A-C               +6.06 pp  95% CI [-6.06, +18.18]
+  Order added: B-A              +3.03 pp  95% CI [-12.12, +18.18]
+  Token added: B-H17            -6.06 pp  95% CI [-21.21, +9.09]
+  Order average                 +9.09 pp  95% CI [-3.03, +22.73]
+  Token average                 +0.00 pp  95% CI [-9.09, +9.09]
+  Interaction: B-A-H17+C       -12.12 pp  95% CI [-33.33, +6.06]
+
+Four baseline groups
+Both correct         n=  8 C/H17/A/B=8/7/8/8
+Lost BF16            n=  7 C/H17/A/B=0/5/1/3
+Only K4V4 correct    n=  4 C/H17/A/B=4/3/3/3
+Both wrong           n= 14 C/H17/A/B=0/2/2/1
+
+Generation diagnostics
+H17      mean length=10377 mean NFE+checks=5382 cap24=6 cycles=2
+H19A     mean length=10589 mean NFE+checks=5402 cap24=3 cycles=3
+H19B     mean length=10126 mean NFE+checks=5322 cap24=4 cycles=3
+
+Mechanism patterns
+Only order fixes             5 [77, 2016, 2022, 2027, 2044]
+Only token fixes             1 [2018]
+Both separately fix          2 [70, 88]
+Only combination fixes       0 []
+Order spoils                 2 [78, 2033]
+Token spoils                 1 [2030]
+Adding order helps           4 [77, 2022, 2030, 2044]
+Adding order hurts           3 [80, 88, 2018]
+
+=== LENGTH DEPENDENCE ===
+H17 vs control        short=-3.12 long=+15.15 difference=+18.28 pp CI [+0.09, +36.55]
+H19A vs control       short=-3.12 long=+6.06 difference=+9.19 pp CI [-6.16, +24.72]
+H19B vs control       short=+0.00 long=+9.09 difference=+9.09 pp CI [-6.25, +24.43]
+Order on top of A     short=+3.12 long=+3.03 difference=-0.09 pp CI [-18.18, +15.15]
+
+============================================================================
+dllm_kvq_k4v4 | complete 62 /83
+============================================================================
+
+----------------------------------------------------------------------------
+ALL | n=62
+----------------------------------------------------------------------------
+IDs: [63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2024, 2025, 2026, 2028, 2029, 2030, 2033, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2050]
+Method     Correct    Accuracy   Delta pp   Fixed   Spoiled
+BF16        41/62        66.13%     +4.84       9       6
+K4V4        38/62        61.29%     +0.00       0       0
+H17         39/62        62.90%     +1.61       5       4
+H19A        41/62        66.13%     +4.84       9       6
+H19B        39/62        62.90%     +1.61       5       4
+
+Paired comparisons | exact McNemar
+H17 vs K4V4        W/L=5/4 delta=+1.61 pp CI [-8.06, +11.29] p=1.00000
+  Wins: [64, 70, 2011, 2030, 2045]
+  Loss: [71, 79, 89, 2038]
+H19A vs K4V4       W/L=9/6 delta=+4.84 pp CI [-6.45, +17.74] p=0.60724
+H19B vs K4V4       W/L=5/4 delta=+1.61 pp CI [-8.06, +11.29] p=1.00000
+H19B vs H19A       W/L=5/7 delta=-3.23 pp CI [-14.52, +8.06] p=0.77441
+  Wins: [78, 2008, 2033, 2043, 2044]
+  Loss: [71, 85, 2015, 2016, 2028, 2047, 2050]
+H19B vs H17        W/L=3/3 delta=+0.00 pp CI [-8.06, +8.06] p=1.00000
+H17 vs H19A        W/L=6/8 delta=-3.23 pp CI [-14.52, +8.06] p=0.79053
+
+Factorial effects
+  Order only: H17-C             +1.61 pp  95% CI [-8.06, +11.29]
+  Token only: A-C               +4.84 pp  95% CI [-8.06, +17.74]
+  Order added: B-A              -3.23 pp  95% CI [-14.52, +8.06]
+  Token added: B-H17            +0.00 pp  95% CI [-8.06, +8.06]
+  Order average                 -0.81 pp  95% CI [-8.06, +6.45]
+  Token average                 +2.42 pp  95% CI [-5.65, +9.68]
+  Interaction: B-A-H17+C        -4.84 pp  95% CI [-17.74, +9.68]
+
+Four baseline groups
+Both correct         n= 32 C/H17/A/B=32/29/29/29
+Lost BF16            n=  9 C/H17/A/B=0/4/7/3
+Only K4V4 correct    n=  6 C/H17/A/B=6/5/3/5
+Both wrong           n= 15 C/H17/A/B=0/1/2/2
+
+Generation diagnostics
+H17      mean length=6304 mean NFE+checks=3150 cap24=4 cycles=4
+H19A     mean length=6548 mean NFE+checks=3148 cap24=5 cycles=4
+H19B     mean length=7169 mean NFE+checks=3353 cap24=5 cycles=4
+
+----------------------------------------------------------------------------
+SHORT BF16 <4096 | n=31
+----------------------------------------------------------------------------
+IDs: [65, 66, 67, 68, 69, 71, 72, 75, 79, 83, 84, 86, 87, 89, 2007, 2008, 2010, 2020, 2021, 2025, 2026, 2028, 2029, 2037, 2038, 2039, 2040, 2041, 2042, 2047, 2050]
+Method     Correct    Accuracy   Delta pp   Fixed   Spoiled
+BF16        28/31        90.32%     +3.23       3       2
+K4V4        27/31        87.10%     +0.00       0       0
+H17         23/31        74.19%    -12.90       0       4
+H19A        27/31        87.10%     +0.00       3       3
+H19B        24/31        77.42%     -9.68       0       3
+
+Paired comparisons | exact McNemar
+H17 vs K4V4        W/L=0/4 delta=-12.90 pp CI [-25.81, -3.23] p=0.12500
+  Wins: []
+  Loss: [71, 79, 89, 2038]
+H19A vs K4V4       W/L=3/3 delta=+0.00 pp CI [-16.13, +16.13] p=1.00000
+H19B vs K4V4       W/L=0/3 delta=-9.68 pp CI [-22.58, +0.00] p=0.25000
+H19B vs H19A       W/L=1/4 delta=-9.68 pp CI [-22.58, +3.23] p=0.37500
+  Wins: [2008]
+  Loss: [71, 2028, 2047, 2050]
+H19B vs H17        W/L=2/1 delta=+3.23 pp CI [-6.45, +12.90] p=1.00000
+H17 vs H19A        W/L=2/6 delta=-12.90 pp CI [-29.03, +3.23] p=0.28906
+
+Factorial effects
+  Order only: H17-C            -12.90 pp  95% CI [-25.81, -3.23]
+  Token only: A-C               +0.00 pp  95% CI [-16.13, +16.13]
+  Order added: B-A              -9.68 pp  95% CI [-22.58, +3.23]
+  Token added: B-H17            +3.23 pp  95% CI [-6.45, +12.90]
+  Order average                -11.29 pp  95% CI [-20.97, -1.61]
+  Token average                 +1.61 pp  95% CI [-9.68, +11.29]
+  Interaction: B-A-H17+C        +3.23 pp  95% CI [-12.90, +19.35]
+
+Four baseline groups
+Both correct         n= 25 C/H17/A/B=25/22/23/23
+Lost BF16            n=  3 C/H17/A/B=0/0/3/0
+Only K4V4 correct    n=  2 C/H17/A/B=2/1/1/1
+Both wrong           n=  1 C/H17/A/B=0/0/0/0
+
+Generation diagnostics
+H17      mean length=3141 mean NFE+checks=1392 cap24=1 cycles=1
+H19A     mean length=3265 mean NFE+checks=1536 cap24=1 cycles=1
+H19B     mean length=4629 mean NFE+checks=1741 cap24=2 cycles=2
+
+Mechanism patterns
+Only order fixes             0 []
+Only token fixes             3 [2028, 2047, 2050]
+Both separately fix          0 []
+Only combination fixes       0 []
+Order spoils                 4 [71, 79, 89, 2038]
+Token spoils                 3 [89, 2008, 2041]
+Adding order helps           1 [2008]
+Adding order hurts           4 [71, 2028, 2047, 2050]
+
+----------------------------------------------------------------------------
+LONG BF16 >=4096 | n=31
+----------------------------------------------------------------------------
+IDs: [63, 64, 70, 73, 74, 76, 77, 78, 80, 81, 82, 85, 88, 2009, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2024, 2030, 2033, 2043, 2044, 2045, 2046]
+Method     Correct    Accuracy   Delta pp   Fixed   Spoiled
+BF16        13/31        41.94%     +6.45       6       4
+K4V4        11/31        35.48%     +0.00       0       0
+H17         16/31        51.61%    +16.13       5       0
+H19A        14/31        45.16%     +9.68       6       3
+H19B        15/31        48.39%    +12.90       5       1
+
+Paired comparisons | exact McNemar
+H17 vs K4V4        W/L=5/0 delta=+16.13 pp CI [+3.23, +29.03] p=0.06250
+  Wins: [64, 70, 2011, 2030, 2045]
+  Loss: []
+H19A vs K4V4       W/L=6/3 delta=+9.68 pp CI [-9.68, +29.03] p=0.50781
+H19B vs K4V4       W/L=5/1 delta=+12.90 pp CI [+0.00, +29.03] p=0.21875
+H19B vs H19A       W/L=4/3 delta=+3.23 pp CI [-12.90, +19.35] p=1.00000
+  Wins: [78, 2033, 2043, 2044]
+  Loss: [85, 2015, 2016]
+H19B vs H17        W/L=1/2 delta=-3.23 pp CI [-12.90, +6.45] p=1.00000
+H17 vs H19A        W/L=4/2 delta=+6.45 pp CI [-9.68, +22.58] p=0.68750
+
+Factorial effects
+  Order only: H17-C            +16.13 pp  95% CI [+3.23, +29.03]
+  Token only: A-C               +9.68 pp  95% CI [-9.68, +29.03]
+  Order added: B-A              +3.23 pp  95% CI [-12.90, +19.35]
+  Token added: B-H17            -3.23 pp  95% CI [-12.90, +6.45]
+  Order average                 +9.68 pp  95% CI [-1.61, +19.35]
+  Token average                 +3.23 pp  95% CI [-8.06, +14.52]
+  Interaction: B-A-H17+C       -12.90 pp  95% CI [-35.48, +9.68]
+
+Four baseline groups
+Both correct         n=  7 C/H17/A/B=7/7/6/6
+Lost BF16            n=  6 C/H17/A/B=0/4/4/3
+Only K4V4 correct    n=  4 C/H17/A/B=4/4/2/4
+Both wrong           n= 14 C/H17/A/B=0/1/2/2
+
+Generation diagnostics
+H17      mean length=9468 mean NFE+checks=4909 cap24=3 cycles=3
+H19A     mean length=9830 mean NFE+checks=4760 cap24=4 cycles=3
+H19B     mean length=9708 mean NFE+checks=4965 cap24=3 cycles=2
+
+Mechanism patterns
+Only order fixes             1 [2011]
+Only token fixes             2 [85, 2015]
+Both separately fix          4 [64, 70, 2030, 2045]
+Only combination fixes       1 [2043]
+Order spoils                 0 []
+Token spoils                 3 [78, 2033, 2044]
+Adding order helps           4 [78, 2033, 2043, 2044]
+Adding order hurts           3 [85, 2015, 2016]
+
+=== LENGTH DEPENDENCE ===
+H17 vs control        short=-12.90 long=+16.13 difference=+29.03 pp CI [+12.90, +48.39]
+H19A vs control       short=+0.00 long=+9.68 difference=+9.68 pp CI [-12.90, +32.26]
+H19B vs control       short=-9.68 long=+12.90 difference=+22.58 pp CI [+6.45, +41.94]
+Order on top of A     short=-9.68 long=+3.23 difference=+12.90 pp CI [-9.68, +35.48]
+
+============================================================================
+Multiple comparisons | Holm correction across all paired tests
+dllm_kvq_k4v4 long H17 vs K4V4 p=0.062500 Holm=1.000000
+
+=== COMPLETENESS ===
+qumix_k4v4 complete 65 /83 short 32 /37 long 33 /46
+Missing IDs: [2032, 2034, 2043, 2046, 2047, 2052, 2053, 2054, 2055, 2056, 2057, 2058, 2059, 2060, 2061, 2062, 2063, 2064]
+dllm_kvq_k4v4 complete 62 /83 short 31 /37 long 31 /46
+Missing IDs: [2023, 2027, 2031, 2032, 2034, 2048, 2049, 2051, 2052, 2053, 2054, 2055, 2056, 2057, 2058, 2059, 2060, 2061, 2062, 2063, 2064]
+
+=== IDENTICAL IDs ACROSS BOTH QUANTIZERS ===
+qumix_k4v4 all n= 59 C/H17/A/B= [36, 39, 37, 39]
+dllm_kvq_k4v4 all n= 59 C/H17/A/B= [37, 38, 39, 37]
+qumix_k4v4 short n= 30 C/H17/A/B= [25, 24, 24, 25]
+dllm_kvq_k4v4 short n= 30 C/H17/A/B= [27, 23, 26, 24]
+qumix_k4v4 long n= 29 C/H17/A/B= [11, 15, 13, 14]
+dllm_kvq_k4v4 long n= 29 C/H17/A/B= [10, 15, 13, 13]
+
+Saved: /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/h17_h19_factorial_24k_20261218_202523_uLYz
+Intermediate analysis: incomplete runs may bias results.

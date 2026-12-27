@@ -1,0 +1,8 @@
+Omni-MATH pilot | cap 24576 | H21 offline | last boxed answer
+bf16 18/30 review=3 mean_length=7750.2
+dllm_kvq_k4v4_control 13/30 review=6 mean_length=11035.3
+dllm_kvq_k4v4_h17 13/30 review=4 mean_length=8381.8
+dllm_kvq_k4v4_h21_offline 13/30 review=4 mean_length=9190.4
+qumix_k4v4_control 13/30 review=5 mean_length=9491.5
+qumix_k4v4_h17 17/30 review=2 mean_length=6976.4
+qumix_k4v4_h21_offline 13/30 review=4 mean_length=8422.0

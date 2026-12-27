@@ -1,0 +1,63 @@
+H46 CPU 2026-12-25T09:22:34Z 3.11.18 2.4.6
+omni /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/dream_omni30_k4v4_h17_h21_24576_v1
+lcb /tmp/evgeniystep-dream-1043-v1/dream_h23_lcb_v6_175_k4v4_24576_v1
+math /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/dream_h43_math500_h17_h34d_24576_v1
+h44 /tmp/evgeniystep-dream-1043-v1/dream_h44_math500_native_24576_v1
+h45 /tmp/evgeniystep-dream-1043-v1/dream_h45_omni201_k4v4_h17_h34d_24576_v1
+h37 /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/dream_h37_native_rewind_24576_v2
+Checked 100 / 1950 errors 0
+Checked 200 / 1950 errors 0
+Review omni201_3742_dllm_kvq_k4v4 Traceback (most recent call last):
+  File "/data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/h46_offline_20261225_092234_Hcw4hR/analysis.py", line 361, in <module>
+    r['decision']=inspect(ds,i,m,j,r)
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/h46_offline_20261225_092234_Hcw4hR/analysis.py", line 338, in inspect
+    return outcome(r,a)
+           ^^^^^^^^^^^^
+  File "/data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/h46_offline_20261225_092234_Hcw4hR/analysis.py", line 296, in outcome
+    v=a['summary'];assert v['replay']==1
+                          ^^^^^^^^^^^^^^
+AssertionError
+
+Checked 300 / 1950 errors 1
+Checked 400 / 1950 errors 1
+Checked 500 / 1950 errors 1
+Checked 600 / 1950 errors 1
+Checked 700 / 1950 errors 1
+Checked 800 / 1950 errors 1
+Checked 900 / 1950 errors 1
+Checked 1000 / 1950 errors 1
+Checked 1100 / 1950 errors 1
+Checked 1200 / 1950 errors 1
+Checked 1300 / 1950 errors 1
+Checked 1400 / 1950 errors 1
+Checked 1500 / 1950 errors 1
+Checked 1600 / 1950 errors 1
+Checked 1700 / 1950 errors 1
+Checked 1800 / 1950 errors 1
+Checked 1900 / 1950 errors 1
+group=aime83 mode=qumix_k4v4 n=83 reuse=83 replay=0 extra_for_gate=0 missing_H17=0 pending=0 review=0 H17_on=54 proxy=0 graded=83 control=47 H46=55
+group=aime83 mode=dllm_kvq_k4v4 n=83 reuse=83 replay=0 extra_for_gate=0 missing_H17=0 pending=0 review=0 H17_on=57 proxy=0 graded=83 control=44 H46=54
+group=aime_extra mode=qumix_k4v4 n=6 reuse=1 replay=0 extra_for_gate=5 missing_H17=5 pending=0 review=0 H17_on=5 proxy=0 graded=1 control=1 H46=1
+group=aime_extra mode=dllm_kvq_k4v4 n=6 reuse=2 replay=0 extra_for_gate=4 missing_H17=4 pending=0 review=0 H17_on=4 proxy=0 graded=2 control=2 H46=2
+group=pilot10 mode=qumix_k4v4 n=10 reuse=10 replay=0 extra_for_gate=0 missing_H17=0 pending=0 review=0 H17_on=6 proxy=0 graded=10 control=6 H46=5
+group=pilot10 mode=dllm_kvq_k4v4 n=10 reuse=10 replay=0 extra_for_gate=0 missing_H17=0 pending=0 review=0 H17_on=9 proxy=0 graded=10 control=3 H46=5
+group=pilot20 mode=qumix_k4v4 n=20 reuse=20 replay=0 extra_for_gate=0 missing_H17=0 pending=0 review=0 H17_on=11 proxy=0 graded=20 control=7 H46=8
+group=pilot20 mode=dllm_kvq_k4v4 n=20 reuse=20 replay=0 extra_for_gate=0 missing_H17=0 pending=0 review=0 H17_on=13 proxy=0 graded=20 control=10 H46=10
+group=new181 mode=qumix_k4v4 n=181 reuse=6 replay=0 extra_for_gate=0 missing_H17=0 pending=175 review=0 H17_on=2 proxy=0 graded=6 control=3 H46=3
+group=new181 mode=dllm_kvq_k4v4 n=181 reuse=5 replay=0 extra_for_gate=0 missing_H17=0 pending=175 review=1 H17_on=4 proxy=0 graded=5 control=1 H46=2
+group=Omni201 mode=qumix_k4v4 n=201 reuse=26 replay=0 extra_for_gate=0 missing_H17=0 pending=175 review=0 H17_on=13 proxy=0 graded=26 control=10 H46=11
+group=Omni201 mode=dllm_kvq_k4v4 n=201 reuse=25 replay=0 extra_for_gate=0 missing_H17=0 pending=175 review=1 H17_on=17 proxy=0 graded=25 control=11 H46=12
+group=MATH500 mode=qumix_k4v4 n=500 reuse=496 replay=4 extra_for_gate=4 missing_H17=0 pending=0 review=0 H17_on=132 proxy=488 graded=496 control=398 H46=405
+group=MATH500 mode=dllm_kvq_k4v4 n=500 reuse=458 replay=0 extra_for_gate=0 missing_H17=0 pending=42 review=0 H17_on=416 proxy=220 graded=280 control=232 H46=235
+group=LCB175 mode=qumix_k4v4 n=175 reuse=131 replay=11 extra_for_gate=0 missing_H17=0 pending=33 review=0 H17_on=126 proxy=0 graded=0 control=0 H46=0
+group=LCB175 mode=dllm_kvq_k4v4 n=175 reuse=137 replay=5 extra_for_gate=5 missing_H17=0 pending=33 review=0 H17_on=26 proxy=0 graded=0 control=0 H46=0
+group=ALL mode=qumix_k4v4 n=975 reuse=747 replay=15 extra_for_gate=9 missing_H17=5 pending=208 review=0 H17_on=336 proxy=488 graded=616 control=462 H46=477
+group=ALL mode=dllm_kvq_k4v4 n=975 reuse=715 replay=5 extra_for_gate=9 missing_H17=4 pending=250 review=1 H17_on=529 proxy=220 graded=400 control=292 H46=308
+group=ALL mode=both n=1950 reuse=1462 replay=20 extra_for_gate=18 missing_H17=9 pending=458 review=1 H17_on=865 proxy=708 graded=1016 control=754 H46=785
+Incremental beyond H17+D assuming those branches will be available: 18
+Conditional proxy jobs by decision {'reuse': 666, 'pending_base': 42}
+Unique decisions {'missing_H17': 9, 'reuse': 1462, 'review_error': 1, 'pending_base': 458, 'replay': 20}
+Extra generations identified 29 including missing AIME H17 9 ; existing queues pending 458 ; review 1
+Conditional estimates where H17 first pass substitutes for native. No LCB execution or pass@1. Graded subset excludes unresolved and missing controls. Do not sum overlapping Omni groups.
+AIME83 uses leave-year-out. Pilot 62 excluded. Other sets frozen H21. Extra D after missing H17 or pending branches unknown.

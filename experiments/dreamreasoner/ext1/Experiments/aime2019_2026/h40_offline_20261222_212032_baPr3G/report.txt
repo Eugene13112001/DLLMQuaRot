@@ -1,0 +1,25 @@
+CPU only 3.11.18 (main, Oct 26 2026, 15:28:55) [GCC 13.3.0] 2.4.6 H35 0694b473b1c8b857f25a4367cb5aa12ffe1a3fc397fae9aa949e6df86f9f6253 H39 7b594764c6f50617f7c5991aec25941e740f2a19e85ecb6c61a25884556e7fe7
+Verified 20 /226 | reuse 0
+Verified 40 /226 | reuse 1
+Verified 60 /226 | reuse 1
+Verified 80 /226 | reuse 5
+Verified 100 /226 | reuse 5
+Verified 120 /226 | reuse 8
+Verified 140 /226 | reuse 8
+Verified 160 /226 | reuse 11
+Verified 180 /226 | reuse 13
+Verified 200 /226 | reuse 14
+Verified 220 /226 | reuse 15
+Verified 226/226 | 756531 passes | 31138 checks | H17 7008 -> Ratio-1 7326 on frozen states
+qumix_k4v4 aime reuse 7 / 83 (8.4%) need GPU 76 first add/drop 43 33 saved H17 passes+checks 5122 / 285554
+qumix_k4v4 omni reuse 1 / 30 (3.3%) need GPU 29 first add/drop 18 11 saved H17 passes+checks 651 / 105641
+qumix_k4v4 all reuse 8 / 113 (7.1%) need GPU 105 first add/drop 61 44 saved H17 passes+checks 5773 / 391195
+dllm_kvq_k4v4 aime reuse 7 / 83 (8.4%) need GPU 76 first add/drop 54 22 saved H17 passes+checks 3965 / 292784
+dllm_kvq_k4v4 omni reuse 0 / 30 (0.0%) need GPU 30 first add/drop 20 10 saved H17 passes+checks 0 / 103690
+dllm_kvq_k4v4 all reuse 7 / 113 (6.2%) need GPU 106 first add/drop 74 32 saved H17 passes+checks 3965 / 396474
+all aime reuse 14 / 166 (8.4%) need GPU 152 first add/drop 97 55 saved H17 passes+checks 9087 / 578338
+all omni reuse 1 / 60 (1.7%) need GPU 59 first add/drop 38 21 saved H17 passes+checks 651 / 209331
+all all reuse 15 / 226 (6.6%) need GPU 211 first add/drop 135 76 saved H17 passes+checks 9738 / 787669
+Tasks reusable on both 3 on one 9 neither 101
+TOTAL reuse 15 need generation 211 of 226
+No GPU launched. No accuracy estimate for changed trajectories. Work counts are not GPU time.

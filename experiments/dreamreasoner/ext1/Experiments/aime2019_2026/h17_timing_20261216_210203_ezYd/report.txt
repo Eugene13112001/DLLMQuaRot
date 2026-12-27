@@ -1,0 +1,100 @@
+Snapshot 135 /166
+Checked 20
+Checked 40
+Checked 60
+Checked 80
+Checked 100
+Checked 120
+
+=================================================================
+qumix_k4v4
+=================================================================
+
+ fixed n 9 reached late 8
+first_swap early/late/none 9 0 0
+first_change early/late/none 9 0 0
+first_diff early/late/none 9 0 0
+before swaps/checks 235 / 963 changed/scored 84 / 235 swaps/1K passes 11.08
+after swaps/checks 166 / 606 changed/scored 58 / 166 swaps/1K passes 10.96
+ID BF_len Q_len H17_len swaps<4K >=4K changed<4K >=4K first_swap first_change first_diff
+70 6766 16384 9407 29 38 11 8 187 283 252
+77 6160 7626 8555 16 25 3 6 242 3186 1395
+88 8971 13211 8547 46 30 18 14 319 671 684
+2016 16384 6285 6176 32 15 12 5 185 633 209
+2022 4783 4203 5153 24 0 5 0 57 57 80
+2027 6952 16384 11032 30 49 9 22 72 1000 224
+2038 2088 16384 3221 13 0 5 0 69 517 525
+2044 16384 16384 8074 14 7 5 2 33 33 40
+2048 6152 16384 5631 31 2 16 1 174 302 309
+
+ spoiled n 4 reached late 3
+first_swap early/late/none 4 0 0
+first_change early/late/none 4 0 0
+first_diff early/late/none 4 0 0
+before swaps/checks 66 / 224 changed/scored 19 / 66 swaps/1K passes 9.55
+after swaps/checks 104 / 360 changed/scored 36 / 104 swaps/1K passes 11.68
+ID BF_len Q_len H17_len swaps<4K >=4K changed<4K >=4K first_swap first_change first_diff
+78 15284 6207 16384 29 84 5 33 195 803 833
+2033 7283 5866 8430 18 20 6 3 45 45 67
+2041 2745 9390 2151 6 0 4 0 230 230 250
+2046 16384 5437 16384 13 0 4 0 917 1461 921
+
+ kept n 34 reached late 5
+first_swap early/late/none 34 0 0
+first_change early/late/none 31 0 3
+first_diff early/late/none 31 0 3
+before swaps/checks 437 / 1781 changed/scored 135 / 437 swaps/1K passes 9.44
+after swaps/checks 37 / 117 changed/scored 12 / 37 swaps/1K passes 11.13
+
+ wrong n 21 reached late 18
+first_swap early/late/none 21 0 0
+first_change early/late/none 19 0 2
+first_diff early/late/none 19 0 2
+before swaps/checks 496 / 2017 changed/scored 169 / 496 swaps/1K passes 10.51
+after swaps/checks 559 / 2052 changed/scored 223 / 559 swaps/1K passes 10.85
+
+=================================================================
+dllm_kvq_k4v4
+=================================================================
+
+ fixed n 6 reached late 4
+first_swap early/late/none 6 0 0
+first_change early/late/none 6 0 0
+first_diff early/late/none 6 0 0
+before swaps/checks 151 / 691 changed/scored 39 / 151 swaps/1K passes 9.96
+after swaps/checks 23 / 139 changed/scored 9 / 23 swaps/1K passes 5.51
+ID BF_len Q_len H17_len swaps<4K >=4K changed<4K >=4K first_swap first_change first_diff
+64 6224 3513 6398 27 3 6 0 103 103 118
+70 6766 11948 3753 21 0 4 0 219 1371 356
+2011 10328 16384 7150 36 12 9 7 57 1497 1503
+2024 16384 16384 7096 12 7 2 2 128 576 206
+2030 4249 3939 3850 28 0 7 0 80 80 95
+2045 6078 5162 4910 27 1 11 0 45 685 699
+
+ spoiled n 4 reached late 1
+first_swap early/late/none 4 0 0
+first_change early/late/none 4 0 0
+first_diff early/late/none 4 0 0
+before swaps/checks 55 / 269 changed/scored 20 / 55 swaps/1K passes 8.96
+after swaps/checks 0 / 3 changed/scored 0 / 0 swaps/1K passes 0.0
+ID BF_len Q_len H17_len swaps<4K >=4K changed<4K >=4K first_swap first_change first_diff
+71 1529 1687 1446 6 0 3 0 50 50 68
+79 2432 2337 2719 8 0 4 0 172 492 492
+89 2995 4442 16384 29 0 12 0 195 291 306
+2038 2088 2214 2230 12 0 1 0 37 37 64
+
+ kept n 33 reached late 12
+first_swap early/late/none 33 0 0
+first_change early/late/none 28 0 5
+first_diff early/late/none 29 0 4
+before swaps/checks 370 / 1826 changed/scored 124 / 370 swaps/1K passes 7.97
+after swaps/checks 88 / 363 changed/scored 31 / 88 swaps/1K passes 7.5
+
+ wrong n 24 reached late 20
+first_swap early/late/none 24 0 0
+first_change early/late/none 23 0 1
+first_diff early/late/none 23 0 1
+before swaps/checks 443 / 2424 changed/scored 124 / 443 swaps/1K passes 8.06
+after swaps/checks 476 / 2555 changed/scored 139 / 476 swaps/1K passes 7.52
+
+Verified 135 errors 0 crossing swaps 10

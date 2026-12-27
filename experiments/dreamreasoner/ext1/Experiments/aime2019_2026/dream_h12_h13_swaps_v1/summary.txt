@@ -1,0 +1,15 @@
+Saved 18/2136 | 89 IDs x 2 methods x 2 seeds x 2 caps x 3 policies
+qumix_k4v4 seed=0 complete=2
+low cap=1 correct=1 fixed=0 spoiled=0 exact3=1/2 BFcalls=11 swaps=2
+medium cap=1 correct=1 fixed=0 spoiled=0 exact3=1/2 BFcalls=12 swaps=2
+random cap=1 correct=1 fixed=0 spoiled=0 exact3=1/2 BFcalls=18 swaps=2
+low cap=4 correct=1 fixed=0 spoiled=0 exact3=1/2 BFcalls=79 swaps=8
+medium cap=4 correct=1 fixed=0 spoiled=0 exact3=1/2 BFcalls=143 swaps=8
+random cap=4 correct=1 fixed=0 spoiled=0 exact3=1/2 BFcalls=58 swaps=8
+dllm_kvq_k4v4 seed=0 complete=1
+low cap=1 correct=1 fixed=0 spoiled=0 exact3=1/1 BFcalls=6 swaps=1
+medium cap=1 correct=1 fixed=0 spoiled=0 exact3=1/1 BFcalls=1 swaps=1
+random cap=1 correct=1 fixed=0 spoiled=0 exact3=1/1 BFcalls=1 swaps=1
+low cap=4 correct=1 fixed=0 spoiled=0 exact3=1/1 BFcalls=22 swaps=4
+medium cap=4 correct=1 fixed=0 spoiled=0 exact3=1/1 BFcalls=27 swaps=4
+random cap=4 correct=1 fixed=0 spoiled=0 exact3=1/1 BFcalls=38 swaps=4

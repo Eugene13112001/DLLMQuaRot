@@ -1,0 +1,27 @@
+H42 CPU 2026-12-23T21:54:54Z ready JSON 556 pending 319 of 875
+Scanned 50 / 556 invalid 0
+Scanned 100 / 556 invalid 0
+Scanned 150 / 556 invalid 0
+Scanned 200 / 556 invalid 0
+Scanned 250 / 556 invalid 0
+Scanned 300 / 556 invalid 0
+Scanned 350 / 556 invalid 0
+Scanned 400 / 556 invalid 0
+Scanned 450 / 556 invalid 0
+Scanned 500 / 556 invalid 0
+Scanned 550 / 556 invalid 0
+Scanned 556 / 556 invalid 0
+Verified 556 invalid 0 pending 319 complete questions 111
+bf16 n=112 terminal=8 alarms=8 alarm_nonterminal=0 terminal_no_alarm=0 reuse=104 review=0 replay=8 replay_ids=8
+qumix_k4v4_control n=111 terminal=12 alarms=12 alarm_nonterminal=0 terminal_no_alarm=0 reuse=99 review=0 replay=12 replay_ids=12
+qumix_k4v4_h17 n=111 terminal=9 alarms=10 alarm_nonterminal=1 terminal_no_alarm=0 reuse=101 review=0 replay=10 replay_ids=10
+dllm_kvq_k4v4_control n=111 terminal=6 alarms=6 alarm_nonterminal=0 terminal_no_alarm=0 reuse=105 review=0 replay=6 replay_ids=6
+dllm_kvq_k4v4_h17 n=111 terminal=10 alarms=10 alarm_nonterminal=0 terminal_no_alarm=0 reuse=101 review=0 replay=10 replay_ids=10
+H17 n=222 terminal=19 alarms=20 alarm_nonterminal=1 terminal_no_alarm=0 reuse=202 review=0 replay=20 replay_ids=16
+control n=222 terminal=18 alarms=18 alarm_nonterminal=0 terminal_no_alarm=0 reuse=204 review=0 replay=18 replay_ids=15
+ALL n=556 terminal=45 alarms=46 alarm_nonterminal=1 terminal_no_alarm=0 reuse=510 review=0 replay=46 replay_ids=30
+H21 references 222 extra beyond ALL 0
+H17 + D additional generations 20
+ALL five arms additional generations 46
+Decision counts {'no_alarm': 510, 'replay': 46}
+Counts cover verified snapshot only. Review and invalid rows excluded. No GPU or candidate execution. No pass@1.

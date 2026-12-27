@@ -1,0 +1,121 @@
+H47 CPU 2026-12-25T10:40:11Z 3.11.18 2.4.6
+omni /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/dream_omni30_k4v4_h17_h21_24576_v1
+lcb /tmp/evgeniystep-dream-1043-v1/dream_h23_lcb_v6_175_k4v4_24576_v1
+math /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/dream_h43_math500_h17_h34d_24576_v1
+h44 /tmp/evgeniystep-dream-1043-v1/dream_h44_math500_native_24576_v1
+h45 /tmp/evgeniystep-dream-1043-v1/dream_h45_omni201_k4v4_h17_h34d_24576_v1
+h37 /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/dream_h37_native_rewind_24576_v2
+Checked 100 / 1950 issues 0
+Checked 200 / 1950 issues 0
+Checked 300 / 1950 issues 0
+Checked 400 / 1950 issues 0
+Checked 500 / 1950 issues 0
+Checked 600 / 1950 issues 0
+Checked 700 / 1950 issues 0
+Checked 800 / 1950 issues 0
+Checked 900 / 1950 issues 0
+Checked 1000 / 1950 issues 0
+Checked 1100 / 1950 issues 0
+Checked 1200 / 1950 issues 0
+Checked 1300 / 1950 issues 0
+Checked 1400 / 1950 issues 0
+Checked 1500 / 1950 issues 0
+Checked 1600 / 1950 issues 0
+Checked 1700 / 1950 issues 0
+Checked 1800 / 1950 issues 0
+Checked 1900 / 1950 issues 0
+Coverage Counter({'ready': 1547, 'pending': 403}) first Counter({'matched': 1046, 'proxy': 489, None: 403, 'control_only': 12}) prefix Counter({'matched': 1046, 'proxy': 489, None: 415})
+Fit A held out 0 AIME IDs 83
+Fit A held out 2024 AIME IDs 56
+Fit A held out 2025 AIME IDs 55
+Fit A held out 2026 AIME IDs 55
+Fit B held out 0 AIME IDs 83
+Fit B held out 2024 AIME IDs 56
+Fit B held out 2025 AIME IDs 55
+Fit B held out 2026 AIME IDs 55
+Fit C held out 0 AIME IDs 83
+Fit C held out 2024 AIME IDs 56
+Fit C held out 2025 AIME IDs 55
+Fit C held out 2026 AIME IDs 55
+aime83 qumix_k4v4 available common pairs 83 of 83
+first_matched B ON 54 / 83 loops 12 / 83 base/H17/gated 47/50/51 of 83 D common 83 53 55
+including_proxy H21 ON 54 / 83 loops 9 / 83 base/H17/gated 47/50/51 of 83 D common 83 53 55
+including_proxy A ON 56 / 83 loops 12 / 83 base/H17/gated 47/50/50 of 83 D common 83 53 54
+including_proxy B ON 54 / 83 loops 12 / 83 base/H17/gated 47/50/51 of 83 D common 83 53 55
+including_proxy C ON 70 / 83 loops 8 / 83 base/H17/gated 47/50/49 of 83 D common 83 53 52
+aime83 dllm_kvq_k4v4 available common pairs 83 of 83
+first_matched B ON 54 / 83 loops 9 / 83 base/H17/gated 44/49/49 of 83 D common 83 51 53
+including_proxy H21 ON 57 / 83 loops 8 / 83 base/H17/gated 44/49/50 of 83 D common 83 51 54
+including_proxy A ON 56 / 83 loops 9 / 83 base/H17/gated 44/49/50 of 83 D common 83 51 54
+including_proxy B ON 54 / 83 loops 9 / 83 base/H17/gated 44/49/49 of 83 D common 83 51 53
+including_proxy C ON 70 / 83 loops 9 / 83 base/H17/gated 44/49/50 of 83 D common 83 51 52
+extra6 qumix_k4v4 available common pairs 0 of 6
+extra6 dllm_kvq_k4v4 available common pairs 0 of 6
+omni30 qumix_k4v4 available common pairs 30 of 30
+first_matched B ON 21 / 30 loops 2 / 30 base/H17/gated 13/17/16 of 30 D common 30 17 16
+including_proxy H21 ON 17 / 30 loops 2 / 30 base/H17/gated 13/17/13 of 30 D common 30 17 13
+including_proxy A ON 21 / 30 loops 3 / 30 base/H17/gated 13/17/15 of 30 D common 30 17 15
+including_proxy B ON 21 / 30 loops 2 / 30 base/H17/gated 13/17/16 of 30 D common 30 17 16
+including_proxy C ON 21 / 30 loops 2 / 30 base/H17/gated 13/17/15 of 30 D common 30 17 15
+omni30 dllm_kvq_k4v4 available common pairs 30 of 30
+first_matched B ON 21 / 30 loops 4 / 30 base/H17/gated 13/13/12 of 30 D common 30 15 15
+including_proxy H21 ON 22 / 30 loops 3 / 30 base/H17/gated 13/13/13 of 30 D common 30 15 15
+including_proxy A ON 22 / 30 loops 3 / 30 base/H17/gated 13/13/13 of 30 D common 30 15 15
+including_proxy B ON 21 / 30 loops 4 / 30 base/H17/gated 13/13/12 of 30 D common 30 15 15
+including_proxy C ON 24 / 30 loops 4 / 30 base/H17/gated 13/13/12 of 30 D common 30 15 15
+omni_new qumix_k4v4 available common pairs 6 of 181
+first_matched B ON 3 / 6 loops 1 / 6 base/H17/gated 3/3/3 of 6 D common 6 3 3
+including_proxy H21 ON 2 / 6 loops 0 / 6 base/H17/gated 3/3/3 of 6 D common 6 3 3
+including_proxy A ON 3 / 6 loops 1 / 6 base/H17/gated 3/3/3 of 6 D common 6 3 3
+including_proxy B ON 3 / 6 loops 1 / 6 base/H17/gated 3/3/3 of 6 D common 6 3 3
+including_proxy C ON 5 / 6 loops 0 / 6 base/H17/gated 3/3/3 of 6 D common 6 3 3
+omni_new dllm_kvq_k4v4 available common pairs 6 of 181
+first_matched B ON 3 / 6 loops 1 / 6 base/H17/gated 1/2/2 of 6 D common 4 1 1
+including_proxy H21 ON 4 / 6 loops 1 / 6 base/H17/gated 1/2/2 of 6 D common 4 1 1
+including_proxy A ON 3 / 6 loops 1 / 6 base/H17/gated 1/2/2 of 6 D common 4 1 1
+including_proxy B ON 3 / 6 loops 1 / 6 base/H17/gated 1/2/2 of 6 D common 4 1 1
+including_proxy C ON 5 / 6 loops 2 / 6 base/H17/gated 1/2/2 of 6 D common 4 1 1
+omni201 qumix_k4v4 available common pairs 26 of 201
+first_matched B ON 17 / 26 loops 3 / 26 base/H17/gated 10/15/14 of 26 D common 26 15 14
+including_proxy H21 ON 13 / 26 loops 2 / 26 base/H17/gated 10/15/11 of 26 D common 26 15 11
+including_proxy A ON 16 / 26 loops 4 / 26 base/H17/gated 10/15/13 of 26 D common 26 15 13
+including_proxy B ON 17 / 26 loops 3 / 26 base/H17/gated 10/15/14 of 26 D common 26 15 14
+including_proxy C ON 20 / 26 loops 2 / 26 base/H17/gated 10/15/13 of 26 D common 26 15 13
+omni201 dllm_kvq_k4v4 available common pairs 26 of 201
+first_matched B ON 17 / 26 loops 4 / 26 base/H17/gated 11/10/10 of 26 D common 24 11 11
+including_proxy H21 ON 17 / 26 loops 4 / 26 base/H17/gated 11/10/10 of 26 D common 24 11 11
+including_proxy A ON 17 / 26 loops 4 / 26 base/H17/gated 11/10/10 of 26 D common 24 11 11
+including_proxy B ON 17 / 26 loops 4 / 26 base/H17/gated 11/10/10 of 26 D common 24 11 11
+including_proxy C ON 20 / 26 loops 6 / 26 base/H17/gated 11/10/9 of 26 D common 24 11 11
+math500 qumix_k4v4 available common pairs 500 of 500
+first_matched B ON 11 / 12 loops 6 / 12 base/H17/gated 0/6/5 of 12 D common 1 1 1
+including_proxy H21 ON 132 / 500 loops 12 / 500 base/H17/gated 398/406/402 of 500 D common 488 403 401
+including_proxy A ON 412 / 500 loops 11 / 500 base/H17/gated 398/406/402 of 500 D common 488 403 400
+including_proxy B ON 378 / 500 loops 11 / 500 base/H17/gated 398/406/402 of 500 D common 488 403 400
+including_proxy C ON 289 / 500 loops 11 / 500 base/H17/gated 398/406/400 of 500 D common 488 403 399
+math500 dllm_kvq_k4v4 available common pairs 500 of 500
+first_matched B ON 378 / 499 loops 5 / 499 base/H17/gated 409/414/414 of 499 D common 493 411 411
+including_proxy H21 ON 416 / 500 loops 5 / 499 base/H17/gated 409/414/414 of 499 D common 493 411 411
+including_proxy A ON 413 / 500 loops 5 / 499 base/H17/gated 409/414/412 of 499 D common 493 411 409
+including_proxy B ON 379 / 500 loops 5 / 499 base/H17/gated 409/414/414 of 499 D common 493 411 411
+including_proxy C ON 286 / 500 loops 8 / 499 base/H17/gated 409/414/413 of 499 D common 493 411 411
+lcb qumix_k4v4 available common pairs 149 of 175
+including_proxy H21 ON 131 / 149 loops 10 / 149 base/H17/gated ungraded D common 0 0 0
+including_proxy A ON 98 / 149 loops 11 / 149 base/H17/gated ungraded D common 0 0 0
+including_proxy B ON 120 / 149 loops 9 / 149 base/H17/gated ungraded D common 0 0 0
+including_proxy C ON 123 / 149 loops 9 / 149 base/H17/gated ungraded D common 0 0 0
+lcb dllm_kvq_k4v4 available common pairs 148 of 175
+including_proxy H21 ON 28 / 148 loops 5 / 148 base/H17/gated ungraded D common 0 0 0
+including_proxy A ON 99 / 148 loops 9 / 148 base/H17/gated ungraded D common 0 0 0
+including_proxy B ON 119 / 148 loops 11 / 148 base/H17/gated ungraded D common 0 0 0
+including_proxy C ON 129 / 148 loops 11 / 148 base/H17/gated ungraded D common 0 0 0
+Primary interim {'group': 'math500', 'mode': 'qumix_k4v4', 'subset': 'first_matched', 'variant': 'B', 'vs': 'control', 'n': 12, 'wins': 5, 'losses': 0, 'delta_pp': 41.666666666666664, 'raw_p': 0.0625, 'holm4': 0.25}
+Primary interim {'group': 'math500', 'mode': 'dllm_kvq_k4v4', 'subset': 'first_matched', 'variant': 'B', 'vs': 'control', 'n': 499, 'wins': 9, 'losses': 4, 'delta_pp': 1.002004008016032, 'raw_p': 0.266845703125, 'holm4': 0.800537109375}
+Primary interim {'group': 'omni_new', 'mode': 'qumix_k4v4', 'subset': 'first_matched', 'variant': 'B', 'vs': 'control', 'n': 6, 'wins': 0, 'losses': 0, 'delta_pp': 0.0, 'raw_p': 1.0, 'holm4': 1}
+Primary interim {'group': 'omni_new', 'mode': 'dllm_kvq_k4v4', 'subset': 'first_matched', 'variant': 'B', 'vs': 'control', 'n': 6, 'wins': 1, 'losses': 0, 'delta_pp': 16.666666666666668, 'raw_p': 1.0, 'holm4': 1}
+Coverage {'variant': 'H21', 'unavailable': 403, 'missing_H17': 9, 'reuse': 1517, 'replay': 21}
+Coverage {'variant': 'A', 'unavailable': 403, 'reuse': 1516, 'missing_H17': 8, 'replay': 23}
+Coverage {'variant': 'B', 'unavailable': 403, 'reuse': 1517, 'missing_H17': 8, 'replay': 22}
+Coverage {'variant': 'C', 'unavailable': 415, 'reuse': 1507, 'replay': 26, 'review_missing_trace': 1, 'pending': 1}
+Unique additional jobs across A/B/C 45
+No GPU. No generated code executed. No LCB pass@1. No new outcomes imputed. C is conditional on probes not changing native state. Proxies separate. No significance claims from interim results.

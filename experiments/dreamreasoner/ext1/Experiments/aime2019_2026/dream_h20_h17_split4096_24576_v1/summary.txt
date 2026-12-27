@@ -1,0 +1,8 @@
+Checked 332/332 | H20 | cap 24576 | split 4096
+GPU completed 164/164 | reused 168 | remaining 0
+qumix_k4v4 all n=83 K4V4/H17/early/late/BF16=[47, 50, 48, 45, 55]
+qumix_k4v4 short n=37 K4V4/H17/early/late/BF16=[31, 29, 29, 30, 33]
+qumix_k4v4 long n=46 K4V4/H17/early/late/BF16=[16, 21, 19, 15, 22]
+dllm_kvq_k4v4 all n=83 K4V4/H17/early/late/BF16=[44, 49, 47, 46, 55]
+dllm_kvq_k4v4 short n=37 K4V4/H17/early/late/BF16=[29, 28, 27, 30, 33]
+dllm_kvq_k4v4 long n=46 K4V4/H17/early/late/BF16=[15, 21, 20, 16, 22]

@@ -1,0 +1,1 @@
+{"block":32,"cap":24576,"code":"230a658767905f8eeb679016d38089f874896803214c8bd4dbd5b65e008f0be3","model":"Dream-org/DreamReasoner-8B","probe":"37f4190111f74993956ab26415068e97d5a4fdfddec5fab283dcfdfce3b87984","revision":"ed62b1d2c82ccd234b05ed2463b4c0ee640f2068","teacher":"H17","threshold":0.9,"tie":"prefer Q then lower index","torch":"2.7.1+cu126"}

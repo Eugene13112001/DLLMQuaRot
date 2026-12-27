@@ -1,0 +1,96 @@
+H35 SHA256 0694b473b1c8b857f25a4367cb5aa12ffe1a3fc397fae9aa949e6df86f9f6253 BF lengths SHA256 6ca97c174a119813c85909319c51ccd9968c11702d1034eb4bc0b1183bc0f253 seed 59001 bootstrap 5000 3.11.18 (main, Oct 26 2026, 15:28:55) [GCC 13.3.0] 2.4.6 Linux-5.15.0-160-generic-x86_64-with-glibc2.39
+Verified 20 /226
+Verified 40 /226
+Verified 60 /226
+Verified 80 /226
+Verified 100 /226
+Verified 120 /226
+Verified 140 /226
+Verified 160 /226
+Verified 180 /226
+Verified 200 /226
+Verified 220 /226
+Verified 226/226 | passes 756531 gate 31138
+{'dest': 'qumix_k4v4', 'scope': 'all', 'method': 'native', 'n': 5958, 'swaps': 0, 'fixed': 0, 'spoiled': 0, 'other': 0, 'miss': 3782, 'hits': 2176, 'top1_pct': np.float64(36.5223), 'net': 0}
+{'dest': 'qumix_k4v4', 'scope': 'all', 'method': 'H17', 'n': 5958, 'swaps': 3981, 'fixed': 2216, 'spoiled': 1330, 'other': 435, 'miss': 1131, 'hits': 3062, 'top1_pct': np.float64(51.3931), 'net': 886}
+{'dest': 'qumix_k4v4', 'scope': 'all', 'method': 'accept_all', 'n': 5958, 'swaps': 5958, 'fixed': 3002, 'spoiled': 2176, 'other': 780, 'miss': 0, 'hits': 3002, 'top1_pct': np.float64(50.386), 'net': 826}
+{'dest': 'qumix_k4v4', 'scope': 'all', 'method': 'oracle', 'n': 5958, 'swaps': 3002, 'fixed': 3002, 'spoiled': 0, 'other': 0, 'miss': 780, 'hits': 5178, 'top1_pct': np.float64(86.9084), 'net': 3002}
+{'dest': 'dllm_kvq_k4v4', 'scope': 'all', 'method': 'native', 'n': 5170, 'swaps': 0, 'fixed': 0, 'spoiled': 0, 'other': 0, 'miss': 3033, 'hits': 2137, 'top1_pct': np.float64(41.3346), 'net': 0}
+{'dest': 'dllm_kvq_k4v4', 'scope': 'all', 'method': 'H17', 'n': 5170, 'swaps': 3027, 'fixed': 1758, 'spoiled': 1098, 'other': 171, 'miss': 1104, 'hits': 2797, 'top1_pct': np.float64(54.1006), 'net': 660}
+{'dest': 'dllm_kvq_k4v4', 'scope': 'all', 'method': 'accept_all', 'n': 5170, 'swaps': 5170, 'fixed': 2687, 'spoiled': 2137, 'other': 346, 'miss': 0, 'hits': 2687, 'top1_pct': np.float64(51.9729), 'net': 550}
+{'dest': 'dllm_kvq_k4v4', 'scope': 'all', 'method': 'oracle', 'n': 5170, 'swaps': 2687, 'fixed': 2687, 'spoiled': 0, 'other': 0, 'miss': 346, 'hits': 4824, 'top1_pct': np.float64(93.3075), 'net': 2687}
+Proposals 11128 directional 10002 outside 1126
+within qumix_k4v4 A net 963 H17 886 delta pp 1.2924 CI 0.2279 2.3408 AUC 0.6317471869244033
+cross_quant dllm_kvq_k4v4 A net 673 H17 660 delta pp 0.2515 CI -1.2204 1.8026 AUC 0.6133744354653744
+within qumix_k4v4 B net 947 H17 886 delta pp 1.0238 CI -0.0816 2.1105 AUC 0.6355274486126896
+cross_quant dllm_kvq_k4v4 B net 699 H17 660 delta pp 0.7544 CI -0.6487 2.1708 AUC 0.6238747403179906
+within qumix_k4v4 C net 964 H17 886 delta pp 1.3092 CI 0.1144 2.5619 AUC 0.6341807667437395
+cross_quant dllm_kvq_k4v4 C net 647 H17 660 delta pp -0.2515 CI -1.6214 1.1308 AUC 0.6127267651541182
+cross_bench qumix_k4v4 A net 935 H17 886 delta pp 0.8224 CI -0.2912 1.9263 AUC 0.6205296346553278
+both dllm_kvq_k4v4 A net 633 H17 660 delta pp -0.5222 CI -1.9463 0.9638 AUC 0.6137053237663657
+cross_bench qumix_k4v4 B net 892 H17 886 delta pp 0.1007 CI -1.0432 1.235 AUC 0.6240200313761414
+both dllm_kvq_k4v4 B net 682 H17 660 delta pp 0.4255 CI -0.9535 1.8822 AUC 0.6176394985892838
+cross_bench qumix_k4v4 C net 925 H17 886 delta pp 0.6546 CI -0.6006 1.9146 AUC 0.6245780998941882
+both dllm_kvq_k4v4 C net 670 H17 660 delta pp 0.1934 CI -1.1441 1.589 AUC 0.6174262497868818
+cross_quant qumix_k4v4 A net 926 H17 886 delta pp 0.6714 CI -0.3375 1.7248 AUC 0.6310058000548654
+within dllm_kvq_k4v4 A net 695 H17 660 delta pp 0.677 CI -0.6071 1.9775 AUC 0.6223388961461788
+cross_quant qumix_k4v4 B net 915 H17 886 delta pp 0.4867 CI -0.4546 1.4318 AUC 0.6237598647470314
+within dllm_kvq_k4v4 B net 700 H17 660 delta pp 0.7737 CI -0.5215 2.0247 AUC 0.6221158077706157
+cross_quant qumix_k4v4 C net 925 H17 886 delta pp 0.6546 CI -0.3968 1.6821 AUC 0.6269656013637966
+within dllm_kvq_k4v4 C net 699 H17 660 delta pp 0.7544 CI -0.3082 1.875 AUC 0.6202398452557323
+both qumix_k4v4 A net 924 H17 886 delta pp 0.6378 CI -0.3636 1.6849 AUC 0.6263393338264687
+cross_bench dllm_kvq_k4v4 A net 658 H17 660 delta pp -0.0387 CI -1.3946 1.4801 AUC 0.6084415875045431
+both qumix_k4v4 B net 941 H17 886 delta pp 0.9231 CI -0.0914 2.0048 AUC 0.6238839395060156
+cross_bench dllm_kvq_k4v4 B net 697 H17 660 delta pp 0.7157 CI -0.6873 2.0973 AUC 0.6214772804255712
+both qumix_k4v4 C net 924 H17 886 delta pp 0.6378 CI -0.3018 1.5699 AUC 0.6267823595544147
+cross_bench dllm_kvq_k4v4 C net 637 H17 660 delta pp -0.4449 CI -1.7673 0.9563 AUC 0.6112825247961597
+pooled qumix_k4v4 A net 959 H17 886 delta pp 1.2252 CI 0.2209 2.3006 AUC 0.6342208748089508
+pooled dllm_kvq_k4v4 A net 702 H17 660 delta pp 0.8124 CI -0.497 2.2525 AUC 0.6234337881189853
+pooled qumix_k4v4 B net 955 H17 886 delta pp 1.1581 CI 0.1859 2.1203 AUC 0.6353419105400321
+pooled dllm_kvq_k4v4 B net 727 H17 660 delta pp 1.2959 CI -0.0515 2.655 AUC 0.6279215042391145
+pooled qumix_k4v4 C net 967 H17 886 delta pp 1.3595 CI 0.3163 2.5059 AUC 0.6380557875631931
+pooled dllm_kvq_k4v4 C net 711 H17 660 delta pp 0.9865 CI -0.4304 2.4731 AUC 0.6241312658271276
+pooled_bench qumix_k4v4 A net 897 H17 886 delta pp 0.1846 CI -0.8375 1.2441 AUC 0.6287863850570208
+pooled_bench dllm_kvq_k4v4 A net 700 H17 660 delta pp 0.7737 CI -0.6336 2.1887 AUC 0.619163761670561
+pooled_bench qumix_k4v4 B net 968 H17 886 delta pp 1.3763 CI 0.2603 2.5218 AUC 0.6330611087706235
+pooled_bench dllm_kvq_k4v4 B net 687 H17 660 delta pp 0.5222 CI -0.8453 1.8947 AUC 0.6260747121402395
+pooled_bench qumix_k4v4 C net 927 H17 886 delta pp 0.6882 CI -0.4221 1.8139 AUC 0.6289708515401498
+pooled_bench dllm_kvq_k4v4 C net 688 H17 660 delta pp 0.5416 CI -0.8567 1.9144 AUC 0.621596661441534
+H62 complete. Model A logistic B boosting C MLP. Positive delta favors model over H17.
+within qumix_k4v4 A delta_net 77 sign p 0.47515 Holm 1
+cross_quant dllm_kvq_k4v4 A delta_net 13 sign p 0.91878 Holm 1
+within qumix_k4v4 B delta_net 61 sign p 0.039608 Holm 1
+cross_quant dllm_kvq_k4v4 B delta_net 39 sign p 0.3682 Holm 1
+within qumix_k4v4 C delta_net 78 sign p 0.39657 Holm 1
+cross_quant dllm_kvq_k4v4 C delta_net -13 sign p 0.59841 Holm 1
+cross_bench qumix_k4v4 A delta_net 49 sign p 0.48843 Holm 1
+both dllm_kvq_k4v4 A delta_net -27 sign p 0.60241 Holm 1
+cross_bench qumix_k4v4 B delta_net 6 sign p 0.75719 Holm 1
+both dllm_kvq_k4v4 B delta_net 22 sign p 1 Holm 1
+cross_bench qumix_k4v4 C delta_net 39 sign p 0.47969 Holm 1
+both dllm_kvq_k4v4 C delta_net 10 sign p 0.40181 Holm 1
+cross_quant qumix_k4v4 A delta_net 40 sign p 0.46571 Holm 1
+within dllm_kvq_k4v4 A delta_net 35 sign p 1 Holm 1
+cross_quant qumix_k4v4 B delta_net 29 sign p 0.46571 Holm 1
+within dllm_kvq_k4v4 B delta_net 40 sign p 0.52501 Holm 1
+cross_quant qumix_k4v4 C delta_net 39 sign p 0.6063 Holm 1
+within dllm_kvq_k4v4 C delta_net 39 sign p 0.53406 Holm 1
+both qumix_k4v4 A delta_net 38 sign p 0.75465 Holm 1
+cross_bench dllm_kvq_k4v4 A delta_net -2 sign p 0.91792 Holm 1
+both qumix_k4v4 B delta_net 55 sign p 0.21805 Holm 1
+cross_bench dllm_kvq_k4v4 B delta_net 37 sign p 0.30993 Holm 1
+both qumix_k4v4 C delta_net 38 sign p 0.18429 Holm 1
+cross_bench dllm_kvq_k4v4 C delta_net -23 sign p 0.60241 Holm 1
+pooled qumix_k4v4 A delta_net 73 sign p 0.15482 Holm 1
+pooled dllm_kvq_k4v4 A delta_net 42 sign p 0.41191 Holm 1
+pooled qumix_k4v4 B delta_net 69 sign p 0.089321 Holm 1
+pooled dllm_kvq_k4v4 B delta_net 67 sign p 0.092947 Holm 1
+pooled qumix_k4v4 C delta_net 81 sign p 0.092947 Holm 1
+pooled dllm_kvq_k4v4 C delta_net 51 sign p 0.18429 Holm 1
+pooled_bench qumix_k4v4 A delta_net 11 sign p 0.40181 Holm 1
+pooled_bench dllm_kvq_k4v4 A delta_net 40 sign p 0.59841 Holm 1
+pooled_bench qumix_k4v4 B delta_net 82 sign p 0.10017 Holm 1
+pooled_bench dllm_kvq_k4v4 B delta_net 27 sign p 0.67522 Holm 1
+pooled_bench qumix_k4v4 C delta_net 41 sign p 0.68486 Holm 1
+pooled_bench dllm_kvq_k4v4 C delta_net 28 sign p 0.67853 Holm 1
+Local BF position agreement only on frozen H17 states. No new generations.

@@ -1,0 +1,254 @@
+Verified 178 /178 | matched digits 3818
+BF16 correct on Q errors at same state 3 / 31
+2012 dllm_kvq_k4v4 1866/6 = 331 expected 311 digit index 1 BF correct 0 S 0.125 D 0.125
+2012 dllm_kvq_k4v4 6*331 = 1866 expected 1986 digit index 1 BF correct 0 S 0.000 D 0.000
+2019 dllm_kvq_k4v4 3*2 = 2 expected 6 digit index 0 BF correct 0 S 0.000 D 0.125
+2022 dllm_kvq_k4v4 256-256+96-16+2 = 88 expected 82 digit index 1 BF correct 0 S 0.250 D 0.250
+2028 dllm_kvq_k4v4 150-1-5-5 = 129 expected 139 digit index 1 BF correct 0 S 0.625 D 0.500
+2038 qumix_k4v4 3+12+36 = 61 expected 51 digit index 0 BF correct 0 S 0.125 D 0.250
+2041 dllm_kvq_k4v4 120+40+120+15+45+15+1 = 396 expected 356 digit index 1 BF correct 0 S 0.125 D 0.250
+2041 qumix_k4v4 720/48 = 30 expected 15 digit index 0 BF correct 1 S 0.125 D 1.000
+2041 qumix_k4v4 720/48 = 30 expected 15 digit index 1 BF correct 0 S 1.250 D 1.375
+2041 qumix_k4v4 720/18 = 20 expected 40 digit index 0 BF correct 0 S 0.750 D 0.375
+2041 qumix_k4v4 720/48 = 30 expected 15 digit index 0 BF correct 0 S 2.125 D 0.875
+2041 qumix_k4v4 720/48 = 30 expected 15 digit index 1 BF correct 0 S 1.125 D 0.750
+2041 qumix_k4v4 720/18 = 20 expected 40 digit index 0 BF correct 0 S 2.000 D 0.250
+2043 qumix_k4v4 24+48+120+360+360 = 960 expected 912 digit index 1 BF correct 0 S 0.375 D 1.750
+2043 qumix_k4v4 24+48+120+360+360 = 960 expected 912 digit index 2 BF correct 0 S 1.250 D 0.875
+2045 dllm_kvq_k4v4 528-136 = 400 expected 392 digit index 0 BF correct 0 S 0.125 D 0.000
+2045 dllm_kvq_k4v4 528-136 = 400 expected 392 digit index 1 BF correct 0 S 0.125 D 0.000
+2045 dllm_kvq_k4v4 528-136 = 400 expected 392 digit index 2 BF correct 0 S 0.375 D 0.625
+2045 dllm_kvq_k4v4 990-528 = 472 expected 462 digit index 1 BF correct 0 S 0.250 D 0.125
+2050 dllm_kvq_k4v4 16+162 = 188 expected 178 digit index 1 BF correct 0 S 0.000 D 0.125
+2050 dllm_kvq_k4v4 13+22+49+94 = 188 expected 178 digit index 1 BF correct 0 S 0.125 D 0.000
+2050 dllm_kvq_k4v4 13+22+49+94 = 188 expected 178 digit index 1 BF correct 0 S 0.125 D 0.250
+2050 qumix_k4v4 16+162 = 188 expected 178 digit index 1 BF correct 0 S 0.000 D 0.250
+2050 qumix_k4v4 16+162 = 188 expected 178 digit index 1 BF correct 0 S 0.250 D 0.500
+2060 qumix_k4v4 5*20736 = 103800 expected 103680 digit index 3 BF correct 0 S 0.750 D 0.000
+2060 qumix_k4v4 5*20736 = 103800 expected 103680 digit index 4 BF correct 0 S 0.625 D 2.000
+2061 qumix_k4v4 500*500 = 252500 expected 250000 digit index 2 BF correct 1 S 10.625 D 12.625
+2061 qumix_k4v4 500*500 = 252500 expected 250000 digit index 3 BF correct 0 S 0.250 D 0.750
+2063 qumix_k4v4 4+6+3 = 16 expected 13 digit index 1 BF correct 0 S 1.375 D 1.750
+85 qumix_k4v4 370*170 = 28900 expected 62900 digit index 0 BF correct 0 S 7.250 D 2.125
+85 qumix_k4v4 370*170 = 28900 expected 62900 digit index 1 BF correct 1 S 4.000 D 3.250
+\n=================================================================
+all
+=================================================================
+all ready | digits 3818 errors 31 in 13 IDs | base 0.00812
+ AP static 0.07383 dynamic 0.04744 delta -0.02639 95% CI [-0.13077, +0.00168] valid 10000/10000
+ AP prev 0.01488 max 0.05490 Q jump 0.00677 low conf 0.03314 switch 0.01710
+all no85 | digits 3802 errors 29 in 12 IDs | base 0.00763
+ AP static 0.04779 dynamic 0.04546 delta -0.00233 95% CI [-0.01625, +0.00251] valid 10000/10000
+ AP prev 0.01114 max 0.04614 Q jump 0.00643 low conf 0.03222 switch 0.01745
+all no2041 | digits 3681 errors 24 in 12 IDs | base 0.00652
+ AP static 0.08345 dynamic 0.05455 delta -0.02890 95% CI [-0.16377, +0.00242] valid 10000/10000
+ AP prev 0.01167 max 0.06181 Q jump 0.00542 low conf 0.02351 switch 0.01354
+all no2045 | digits 3667 errors 27 in 12 IDs | base 0.00736
+ AP static 0.09552 dynamic 0.05298 delta -0.04254 95% CI [-0.17305, +0.00211] valid 10000/10000
+ AP prev 0.01561 max 0.06272 Q jump 0.00621 low conf 0.03512 switch 0.01501
+all no2041_2045 | digits 3530 errors 20 in 11 IDs | base 0.00567
+ AP static 0.11508 dynamic 0.06388 delta -0.05120 95% CI [-0.20205, +0.00310] valid 10000/10000
+ AP prev 0.01233 max 0.07403 Q jump 0.00477 low conf 0.02463 switch 0.01122
+all no85_2041_2045 | digits 3514 errors 18 in 10 IDs | base 0.00512
+ AP static 0.06236 dynamic 0.06354 delta +0.00118 95% CI [-0.00074, +0.00405] valid 10000/10000
+ AP prev 0.00738 max 0.06248 Q jump 0.00438 low conf 0.02315 switch 0.01154
+\n=================================================================
+qumix_k4v4
+=================================================================
+qumix_k4v4 ready | digits 2166 errors 18 in 8 IDs | base 0.00831
+ AP static 0.11947 dynamic 0.07533 delta -0.04414 95% CI [-0.21201, +0.00408] valid 9998/10000
+ AP prev 0.01930 max 0.08774 Q jump 0.00736 low conf 0.03595 switch 0.02088
+qumix_k4v4 no85 | digits 2150 errors 16 in 7 IDs | base 0.00744
+ AP static 0.07864 dynamic 0.07548 delta -0.00316 95% CI [-0.02433, +0.00514] valid 9991/10000
+ AP prev 0.01350 max 0.07648 Q jump 0.00680 low conf 0.03484 switch 0.02208
+qumix_k4v4 no2041 | digits 2047 errors 12 in 7 IDs | base 0.00586
+ AP static 0.15864 dynamic 0.10234 delta -0.05630 95% CI [-0.26527, +0.00520] valid 9997/10000
+ AP prev 0.01617 max 0.11619 Q jump 0.00573 low conf 0.01558 switch 0.01460
+qumix_k4v4 no2045 | digits 2071 errors 18 in 8 IDs | base 0.00869
+ AP static 0.13878 dynamic 0.07600 delta -0.06278 95% CI [-0.25587, +0.00416] valid 9999/10000
+ AP prev 0.01972 max 0.08978 Q jump 0.00772 low conf 0.03690 switch 0.02172
+qumix_k4v4 no2041_2045 | digits 1952 errors 12 in 7 IDs | base 0.00615
+ AP static 0.18720 dynamic 0.10304 delta -0.08416 95% CI [-0.30762, +0.00527] valid 9994/10000
+ AP prev 0.01646 max 0.11890 Q jump 0.00603 low conf 0.01651 switch 0.01522
+qumix_k4v4 no85_2041_2045 | digits 1936 errors 10 in 6 IDs | base 0.00517
+ AP static 0.10742 dynamic 0.11024 delta +0.00283 95% CI [+0.00004, +0.00641] valid 9978/10000
+ AP prev 0.00884 max 0.10769 Q jump 0.00545 low conf 0.01235 switch 0.01664
+\n=================================================================
+dllm_kvq_k4v4
+=================================================================
+dllm_kvq_k4v4 ready | digits 1652 errors 13 in 7 IDs | base 0.00787
+ AP static 0.01542 dynamic 0.00931 delta -0.00611 95% CI [-0.04594, +0.00017] valid 9995/10000
+ AP prev 0.00826 max 0.01020 Q jump 0.00667 low conf 0.04298 switch 0.01265
+dllm_kvq_k4v4 no85 | digits 1652 errors 13 in 7 IDs | base 0.00787
+ AP static 0.01542 dynamic 0.00931 delta -0.00611 95% CI [-0.04594, +0.00017] valid 9995/10000
+ AP prev 0.00826 max 0.01020 Q jump 0.00667 low conf 0.04298 switch 0.01265
+dllm_kvq_k4v4 no2041 | digits 1634 errors 12 in 6 IDs | base 0.00734
+ AP static 0.01510 dynamic 0.00850 delta -0.00661 95% CI [-0.05292, -0.00010] valid 9982/10000
+ AP prev 0.00796 max 0.00996 Q jump 0.00585 low conf 0.04578 switch 0.01269
+dllm_kvq_k4v4 no2045 | digits 1596 errors 9 in 6 IDs | base 0.00564
+ AP static 0.01258 dynamic 0.00667 delta -0.00591 95% CI [-0.06300, +0.00066] valid 9984/10000
+ AP prev 0.00609 max 0.00827 Q jump 0.00486 low conf 0.05190 switch 0.00713
+dllm_kvq_k4v4 no2041_2045 | digits 1578 errors 8 in 5 IDs | base 0.00507
+ AP static 0.01252 dynamic 0.00569 delta -0.00683 95% CI [-0.07258, +0.00016] valid 9937/10000
+ AP prev 0.00578 max 0.00816 Q jump 0.00397 low conf 0.05751 switch 0.00689
+dllm_kvq_k4v4 no85_2041_2045 | digits 1578 errors 8 in 5 IDs | base 0.00507
+ AP static 0.01252 dynamic 0.00569 delta -0.00683 95% CI [-0.07258, +0.00016] valid 9937/10000
+ AP prev 0.00578 max 0.00816 Q jump 0.00397 low conf 0.05751 switch 0.00689
+
+=================================================================
+H1 FINAL — 178 TRACES
+=================================================================
+Всего цифр: 3818
+Ошибочных цифр: 31
+Уникальных ID с ошибками: 13
+Ошибки по ID: Counter({'2041': 7, '2050': 5, '2045': 4, '2012': 2, '2043': 2, '2060': 2, '2061': 2, '85': 2, '2019': 1, '2022': 1, '2028': 1, '2038': 1, '2063': 1})
+
+ all
+Ошибочных цифр: 31
+BF16 предлагает правильную цифру: 3 / 31
+BF16 также зафиксировал бы правильную цифру: 2
+BF16 тоже ошибается: 28
+  ID 2012 | 1866/6 = 331 | expected 311 | pos 2057 | step 9 | switch 0 | BF correct 0 | BF take True | S=0.1250 | D=0.1250
+  ID 2012 | 6*331 = 1866 | expected 1986 | pos 2070 | step 3 | switch 0 | BF correct 0 | BF take True | S=0.0000 | D=0.0000
+  ID 2019 | 3*2 = 2 | expected 6 | pos 1772 | step 4 | switch 0 | BF correct 0 | BF take True | S=0.0000 | D=0.1250
+  ID 2022 | 256-256+96-16+2 = 88 | expected 82 | pos 10770 | step 10 | switch 0 | BF correct 0 | BF take True | S=0.2500 | D=0.2500
+  ID 2028 | 150-1-5-5 = 129 | expected 139 | pos 1617 | step 13 | switch 1 | BF correct 0 | BF take True | S=0.6250 | D=0.5000
+  ID 2038 | 3+12+36 = 61 | expected 51 | pos 2898 | step 4 | switch 1 | BF correct 0 | BF take True | S=0.1250 | D=0.2500
+  ID 2041 | 120+40+120+15+45+15+1 = 396 | expected 356 | pos 1584 | step 5 | switch 0 | BF correct 0 | BF take True | S=0.1250 | D=0.2500
+  ID 2041 | 720/48 = 30 | expected 15 | pos 931 | step 6 | switch 1 | BF correct 1 | BF take True | S=0.1250 | D=1.0000
+  ID 2041 | 720/48 = 30 | expected 15 | pos 932 | step 5 | switch 0 | BF correct 0 | BF take True | S=1.2500 | D=1.3750
+  ID 2041 | 720/18 = 20 | expected 40 | pos 2459 | step 7 | switch 0 | BF correct 0 | BF take True | S=0.7500 | D=0.3750
+  ID 2041 | 720/48 = 30 | expected 15 | pos 2500 | step 4 | switch 1 | BF correct 0 | BF take True | S=2.1250 | D=0.8750
+  ID 2041 | 720/48 = 30 | expected 15 | pos 2501 | step 4 | switch 1 | BF correct 0 | BF take True | S=1.1250 | D=0.7500
+  ID 2041 | 720/18 = 20 | expected 40 | pos 4499 | step 2 | switch 0 | BF correct 0 | BF take True | S=2.0000 | D=0.2500
+  ID 2043 | 24+48+120+360+360 = 960 | expected 912 | pos 12378 | step 3 | switch 1 | BF correct 0 | BF take True | S=0.3750 | D=1.7500
+  ID 2043 | 24+48+120+360+360 = 960 | expected 912 | pos 12379 | step 2 | switch 1 | BF correct 0 | BF take False | S=1.2500 | D=0.8750
+  ID 2045 | 528-136 = 400 | expected 392 | pos 2175 | step 3 | switch 0 | BF correct 0 | BF take True | S=0.1250 | D=0.0000
+  ID 2045 | 528-136 = 400 | expected 392 | pos 2176 | step 4 | switch 0 | BF correct 0 | BF take True | S=0.1250 | D=0.0000
+  ID 2045 | 528-136 = 400 | expected 392 | pos 2177 | step 3 | switch 1 | BF correct 0 | BF take False | S=0.3750 | D=0.6250
+  ID 2045 | 990-528 = 472 | expected 462 | pos 2250 | step 2 | switch 1 | BF correct 0 | BF take True | S=0.2500 | D=0.1250
+  ID 2050 | 16+162 = 188 | expected 178 | pos 475 | step 3 | switch 1 | BF correct 0 | BF take True | S=0.0000 | D=0.1250
+  ID 2050 | 13+22+49+94 = 188 | expected 178 | pos 912 | step 3 | switch 0 | BF correct 0 | BF take True | S=0.1250 | D=0.0000
+  ID 2050 | 13+22+49+94 = 188 | expected 178 | pos 1276 | step 7 | switch 0 | BF correct 0 | BF take True | S=0.1250 | D=0.2500
+  ID 2050 | 16+162 = 188 | expected 178 | pos 595 | step 2 | switch 1 | BF correct 0 | BF take True | S=0.0000 | D=0.2500
+  ID 2050 | 16+162 = 188 | expected 178 | pos 1158 | step 4 | switch 0 | BF correct 0 | BF take True | S=0.2500 | D=0.5000
+  ID 2060 | 5*20736 = 103800 | expected 103680 | pos 14461 | step 12 | switch 1 | BF correct 0 | BF take True | S=0.7500 | D=0.0000
+  ID 2060 | 5*20736 = 103800 | expected 103680 | pos 14462 | step 11 | switch 0 | BF correct 0 | BF take True | S=0.6250 | D=2.0000
+  ID 2061 | 500*500 = 252500 | expected 250000 | pos 11939 | step 9 | switch 1 | BF correct 1 | BF take True | S=10.6250 | D=12.6250
+  ID 2061 | 500*500 = 252500 | expected 250000 | pos 11940 | step 11 | switch 0 | BF correct 0 | BF take True | S=0.2500 | D=0.7500
+  ID 2063 | 4+6+3 = 16 | expected 13 | pos 16074 | step 5 | switch 0 | BF correct 0 | BF take True | S=1.3750 | D=1.7500
+  ID 85 | 370*170 = 28900 | expected 62900 | pos 5665 | step 8 | switch 0 | BF correct 0 | BF take True | S=7.2500 | D=2.1250
+  ID 85 | 370*170 = 28900 | expected 62900 | pos 5666 | step 7 | switch 0 | BF correct 1 | BF take False | S=4.0000 | D=3.2500
+
+ qumix_k4v4
+Ошибочных цифр: 18
+BF16 предлагает правильную цифру: 3 / 18
+BF16 также зафиксировал бы правильную цифру: 2
+BF16 тоже ошибается: 15
+  ID 2038 | 3+12+36 = 61 | expected 51 | pos 2898 | step 4 | switch 1 | BF correct 0 | BF take True | S=0.1250 | D=0.2500
+  ID 2041 | 720/48 = 30 | expected 15 | pos 931 | step 6 | switch 1 | BF correct 1 | BF take True | S=0.1250 | D=1.0000
+  ID 2041 | 720/48 = 30 | expected 15 | pos 932 | step 5 | switch 0 | BF correct 0 | BF take True | S=1.2500 | D=1.3750
+  ID 2041 | 720/18 = 20 | expected 40 | pos 2459 | step 7 | switch 0 | BF correct 0 | BF take True | S=0.7500 | D=0.3750
+  ID 2041 | 720/48 = 30 | expected 15 | pos 2500 | step 4 | switch 1 | BF correct 0 | BF take True | S=2.1250 | D=0.8750
+  ID 2041 | 720/48 = 30 | expected 15 | pos 2501 | step 4 | switch 1 | BF correct 0 | BF take True | S=1.1250 | D=0.7500
+  ID 2041 | 720/18 = 20 | expected 40 | pos 4499 | step 2 | switch 0 | BF correct 0 | BF take True | S=2.0000 | D=0.2500
+  ID 2043 | 24+48+120+360+360 = 960 | expected 912 | pos 12378 | step 3 | switch 1 | BF correct 0 | BF take True | S=0.3750 | D=1.7500
+  ID 2043 | 24+48+120+360+360 = 960 | expected 912 | pos 12379 | step 2 | switch 1 | BF correct 0 | BF take False | S=1.2500 | D=0.8750
+  ID 2050 | 16+162 = 188 | expected 178 | pos 595 | step 2 | switch 1 | BF correct 0 | BF take True | S=0.0000 | D=0.2500
+  ID 2050 | 16+162 = 188 | expected 178 | pos 1158 | step 4 | switch 0 | BF correct 0 | BF take True | S=0.2500 | D=0.5000
+  ID 2060 | 5*20736 = 103800 | expected 103680 | pos 14461 | step 12 | switch 1 | BF correct 0 | BF take True | S=0.7500 | D=0.0000
+  ID 2060 | 5*20736 = 103800 | expected 103680 | pos 14462 | step 11 | switch 0 | BF correct 0 | BF take True | S=0.6250 | D=2.0000
+  ID 2061 | 500*500 = 252500 | expected 250000 | pos 11939 | step 9 | switch 1 | BF correct 1 | BF take True | S=10.6250 | D=12.6250
+  ID 2061 | 500*500 = 252500 | expected 250000 | pos 11940 | step 11 | switch 0 | BF correct 0 | BF take True | S=0.2500 | D=0.7500
+  ID 2063 | 4+6+3 = 16 | expected 13 | pos 16074 | step 5 | switch 0 | BF correct 0 | BF take True | S=1.3750 | D=1.7500
+  ID 85 | 370*170 = 28900 | expected 62900 | pos 5665 | step 8 | switch 0 | BF correct 0 | BF take True | S=7.2500 | D=2.1250
+  ID 85 | 370*170 = 28900 | expected 62900 | pos 5666 | step 7 | switch 0 | BF correct 1 | BF take False | S=4.0000 | D=3.2500
+
+ dllm_kvq_k4v4
+Ошибочных цифр: 13
+BF16 предлагает правильную цифру: 0 / 13
+BF16 также зафиксировал бы правильную цифру: 0
+BF16 тоже ошибается: 13
+  ID 2012 | 1866/6 = 331 | expected 311 | pos 2057 | step 9 | switch 0 | BF correct 0 | BF take True | S=0.1250 | D=0.1250
+  ID 2012 | 6*331 = 1866 | expected 1986 | pos 2070 | step 3 | switch 0 | BF correct 0 | BF take True | S=0.0000 | D=0.0000
+  ID 2019 | 3*2 = 2 | expected 6 | pos 1772 | step 4 | switch 0 | BF correct 0 | BF take True | S=0.0000 | D=0.1250
+  ID 2022 | 256-256+96-16+2 = 88 | expected 82 | pos 10770 | step 10 | switch 0 | BF correct 0 | BF take True | S=0.2500 | D=0.2500
+  ID 2028 | 150-1-5-5 = 129 | expected 139 | pos 1617 | step 13 | switch 1 | BF correct 0 | BF take True | S=0.6250 | D=0.5000
+  ID 2041 | 120+40+120+15+45+15+1 = 396 | expected 356 | pos 1584 | step 5 | switch 0 | BF correct 0 | BF take True | S=0.1250 | D=0.2500
+  ID 2045 | 528-136 = 400 | expected 392 | pos 2175 | step 3 | switch 0 | BF correct 0 | BF take True | S=0.1250 | D=0.0000
+  ID 2045 | 528-136 = 400 | expected 392 | pos 2176 | step 4 | switch 0 | BF correct 0 | BF take True | S=0.1250 | D=0.0000
+  ID 2045 | 528-136 = 400 | expected 392 | pos 2177 | step 3 | switch 1 | BF correct 0 | BF take False | S=0.3750 | D=0.6250
+  ID 2045 | 990-528 = 472 | expected 462 | pos 2250 | step 2 | switch 1 | BF correct 0 | BF take True | S=0.2500 | D=0.1250
+  ID 2050 | 16+162 = 188 | expected 178 | pos 475 | step 3 | switch 1 | BF correct 0 | BF take True | S=0.0000 | D=0.1250
+  ID 2050 | 13+22+49+94 = 188 | expected 178 | pos 912 | step 3 | switch 0 | BF correct 0 | BF take True | S=0.1250 | D=0.0000
+  ID 2050 | 13+22+49+94 = 188 | expected 178 | pos 1276 | step 7 | switch 0 | BF correct 0 | BF take True | S=0.1250 | D=0.2500
+
+=================================================================
+СМЕНА КАНДИДАТА И АРИФМЕТИЧЕСКИЕ ОШИБКИ
+=================================================================
+
+ all full
+switch=1: 13/440 (2.955%)
+switch=0: 18/3378 (0.533%)
+Разность: +2.422 п.п.
+95% ДИ: [+0.786, +4.239]
+Отношение рисков: 5.545x
+
+ all no85_2041_2045
+switch=1: 8/409 (1.956%)
+switch=0: 10/3105 (0.322%)
+Разность: +1.634 п.п.
+95% ДИ: [+0.363, +3.139]
+Отношение рисков: 6.073x
+
+ qumix_k4v4 full
+switch=1: 9/269 (3.346%)
+switch=0: 9/1897 (0.474%)
+Разность: +2.871 п.п.
+95% ДИ: [+0.659, +5.322]
+Отношение рисков: 7.052x
+
+ qumix_k4v4 no85_2041_2045
+switch=1: 6/247 (2.429%)
+switch=0: 4/1689 (0.237%)
+Разность: +2.192 п.п.
+95% ДИ: [+0.494, +4.141]
+Отношение рисков: 10.257x
+
+ dllm_kvq_k4v4 full
+switch=1: 4/171 (2.339%)
+switch=0: 9/1481 (0.608%)
+Разность: +1.731 п.п.
+95% ДИ: [-0.328, +4.519]
+Отношение рисков: 3.849x
+
+ dllm_kvq_k4v4 no85_2041_2045
+switch=1: 2/162 (1.235%)
+switch=0: 6/1416 (0.424%)
+Разность: +0.811 п.п.
+95% ДИ: [-0.458, +2.716]
+Отношение рисков: 2.914x
+
+=================================================================
+УСТОЙЧИВОСТЬ К ИСКЛЮЧЕНИЮ ОДНОЙ ЗАДАЧИ
+=================================================================
+
+all
+Минимум ΔAP: -0.042540
+Максимум ΔAP: -0.002328
+Медиана ΔAP: -0.026395
+Dynamic лучше Static: 0/87
+
+qumix_k4v4
+Минимум ΔAP: -0.062778
+Максимум ΔAP: -0.003159
+Медиана ΔAP: -0.044144
+Dynamic лучше Static: 0/85
+
+dllm_kvq_k4v4
+Минимум ΔAP: -0.007438
+Максимум ΔAP: -0.002127
+Медиана ΔAP: -0.006121
+Dynamic лучше Static: 0/81
+
+FINAL OK | 178 traces | 89 IDs | 3818 digits | 31 errors

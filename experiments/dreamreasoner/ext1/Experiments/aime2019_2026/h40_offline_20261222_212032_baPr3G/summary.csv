@@ -1,0 +1,10 @@
+﻿mode,ds,total,reuse,run,first_add,first_drop,saved_h17_passes_plus_checks,total_h17_passes_plus_checks
+qumix_k4v4,aime,83,7,76,43,33,5122,285554
+qumix_k4v4,omni,30,1,29,18,11,651,105641
+qumix_k4v4,all,113,8,105,61,44,5773,391195
+dllm_kvq_k4v4,aime,83,7,76,54,22,3965,292784
+dllm_kvq_k4v4,omni,30,0,30,20,10,0,103690
+dllm_kvq_k4v4,all,113,7,106,74,32,3965,396474
+all,aime,166,14,152,97,55,9087,578338
+all,omni,60,1,59,38,21,651,209331
+all,all,226,15,211,135,76,9738,787669

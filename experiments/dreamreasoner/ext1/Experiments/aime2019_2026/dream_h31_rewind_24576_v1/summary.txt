@@ -1,0 +1,8 @@
+Checked 28/28 | remaining 0 | shared cap 24576
+TwoOff 4/4 no_edit=3 terminal=2 correct=['omni_1650_dllm_kvq_k4v4']
+LastUndo 4/4 no_edit=0 terminal=2 correct=['omni_1650_dllm_kvq_k4v4']
+FirstOff 4/4 no_edit=0 terminal=0 correct=['omni_1074_dllm_kvq_k4v4', 'omni_1650_dllm_kvq_k4v4', 'aime_2046_qumix_k4v4', 'aime_89_dllm_kvq_k4v4']
+Random 4/4 no_edit=0 terminal=1 correct=['aime_2046_qumix_k4v4', 'omni_1074_dllm_kvq_k4v4', 'omni_1650_dllm_kvq_k4v4']
+Late 4/4 no_edit=1 terminal=3 correct=['aime_2046_qumix_k4v4']
+Distant 4/4 no_edit=0 terminal=3 correct=['omni_1074_dllm_kvq_k4v4']
+SameToken 4/4 no_edit=0 terminal=2 correct=['omni_1650_dllm_kvq_k4v4']

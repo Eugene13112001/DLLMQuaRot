@@ -1,0 +1,7 @@
+Checked 332/332 | 83 IDs x 2 methods x A/B | max_new_tokens=24576
+qumix_k4v4 H19-A 83/83 control24=47 correct=46 fixed=[65, 70, 88, 2018] spoiled=[2030, 2038, 2041, 2057, 2061] checks=11160 swaps=0 token_changes=574 native_nfe=298384 cycles=9
+qumix_k4v4 H19-B 83/83 control24=47 correct=49 fixed=[65, 70, 77, 2022, 2043, 2044, 2060] spoiled=[80, 2041, 2055, 2057, 2061] checks=11754 swaps=2900 token_changes=500 native_nfe=309741 cycles=10
+qumix_k4v4 paired=83 B_wins=[77, 2022, 2030, 2038, 2043, 2044, 2060] A_wins=[80, 88, 2018, 2055]
+dllm_kvq_k4v4 H19-A 83/83 control24=44 correct=50 fixed=[64, 70, 85, 2015, 2028, 2030, 2045, 2047, 2048, 2050, 2054, 2056, 2060] spoiled=[78, 89, 2008, 2033, 2041, 2044, 2062] checks=11951 swaps=0 token_changes=279 native_nfe=315775 cycles=9
+dllm_kvq_k4v4 H19-B 83/83 control24=44 correct=48 fixed=[64, 70, 2030, 2043, 2045, 2048, 2054, 2056, 2058, 2060] spoiled=[71, 89, 2016, 2041, 2061, 2062] checks=11388 swaps=2189 token_changes=252 native_nfe=299988 cycles=9
+dllm_kvq_k4v4 paired=83 B_wins=[78, 2008, 2033, 2043, 2044, 2058] A_wins=[71, 85, 2015, 2016, 2028, 2047, 2050, 2061]

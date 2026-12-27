@@ -1,0 +1,30 @@
+CPU H63 H35 0694b473b1c8b857f25a4367cb5aa12ffe1a3fc397fae9aa949e6df86f9f6253 3.11.18 (main, Oct 26 2026, 15:28:55) [GCC 13.3.0] 2.4.6
+Verified 20 /226
+Verified 40 /226
+Verified 60 /226
+Verified 80 /226
+Verified 100 /226
+Verified 120 /226
+Verified 140 /226
+Verified 160 /226
+Verified 180 /226
+Verified 200 /226
+Verified 220 /226
+Verified 226 trace pairs, 756531 passes. Suspect fields 42
+qumix_k4v4 check n 15417 candidate 0 uncovered 15417 traces 113 prefix passes 361334
+qumix_k4v4 proposal n 5958 candidate 0 uncovered 5958 traces 113 prefix passes 353687
+qumix_k4v4 directional n 5178 candidate 0 uncovered 5178 traces 113 prefix passes 352657
+dllm_kvq_k4v4 check n 15721 candidate 0 uncovered 15721 traces 113 prefix passes 364335
+dllm_kvq_k4v4 proposal n 5170 candidate 0 uncovered 5170 traces 113 prefix passes 358467
+dllm_kvq_k4v4 directional n 4824 candidate 0 uncovered 4824 traces 113 prefix passes 356527
+all check n 31138 candidate 0 uncovered 31138 traces 226 prefix passes 725669
+all proposal n 11128 candidate 0 uncovered 11128 traces 226 prefix passes 712154
+all directional n 10002 candidate 0 uncovered 10002 traces 226 prefix passes 709184
+Scanning project output and local scratch for tensor sidecars
+Root /data/users/evgeniystep/quantization/DLLMQuaRot/out
+Root /tmp/evgeniystep-dream-1043-v1
+Tensor/file candidates 95 priority 1 scan issues 0
+/data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/h39_offline_20261222_211407_LZTTym/decisions.npz  native.npy,all_proposals.npy,H17.npy,margin015.npy,margin_0.0025.npy,margin_0.005.npy,margin_0.0075.npy,margin_0.0125.np
+Estimates assume no matching external tensors. Explicit Q arrays are candidates pending model/layer/alignment review. Inspect suspect_fields.csv and sidecars_priority.csv. No external file counted as verified coverage.
+check = rank every hidden position at all H35 gates. proposal = Q vs local (local still required). directional = BF chose one of the proposed pair. Prefix counts are sequential trace passes through last missing event, not GPU time or minimum forwards. Widths are scenarios, not measured.
+BF labels are from frozen H17 histories. Only H35 and embedded H17 inspected exhaustively. External scan uses filenames and selected headers only. No model or generation.

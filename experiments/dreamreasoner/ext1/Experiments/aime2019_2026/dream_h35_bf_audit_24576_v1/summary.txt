@@ -1,0 +1,8 @@
+Checked 226/226 | remaining 0 | BF16 on H17 states, cap 24576
+omni qumix_k4v4 n=30 gate=4298 swaps=1066 fixed=593 spoiled=374 other=99 missed=1222 net=219 strict_net=236 ties=150
+omni dllm_kvq_k4v4 n=30 gate=4103 swaps=780 fixed=458 spoiled=283 other=39 missed=971 net=175 strict_net=210 ties=172
+aime qumix_k4v4 n=83 gate=11119 swaps=2915 fixed=1623 spoiled=956 other=336 missed=3191 net=667 strict_net=736 ties=365
+aime dllm_kvq_k4v4 n=83 gate=11618 swaps=2247 fixed=1300 spoiled=815 other=132 missed=2759 net=485 strict_net=574 ties=505
+all qumix_k4v4 n=113 gate=15417 swaps=3981 fixed=2216 spoiled=1330 other=435 missed=4413 net=886 strict_net=972 ties=515
+all dllm_kvq_k4v4 n=113 gate=15721 swaps=3027 fixed=1758 spoiled=1098 other=171 missed=3730 net=660 strict_net=784 ties=677
+fixed/spoiled refer to BF16 rank agreement, not task correctness. missed = unchanged Q disagrees at gate.

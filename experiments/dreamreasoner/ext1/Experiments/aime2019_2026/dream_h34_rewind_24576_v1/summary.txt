@@ -1,0 +1,26 @@
+Checked 76/76 | remaining 0 | shared cap 24576
+A 19/19 no_edit=0 cut_without_repeat=1 escape_vs_cut=8 terminal=10 correct=['aime_2043_qumix_k4v4', 'aime_2046_qumix_k4v4', 'aime_2047_qumix_k4v4', 'omni_1074_dllm_kvq_k4v4', 'aime_2015_qumix_k4v4', 'omni_1650_dllm_kvq_k4v4']
+B 19/19 no_edit=0 cut_without_repeat=1 escape_vs_cut=6 terminal=12 correct=['aime_2015_qumix_k4v4', 'aime_2043_qumix_k4v4', 'omni_1074_dllm_kvq_k4v4', 'aime_2047_qumix_k4v4', 'omni_1650_dllm_kvq_k4v4']
+C 19/19 no_edit=0 cut_without_repeat=1 escape_vs_cut=6 terminal=12 correct=['aime_2015_qumix_k4v4', 'aime_2043_qumix_k4v4', 'aime_2047_qumix_k4v4', 'omni_1074_dllm_kvq_k4v4', 'omni_1650_dllm_kvq_k4v4']
+D 19/19 no_edit=0 cut_without_repeat=1 escape_vs_cut=9 terminal=10 correct=['aime_2015_qumix_k4v4', 'aime_2046_qumix_k4v4', 'aime_2047_qumix_k4v4', 'aime_82_dllm_kvq_k4v4', 'aime_2032_dllm_kvq_k4v4', 'omni_1074_dllm_kvq_k4v4', 'omni_1650_dllm_kvq_k4v4']
+aime qumix_k4v4 A n=7 correct=4 terminal=3
+aime qumix_k4v4 B n=7 correct=3 terminal=4
+aime qumix_k4v4 C n=7 correct=3 terminal=4
+aime qumix_k4v4 D n=7 correct=3 terminal=3
+aime dllm_kvq_k4v4 A n=8 correct=0 terminal=5
+aime dllm_kvq_k4v4 B n=8 correct=0 terminal=6
+aime dllm_kvq_k4v4 C n=8 correct=0 terminal=6
+aime dllm_kvq_k4v4 D n=8 correct=2 terminal=5
+omni qumix_k4v4 A n=1 correct=0 terminal=1
+omni qumix_k4v4 B n=1 correct=0 terminal=1
+omni qumix_k4v4 C n=1 correct=0 terminal=1
+omni qumix_k4v4 D n=1 correct=0 terminal=1
+omni dllm_kvq_k4v4 A n=3 correct=2 terminal=1
+omni dllm_kvq_k4v4 B n=3 correct=2 terminal=1
+omni dllm_kvq_k4v4 C n=3 correct=2 terminal=1
+omni dllm_kvq_k4v4 D n=3 correct=2 terminal=1
+A paired 19 correct=6 Random=5 W/L=2/1 fallback=0
+B paired 19 correct=5 Random=5 W/L=2/2 fallback=0
+C paired 19 correct=5 Random=5 W/L=2/2 fallback=4
+D paired 19 correct=7 Random=5 W/L=3/1 fallback=7
+New GPU=33 copies=26 reused directly=17

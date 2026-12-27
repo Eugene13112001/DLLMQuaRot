@@ -1,0 +1,66 @@
+2026-12-12T11:53:07+00:00 H4 GPU=5 UUID=GPU-0aa55090-5ce5-56e2-62cc-36bc2ae4fb77
+Checked 29 /60 | remaining 31
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 10456.87it/s]
+Starting 2012_dllm_kvq_k4v4_local block 2033
+Verified 30 /60 2012_dllm_kvq_k4v4_local None -> None correct False -> False first None
+Starting 2012_dllm_kvq_k4v4_early1 block 2001
+Verified 31 /60 2012_dllm_kvq_k4v4_early1 None -> None correct False -> False first None
+Starting 2012_dllm_kvq_k4v4_random block 1777
+Verified 32 /60 2012_dllm_kvq_k4v4_random None -> None correct False -> False first None
+Starting 2019_dllm_kvq_k4v4_control block -999999
+Verified 33 /60 2019_dllm_kvq_k4v4_control 681 -> 681 correct False -> False first None
+Starting 2019_dllm_kvq_k4v4_local block 1756
+Verified 34 /60 2019_dllm_kvq_k4v4_local 681 -> 681 correct False -> False first None
+Starting 2019_dllm_kvq_k4v4_early1 block 1724
+Verified 35 /60 2019_dllm_kvq_k4v4_early1 681 -> 681 correct False -> False first None
+Starting 2019_dllm_kvq_k4v4_random block 1692
+Verified 36 /60 2019_dllm_kvq_k4v4_random 681 -> 681 correct False -> False first None
+Starting 2022_dllm_kvq_k4v4_control block -999999
+Verified 37 /60 2022_dllm_kvq_k4v4_control 88 -> 88 correct False -> False first None
+Starting 2022_dllm_kvq_k4v4_local block 10745
+Verified 38 /60 2022_dllm_kvq_k4v4_local 88 -> 88 correct False -> False first None
+Starting 2022_dllm_kvq_k4v4_early1 block 10713
+Verified 39 /60 2022_dllm_kvq_k4v4_early1 88 -> 88 correct False -> False first 10740
+Starting 2022_dllm_kvq_k4v4_random block 10681
+Verified 40 /60 2022_dllm_kvq_k4v4_random 88 -> 88 correct False -> False first 10688
+Starting 2043_qumix_k4v4_control block -999999
+Verified 41 /60 2043_qumix_k4v4_control 47 -> 47 correct False -> False first None
+Starting 2043_qumix_k4v4_local block 12377
+Verified 42 /60 2043_qumix_k4v4_local 47 -> 47 correct False -> False first 12377
+Starting 2043_qumix_k4v4_early1 block 12345
+Verified 43 /60 2043_qumix_k4v4_early1 47 -> 47 correct False -> False first None
+Starting 2043_qumix_k4v4_random block 12153
+Verified 44 /60 2043_qumix_k4v4_random 47 -> 47 correct False -> False first None
+Starting 2045_dllm_kvq_k4v4_control block -999999
+Verified 45 /60 2045_dllm_kvq_k4v4_control 780 -> 780 correct False -> False first None
+Starting 2045_dllm_kvq_k4v4_local block 2157
+Verified 46 /60 2045_dllm_kvq_k4v4_local 780 -> 380 correct False -> False first 2176
+Starting 2045_dllm_kvq_k4v4_early1 block 2125
+Verified 47 /60 2045_dllm_kvq_k4v4_early1 780 -> 780 correct False -> False first None
+Starting 2045_dllm_kvq_k4v4_random block 2061
+Verified 48 /60 2045_dllm_kvq_k4v4_random 780 -> 780 correct False -> False first None
+Starting 2060_qumix_k4v4_control block -999999
+Verified 49 /60 2060_qumix_k4v4_control None -> None correct False -> False first None
+Starting 2060_qumix_k4v4_local block 14432
+Verified 50 /60 2060_qumix_k4v4_local None -> None correct False -> False first 14446
+Starting 2060_qumix_k4v4_early1 block 14400
+Verified 51 /60 2060_qumix_k4v4_early1 None -> None correct False -> False first None
+Starting 2060_qumix_k4v4_random block 14208
+Verified 52 /60 2060_qumix_k4v4_random None -> None correct False -> False first None
+Starting 2061_qumix_k4v4_control block -999999
+Verified 53 /60 2061_qumix_k4v4_control None -> None correct False -> False first None
+Starting 2061_qumix_k4v4_local block 11923
+Verified 54 /60 2061_qumix_k4v4_local None -> 223 correct False -> True first 11929
+Starting 2061_qumix_k4v4_early1 block 11891
+Verified 55 /60 2061_qumix_k4v4_early1 None -> 223 correct False -> True first 11897
+Starting 2061_qumix_k4v4_random block 11795
+Verified 56 /60 2061_qumix_k4v4_random None -> None correct False -> False first 11803
+Starting 2063_qumix_k4v4_control block -999999
+Verified 57 /60 2063_qumix_k4v4_control None -> None correct False -> False first None
+Starting 2063_qumix_k4v4_local block 16054
+Verified 58 /60 2063_qumix_k4v4_local None -> None correct False -> False first 16074
+Starting 2063_qumix_k4v4_early1 block 16022
+Verified 59 /60 2063_qumix_k4v4_early1 None -> None correct False -> False first 16031
+Starting 2063_qumix_k4v4_random block 15894
+Verified 60 /60 2063_qumix_k4v4_random None -> None correct False -> False first 15896
+COMPLETE /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/dream_h4_block_restore_v1/h4.zip

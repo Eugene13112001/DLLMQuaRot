@@ -1,0 +1,178 @@
+dream_aime90_extend_16384_to_24576_v1 0
+dream_h17_recent32_margin01_24576_v1 166
+Verified 50
+Verified 100
+Verified 150
+dream_h19_ab_recent32_24576_v1 332
+Verified 200
+Verified 250
+Verified 300
+Verified 350
+Verified 400
+Verified 450
+dream_h20_h17_split4096_24576_v1 332
+Verified 500
+Verified 550
+Verified 600
+Verified 650
+Verified 700
+Verified 750
+Verified 800
+dream_h23_lcb_v6_175_k4v4_24576_v1 53
+Verified 850
+dream_h24a_qumix015_24576_v1 10
+dream_low4_bfrank_24576_v1 356
+Verified 900
+Verified 950
+Verified 1000
+Verified 1050
+Verified 1100
+Verified 1150
+Verified 1200
+dream_omni30_k4v4_h17_h21_24576_v1 132
+Verified 1250
+Verified 1300
+Verified 1350
+dream_aime89_native_bf16_arithmetic_v1 89
+Verified 1400
+Verified 1450
+dream_aime90_bf_rank_k4v4_v1 360
+Verified 1500
+Verified 1550
+Verified 1600
+Verified 1650
+aime bf16 control 89 {'none': 84, 'terminal': 5} paired 0 terminal removed/added 0 0
+  terminal 4-10 1-3 5 1.602 -> 1.938
+  terminal 1-3 inside 4 2.14 -> 1.782
+  terminal 1-3 control 5 1.938 -> 3.452
+aime dllm_kvq_k4v4 bf_rank 89 {'none': 82, 'terminal': 7} paired 89 terminal removed/added 9 5
+  terminal 4-10 1-3 7 4.149 -> 2.125
+  terminal 1-3 inside 7 2.125 -> 2.122
+  terminal 1-3 control 7 2.125 -> 3.819
+aime dllm_kvq_k4v4 control 89 {'none': 77, 'terminal': 11, 'temporary': 1} paired 0 terminal removed/added 0 0
+  terminal 4-10 1-3 9 3.05 -> 1.993
+  terminal 1-3 inside 9 1.931 -> 2.18
+  terminal 1-3 control 10 1.923 -> 2.973
+  temporary 4-10 1-3 1 4.975 -> 1.692
+  temporary 1-3 control 1 1.692 -> 6.416
+aime dllm_kvq_k4v4 early 83 {'temporary': 3, 'none': 71, 'terminal': 9} paired 83 terminal removed/added 8 6
+  terminal 4-10 1-3 9 2.12 -> 2.143
+  terminal 1-3 inside 7 2.304 -> 2.295
+  terminal 1-3 control 9 2.143 -> 3.419
+  temporary 4-10 1-3 3 2.229 -> 2.76
+  temporary 1-3 inside 2 2.741 -> 3.937
+  temporary 1-3 control 3 2.76 -> 4.119
+aime dllm_kvq_k4v4 h17 83 {'temporary': 2, 'none': 73, 'terminal': 8} paired 83 terminal removed/added 8 5
+  terminal 4-10 1-3 8 2.022 -> 2.125
+  terminal 1-3 inside 5 2.057 -> 2.435
+  terminal 1-3 control 8 2.125 -> 3.427
+  temporary 4-10 1-3 2 2.485 -> 1.661
+  temporary 1-3 inside 1 2.217 -> 1.888
+  temporary 1-3 control 2 1.661 -> 3.154
+aime dllm_kvq_k4v4 h19_A 83 {'none': 73, 'terminal': 9, 'temporary': 1} paired 83 terminal removed/added 7 5
+  terminal 4-10 1-3 8 2.174 -> 1.934
+  terminal 1-3 inside 9 1.863 -> 2.524
+  terminal 1-3 control 9 1.863 -> 3.36
+  temporary 4-10 1-3 1 3.473 -> 2.444
+  temporary 1-3 control 1 2.444 -> 4.337
+aime dllm_kvq_k4v4 h19_B 83 {'temporary': 2, 'none': 72, 'terminal': 9} paired 83 terminal removed/added 8 6
+  terminal 4-10 1-3 9 2.502 -> 1.833
+  terminal 1-3 inside 9 1.833 -> 2.221
+  terminal 1-3 control 9 1.833 -> 4.029
+  temporary 4-10 1-3 2 2.806 -> 2.269
+  temporary 1-3 inside 1 2.217 -> 1.888
+  temporary 1-3 control 2 2.269 -> 4.506
+aime dllm_kvq_k4v4 late 83 {'none': 71, 'terminal': 12} paired 83 terminal removed/added 3 4
+  terminal 4-10 1-3 11 5.073 -> 2.009
+  terminal 1-3 inside 10 1.848 -> 2.085
+  terminal 1-3 control 12 1.95 -> 2.739
+aime dllm_kvq_k4v4 low_4_0 89 {'none': 83, 'terminal': 5, 'temporary': 1} paired 89 terminal removed/added 10 4
+  terminal 4-10 1-3 5 1.47 -> 1.884
+  terminal 1-3 inside 5 1.884 -> 2.02
+  terminal 1-3 control 5 1.884 -> 4.458
+  temporary 4-10 1-3 1 4.975 -> 1.692
+  temporary 1-3 control 1 1.692 -> 3.397
+aime dllm_kvq_k4v4 pilot_control 1 {'temporary': 1} paired 0 terminal removed/added 0 0
+  temporary 4-10 1-3 1 1.352 -> 1.233
+  temporary 1-3 inside 1 1.233 -> 1.336
+aime qumix_k4v4 bf_rank 89 {'none': 78, 'terminal': 9, 'temporary': 2} paired 89 terminal removed/added 8 6
+  terminal 4-10 1-3 9 4.975 -> 2.146
+  terminal 1-3 inside 9 2.146 -> 2.424
+  terminal 1-3 control 9 2.146 -> 3.718
+  temporary 4-10 1-3 2 2.177 -> 2.435
+  temporary 1-3 inside 1 2.421 -> 3.162
+  temporary 1-3 control 2 2.435 -> 3.847
+aime qumix_k4v4 control 89 {'none': 78, 'terminal': 11} paired 0 terminal removed/added 0 0
+  terminal 4-10 1-3 8 2.193 -> 1.421
+  terminal 1-3 inside 7 1.42 -> 1.874
+  terminal 1-3 control 8 1.421 -> 3.235
+aime qumix_k4v4 early 83 {'none': 74, 'terminal': 8, 'temporary': 1} paired 83 terminal removed/added 7 4
+  terminal 4-10 1-3 8 2.312 -> 1.641
+  terminal 1-3 inside 8 1.641 -> 1.676
+  terminal 1-3 control 8 1.641 -> 2.907
+  temporary 4-10 1-3 1 4.125 -> 2.44
+  temporary 1-3 control 1 2.44 -> 3.093
+aime qumix_k4v4 h17 83 {'none': 76, 'terminal': 7} paired 83 terminal removed/added 8 4
+  terminal 4-10 1-3 7 2.244 -> 1.715
+  terminal 1-3 inside 7 1.715 -> 1.697
+  terminal 1-3 control 7 1.715 -> 2.938
+aime qumix_k4v4 h19_A 83 {'none': 72, 'temporary': 2, 'terminal': 9} paired 83 terminal removed/added 6 4
+  terminal 4-10 1-3 9 4.802 -> 3.533
+  terminal 1-3 inside 8 3.795 -> 3.974
+  terminal 1-3 control 9 3.533 -> 4.132
+  temporary 4-10 1-3 2 3.786 -> 2.477
+  temporary 1-3 inside 1 2.756 -> 1.406
+  temporary 1-3 control 2 2.477 -> 2.573
+aime qumix_k4v4 h19_B 83 {'none': 73, 'terminal': 10} paired 83 terminal removed/added 6 5
+  terminal 4-10 1-3 10 1.95 -> 2.211
+  terminal 1-3 inside 10 2.211 -> 2.011
+  terminal 1-3 control 10 2.211 -> 3.12
+aime qumix_k4v4 h24a 7 {'none': 7} paired 7 terminal removed/added 0 0
+aime qumix_k4v4 late 83 {'none': 72, 'terminal': 8, 'temporary': 3} paired 83 terminal removed/added 6 3
+  terminal 4-10 1-3 8 2.553 -> 1.871
+  terminal 1-3 inside 6 1.802 -> 2.046
+  terminal 1-3 control 8 1.871 -> 3.682
+  temporary 4-10 1-3 3 1.256 -> 1.65
+  temporary 1-3 inside 2 1.161 -> 1.824
+  temporary 1-3 control 3 1.65 -> 3.863
+aime qumix_k4v4 low_4_0 89 {'none': 81, 'terminal': 6, 'temporary': 2} paired 89 terminal removed/added 9 4
+  terminal 4-10 1-3 6 3.816 -> 2.768
+  terminal 1-3 inside 6 2.768 -> 2.27
+  terminal 1-3 control 6 2.768 -> 3.572
+  temporary 4-10 1-3 2 1.631 -> 1.329
+  temporary 1-3 inside 2 1.329 -> 1.668
+  temporary 1-3 control 2 1.329 -> 3.972
+aime qumix_k4v4 pilot_control 1 {'none': 1} paired 0 terminal removed/added 0 0
+lcb bf16 control 11 {'none': 10, 'terminal': 1} paired 0 terminal removed/added 0 0
+  terminal 4-10 1-3 1 1.294 -> 1.069
+  terminal 1-3 inside 1 1.069 -> 1.779
+  terminal 1-3 control 1 1.069 -> 1.135
+lcb dllm_kvq_k4v4 control 10 {'none': 10} paired 0 terminal removed/added 0 0
+lcb dllm_kvq_k4v4 h17 10 {'none': 10} paired 10 terminal removed/added 0 0
+lcb qumix_k4v4 control 11 {'none': 10, 'terminal': 1} paired 0 terminal removed/added 0 0
+  terminal 4-10 1-3 1 1.527 -> 1.144
+  terminal 1-3 inside 1 1.144 -> 1.699
+lcb qumix_k4v4 h17 11 {'none': 10, 'terminal': 1} paired 11 terminal removed/added 1 1
+  terminal 4-10 1-3 1 1.091 -> 1.473
+  terminal 1-3 inside 1 1.473 -> 2.317
+  terminal 1-3 control 1 1.473 -> 1.404
+omni bf16 control 27 {'none': 26, 'terminal': 1} paired 0 terminal removed/added 0 0
+  terminal 4-10 1-3 1 1.143 -> 1.223
+  terminal 1-3 inside 1 1.223 -> 1.923
+  terminal 1-3 control 1 1.223 -> 2.753
+omni dllm_kvq_k4v4 control 25 {'none': 21, 'terminal': 4} paired 0 terminal removed/added 0 0
+  terminal 4-10 1-3 4 2.945 -> 1.758
+  terminal 1-3 inside 4 1.758 -> 1.856
+  terminal 1-3 control 3 1.629 -> 2.533
+omni dllm_kvq_k4v4 h17 26 {'terminal': 2, 'none': 24} paired 25 terminal removed/added 4 2
+  terminal 4-10 1-3 2 1.959 -> 3.508
+  terminal 1-3 inside 2 3.508 -> 2.652
+  terminal 1-3 control 2 3.508 -> 2.612
+omni qumix_k4v4 control 27 {'none': 24, 'terminal': 3} paired 0 terminal removed/added 0 0
+  terminal 4-10 1-3 3 2.85 -> 1.191
+  terminal 1-3 inside 3 1.191 -> 1.639
+  terminal 1-3 control 3 1.191 -> 4.174
+omni qumix_k4v4 h17 27 {'none': 27} paired 27 terminal removed/added 3 0
+omni qumix_k4v4 h24a 3 {'none': 3} paired 3 terminal removed/added 2 0
+Verified 1650 events 308 excluded 0 []
+Positions zero-based, end exclusive. First event grouped by eventual suffix. No causal inference.

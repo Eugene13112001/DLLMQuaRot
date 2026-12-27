@@ -1,0 +1,54 @@
+DREAMREASONER — H1–H82 RESEARCH SNAPSHOT
+
+Created UTC 2026-12-27T11:01:20.658645+00:00
+Repository /data/users/evgeniystep/quantization/DLLMQuaRot
+Git HEAD 207d4b2335bab5287424a0ef44747ba61570076e
+Git branch ## main...origin/main
+
+Included files 25486
+Logical size MiB 598.39
+Unique content objects 18872
+Excluded entries 17017
+Read/command issues 1
+Experiment IDs detected 64/82
+
+Detected IDs:
+H1 H2 H4 H5 H6 H7 H9 H11 H12 H13 H14 H15 H16 H17 H18 H19 H20 H21 H22 H23 H24 H25 H26 H27 H28 H29 H30 H31 H32 H33 H34 H35 H36 H37 H38 H39 H40 H42 H43 H44 H45 H46 H47 H48 H49 H51 H52 H53 H54 H55 H56 H57 H58 H59 H60 H61 H62 H63 H64 H65 H66 H67 H81 H82
+
+Not detected by filename:
+H3 H8 H10 H41 H50 H68 H69 H70 H71 H72 H73 H74 H75 H76 H77 H78 H79 H80
+
+CATEGORIES
+checksum: 44 files, 0.01 MiB
+configuration: 792 files, 36.45 MiB
+documentation: 1695 files, 18.31 MiB
+figure: 1 files, 0.00 MiB
+log: 199 files, 11.96 MiB
+result_json: 20288 files, 305.87 MiB
+source: 1523 files, 23.35 MiB
+table: 944 files, 202.44 MiB
+
+EXCLUSIONS
+compressed_trace_or_data: 12055
+unsupported_type: 3158
+weights_tensor_or_binary: 565
+worker_or_verbose_log: 523
+raw_jsonl_trace: 376
+symlink: 255
+large_per_case_json: 81
+large_jsonl: 3
+potential_secret: 1
+
+IMPORTANT
+H82 was not stopped.
+This is a live snapshot, not an atomic filesystem snapshot.
+Completed H82 records were captured from a published index.
+Original code and outputs were not modified.
+Heavy traces, hidden states and model weights were excluded.
+Some per-case JSON files were compacted.
+Compacted records are marked in FILES.csv.
+Experiment mapping is based on filenames and directories.
+Missing IDs require manual reconciliation with local copies.
+Git upstream information uses locally stored refs. No fetch performed.
+Secret filtering is heuristic. Review before external sharing.
+No Git commit, push or upload performed.

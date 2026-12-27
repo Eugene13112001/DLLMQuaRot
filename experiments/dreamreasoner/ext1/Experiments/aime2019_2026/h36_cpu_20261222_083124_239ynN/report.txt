@@ -1,0 +1,63 @@
+Snapshot 337 H24-A pending 2 [2063, 2064]
+Verified 20 / 337
+Verified 40 / 337
+Verified 60 / 337
+Verified 80 / 337
+Verified 100 / 337
+Verified 120 / 337
+Verified 140 / 337
+Verified 160 / 337
+Verified 180 / 337
+Verified 200 / 337
+Verified 220 / 337
+Verified 240 / 337
+Verified 260 / 337
+Verified 280 / 337
+Verified 300 / 337
+Verified 320 / 337
+Verified all 19 H34-D choices and 7 correct outcomes
+H17 aime qumix_k4v4 n 83 terminal 7 alarms 7 edits 7
+  FP alarms / nonterminal 0 / 76 FP edits 0 correct at risk 0 / 50
+  Before 50 ungraded 0 after bounds 53 53 unknown 0
+  Last block alarms []
+  FP IDs [] correct at risk []
+  New replay needed []
+H17 all all n 226 terminal 19 alarms 19 edits 19
+  FP alarms / nonterminal 0 / 207 FP edits 0 correct at risk 0 / 129
+  Before 129 ungraded 0 after bounds 136 136 unknown 0
+H24A aime qumix_k4v4 n 81 terminal 4 alarms 4 edits 4
+  FP alarms / nonterminal 0 / 77 FP edits 0 correct at risk 0 / 53
+  Before 53 ungraded 0 after bounds 53 57 unknown 4
+  Last block alarms []
+  FP IDs [] correct at risk []
+  New replay needed [88, 2016, 2027, 2047]
+H24A all all n 111 terminal 6 alarms 6 edits 6
+  FP alarms / nonterminal 0 / 105 FP edits 0 correct at risk 0 / 69
+  Before 69 ungraded 0 after bounds 69 75 unknown 6
+H17 aime dllm_kvq_k4v4 n 83 terminal 8 alarms 8 edits 8
+  FP alarms / nonterminal 0 / 75 FP edits 0 correct at risk 0 / 49
+  Before 49 ungraded 0 after bounds 51 51 unknown 0
+  Last block alarms []
+  FP IDs [] correct at risk []
+  New replay needed []
+H17 omni qumix_k4v4 n 30 terminal 1 alarms 1 edits 1
+  FP alarms / nonterminal 0 / 29 FP edits 0 correct at risk 0 / 17
+  Before 17 ungraded 0 after bounds 17 17 unknown 0
+  Last block alarms []
+  FP IDs [] correct at risk []
+  New replay needed []
+H24A omni qumix_k4v4 n 30 terminal 2 alarms 2 edits 2
+  FP alarms / nonterminal 0 / 28 FP edits 0 correct at risk 0 / 16
+  Before 16 ungraded 0 after bounds 16 18 unknown 2
+  Last block alarms []
+  FP IDs [] correct at risk []
+  New replay needed [2330, 2530]
+H17 omni dllm_kvq_k4v4 n 30 terminal 3 alarms 3 edits 3
+  FP alarms / nonterminal 0 / 27 FP edits 0 correct at risk 0 / 13
+  Before 13 ungraded 0 after bounds 15 15 unknown 0
+  Last block alarms []
+  FP IDs [] correct at risk []
+  New replay needed []
+FP proxy: detected but no terminal repeat. Correct at risk is not proven harm.
+H24-A is QuMix only. No H17 branch transferred to H24-A. One rewind, shared cap 24576.
+Bounds use saved/automatic grading. No new generations.

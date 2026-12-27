@@ -1,0 +1,62 @@
+Correctness only {'dataset': 'All', 'n': 710, 'before': 77, 'after': 78, 'resolved': 42, 'created': 43, 'both_correct': 34, 'both_wrong': 8, 'switched': 10, 'p': 1.0}
+Correctness only {'dataset': 'AIME', 'n': 83, 'before': 15, 'after': 18, 'resolved': 9, 'created': 12, 'both_correct': 8, 'both_wrong': 1, 'switched': 1, 'p': 0.6636238098144531}
+Correctness only {'dataset': 'Omni', 'n': 28, 'before': 8, 'after': 7, 'resolved': 7, 'created': 6, 'both_correct': 5, 'both_wrong': 2, 'switched': 1, 'p': 1.0}
+Correctness only {'dataset': 'MATH', 'n': 486, 'before': 34, 'after': 27, 'resolved': 17, 'created': 10, 'both_correct': 15, 'both_wrong': 2, 'switched': 4, 'p': 0.24778856337070465}
+Correctness only {'dataset': 'LCB', 'n': 113, 'before': 20, 'after': 26, 'resolved': 9, 'created': 15, 'both_correct': 6, 'both_wrong': 3, 'switched': 4, 'p': 0.30745625495910645}
+Selected Counter({'math': 34, 'lcb': 20, 'aime': 15, 'omni': 7, 'omni201': 1})
+Tokenizer SHA256 b2f85729378b484c6e835481e4a21c887aa3e53139070d5efea962c2f9ab2866
+Checked 5 /77 missing order 0 issues 0
+Checked 10 /77 missing order 0 issues 0
+Checked 15 /77 missing order 0 issues 0
+Checked 20 /77 missing order 0 issues 0
+Checked 25 /77 missing order 0 issues 0
+Checked 30 /77 missing order 0 issues 0
+Checked 35 /77 missing order 0 issues 0
+Checked 40 /77 missing order 5 issues 0
+Checked 45 /77 missing order 10 issues 0
+Checked 50 /77 missing order 14 issues 0
+Checked 55 /77 missing order 19 issues 0
+Checked 60 /77 missing order 24 issues 0
+Checked 65 /77 missing order 29 issues 0
+Checked 70 /77 missing order 33 issues 0
+Checked 75 /77 missing order 33 issues 0
+Checked 77 /77 missing order 33 issues 0
+All plain_K1_Q0_dice5 n 77  +/-/= 35 29 13 mean 0.0073929 median 0 CI [-0.0026715,0.017848] sign p 0.53231
+All plain_K1_Q0_shared_commits n 44  +/-/= 0 0 44 mean 0 median 0 CI [0,0] sign p 1
+All plain_K_BF_dice5 n 77  +/-/= 33 31 13 mean 0.0073128 median 0 CI [-0.0099181,0.02384] sign p 0.90065
+All plain_K_BF_shared_commits n 43  +/-/= 2 0 41 mean 0.27907 median 0 CI [0,0.76744] sign p 0.5
+All plain_Q1_K0_dice5 n 77  +/-/= 41 28 8 mean 0.028244 median 0.0015974 CI [0.0037738,0.059876] sign p 0.14803
+All plain_Q1_K0_shared_commits n 44  +/-/= 0 0 44 mean 0 median 0 CI [0,0] sign p 1
+All plain_QK_answer_equal n 63 means 0 -> 0.4127 +/-/= 26 0 37 mean 0.4127 median 0 CI [0.31746,0.50794] sign p 2.9802e-08
+All plain_QK_dice5 n 77 means 0.20795 -> 0.23319 +/-/= 39 31 7 mean 0.025236 median 0.0015964 CI [0.0049705,0.046275] sign p 0.40296
+All plain_QK_identical n 77 means 0 -> 0 +/-/= 0 0 77 mean 0 median 0 CI [0,0] sign p 1
+All plain_QK_lcp n 77 means 64.455 -> 64.753 +/-/= 6 4 67 mean 0.2987 median 0 CI [-5.6753,5.974] sign p 0.75391
+All plain_QK_lcp_frac n 77 means 0.04485 -> 0.04803 +/-/= 39 25 13 mean 0.0031798 median 8.3715e-05 CI [0.00051608,0.0062086] sign p 0.10342
+All plain_QK_order512 n 43 means 0.85708 -> 0.85692 +/-/= 19 24 0 mean -0.0001607 median -0.00052077 CI [-0.0067258,0.0063068] sign p 0.54238
+All plain_QK_position_lcp n 44 means 14.886 -> 14.886 +/-/= 0 0 44 mean 0 median 0 CI [0,0] sign p 1
+All plain_QK_reversed512 n 43 means 0.059992 -> 0.058682 +/-/= 23 20 0 mean -0.0013093 median 0.00013006 CI [-0.0045904,0.00154] sign p 0.76079
+All plain_QK_shared_commits n 44 means 14.75 -> 14.75 +/-/= 0 0 44 mean 0 median 0 CI [0,0] sign p 1
+All plain_Q_BF_dice5 n 77  +/-/= 47 22 8 mean 0.034204 median 0.015183 CI [0.012633,0.057424] sign p 0.0035448
+All plain_Q_BF_shared_commits n 43  +/-/= 0 0 43 mean 0 median 0 CI [0,0] sign p 1
+All rewind_K1_Q0_dice5 n 77  +/-/= 32 32 13 mean 0.0047672 median 0 CI [-0.0055094,0.015599] sign p 1
+All rewind_K1_Q0_shared_commits n 44  +/-/= 0 0 44 mean 0 median 0 CI [0,0] sign p 1
+All rewind_K_BF_dice5 n 77  +/-/= 30 34 13 mean -8.1015e-05 median 0 CI [-0.016451,0.015181] sign p 0.70798
+All rewind_K_BF_shared_commits n 43  +/-/= 2 0 41 mean 0.27907 median 0 CI [0,0.76744] sign p 0.5
+All rewind_Q1_K0_dice5 n 77  +/-/= 42 28 7 mean 0.020412 median 0.0034342 CI [0.003505,0.038447] sign p 0.11961
+All rewind_Q1_K0_shared_commits n 44  +/-/= 0 0 44 mean 0 median 0 CI [0,0] sign p 1
+All rewind_QK_answer_equal n 65 means 0 -> 0.41538 +/-/= 27 0 38 mean 0.41538 median 0 CI [0.32308,0.50769] sign p 1.4901e-08
+All rewind_QK_dice5 n 77 means 0.21304 -> 0.23538 +/-/= 38 32 7 mean 0.022333 median 0 CI [0.0022902,0.043023] sign p 0.55041
+All rewind_QK_identical n 77 means 0 -> 0 +/-/= 0 0 77 mean 0 median 0 CI [0,0] sign p 1
+All rewind_QK_lcp n 77 means 64.455 -> 64.753 +/-/= 6 4 67 mean 0.2987 median 0 CI [-5.6364,6.0649] sign p 0.75391
+All rewind_QK_lcp_frac n 77 means 0.044879 -> 0.048052 +/-/= 40 26 11 mean 0.0031733 median 0.00010948 CI [0.00057591,0.0062072] sign p 0.10886
+All rewind_QK_order512 n 43 means 0.85788 -> 0.85692 +/-/= 19 24 0 mean -0.00096252 median -0.00052077 CI [-0.00724,0.0049804] sign p 0.54238
+All rewind_QK_position_lcp n 44 means 14.886 -> 14.886 +/-/= 0 0 44 mean 0 median 0 CI [0,0] sign p 1
+All rewind_QK_reversed512 n 43 means 0.060325 -> 0.058682 +/-/= 22 21 0 mean -0.0016427 median 0.00012979 CI [-0.0048693,0.001215] sign p 1
+All rewind_QK_shared_commits n 44 means 14.75 -> 14.75 +/-/= 0 0 44 mean 0 median 0 CI [0,0] sign p 1
+All rewind_Q_BF_dice5 n 77  +/-/= 47 23 7 mean 0.036095 median 0.015183 CI [0.01492,0.058537] sign p 0.0055827
+All rewind_Q_BF_shared_commits n 43  +/-/= 0 0 43 mean 0 median 0 CI [0,0] sign p 1
+AIME rewind_QK_shared_commits n 15 means 16.333 -> 16.333 +/-/= 0 0 15 mean 0 median 0 CI [0,0] sign p 1
+Omni rewind_QK_shared_commits n 8 means 11.75 -> 11.75 +/-/= 0 0 8 mean 0 median 0 CI [0,0] sign p 1
+MATH rewind_QK_shared_commits n 1 means 22 -> 22 +/-/= 0 0 1 mean 0 median 0 CI [0,0] sign p 1
+LCB rewind_QK_shared_commits n 20 means 14.4 -> 14.4 +/-/= 0 0 20 mean 0 median 0 CI [0,0] sign p 1
+Known grade selection, no causal or independent replication claim. Metrics with missing inputs omitted. Position-only after split is descriptive. No GPU or candidate execution.

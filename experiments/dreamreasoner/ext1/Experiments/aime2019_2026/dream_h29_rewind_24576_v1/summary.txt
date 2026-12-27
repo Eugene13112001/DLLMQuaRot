@@ -1,0 +1,9 @@
+Checked 60/60 | remaining 0 | shared budget 24576
+qumix_k4v4 A n=7 no_edit=4 terminal=7 cap=7 correct=[]
+qumix_k4v4 B n=7 no_edit=3 terminal=5 cap=5 correct=[2043]
+qumix_k4v4 C n=7 no_edit=0 terminal=6 cap=6 correct=[2015]
+qumix_k4v4 Random n=7 no_edit=0 terminal=2 cap=2 correct=[2015, 2046, 2058]
+dllm_kvq_k4v4 A n=8 no_edit=5 terminal=7 cap=8 correct=[]
+dllm_kvq_k4v4 B n=8 no_edit=5 terminal=6 cap=7 correct=[]
+dllm_kvq_k4v4 C n=8 no_edit=0 terminal=8 cap=8 correct=[]
+dllm_kvq_k4v4 Random n=8 no_edit=0 terminal=6 cap=6 correct=[]

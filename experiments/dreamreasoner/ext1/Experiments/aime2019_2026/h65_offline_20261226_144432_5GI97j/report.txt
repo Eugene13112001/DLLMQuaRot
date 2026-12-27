@@ -1,0 +1,69 @@
+H65 CPU 2026-12-26T14:44:32Z 3.11.18 2.4.6 published 41 /200 c07d1aadf80f4d314b865d89a5b78a33d8405ef2ed49c9c9c596f445b9adab26
+Scanned 5 / 41 valid 5 states 914 issues 0
+Scanned 10 / 41 valid 10 states 1273 issues 0
+Scanned 15 / 41 valid 15 states 2766 issues 0
+Scanned 20 / 41 valid 20 states 3635 issues 0
+Scanned 25 / 41 valid 25 states 5398 issues 0
+Scanned 30 / 41 valid 30 states 6872 issues 0
+Scanned 35 / 41 valid 35 states 8715 issues 0
+Scanned 40 / 41 valid 40 states 10403 issues 0
+Scanned 41 / 41 valid 41 states 10962 issues 0
+
+ dllm_kvq_k4v4 {'mode': 'dllm_kvq_k4v4', 'n': 20, 'mean_length': 6862.0, 'median_length': 5548.0, 'terminal': 1, 'limit': 1, 'passes': 84694, 'checks': 5221, 'gate': 3655, 'flip': 1323, 'keep': 2332, 'flip_pct': 36.197, 'strict': 1231, 'extra': 1566, 'extra_flip': 51, 'extra_pct': 3.257, 'GiB': 5.11}
+{'mode': 'dllm_kvq_k4v4', 'field': 'checks', 'n': 20, 'top10_pct': 76.595, 'longest10_pct': 75.484, 'effective_tasks': 13.66}
+{'mode': 'dllm_kvq_k4v4', 'field': 'gate', 'n': 20, 'top10_pct': 77.237, 'longest10_pct': 76.279, 'effective_tasks': 13.42}
+{'mode': 'dllm_kvq_k4v4', 'field': 'gate_flip', 'n': 20, 'top10_pct': 78.76, 'longest10_pct': 76.946, 'effective_tasks': 13.21}
+
+ qumix_k4v4 {'mode': 'qumix_k4v4', 'n': 21, 'mean_length': 7113.2, 'median_length': 5223.0, 'terminal': 0, 'limit': 1, 'passes': 92344, 'checks': 5741, 'gate': 4078, 'flip': 1891, 'keep': 2187, 'flip_pct': 46.371, 'strict': 1477, 'extra': 1663, 'extra_flip': 159, 'extra_pct': 9.561, 'GiB': 5.6189}
+{'mode': 'qumix_k4v4', 'field': 'checks', 'n': 21, 'top10_pct': 72.862, 'longest10_pct': 72.862, 'effective_tasks': 15.39}
+{'mode': 'qumix_k4v4', 'field': 'gate', 'n': 21, 'top10_pct': 73.664, 'longest10_pct': 73.345, 'effective_tasks': 15.08}
+{'mode': 'qumix_k4v4', 'field': 'gate_flip', 'n': 21, 'top10_pct': 75.463, 'longest10_pct': 75.04, 'effective_tasks': 14.54}
+{'mode': 'dllm_kvq_k4v4', 'ds': 'code'} n 12 states 3884 gate 2699 flip 970 % 35.939
+{'mode': 'dllm_kvq_k4v4', 'ds': 'math'} n 2 states 47 gate 35 flip 8 % 22.857
+{'mode': 'dllm_kvq_k4v4', 'ds': 'omni'} n 6 states 1290 gate 921 flip 345 % 37.459
+{'mode': 'qumix_k4v4', 'ds': 'code'} n 12 states 3959 gate 2830 flip 1386 % 48.975
+{'mode': 'qumix_k4v4', 'ds': 'math'} n 2 states 67 gate 37 flip 14 % 37.838
+{'mode': 'qumix_k4v4', 'ds': 'omni'} n 7 states 1715 gate 1211 flip 491 % 40.545
+{'mode': 'dllm_kvq_k4v4', 'split': 'train'} n 19 states 5103 gate 3577 flip 1303 % 36.427
+{'mode': 'dllm_kvq_k4v4', 'split': 'val'} n 1 states 118 gate 78 flip 20 % 25.641
+{'mode': 'qumix_k4v4', 'split': 'train'} n 20 states 5549 gate 3946 flip 1826 % 46.275
+{'mode': 'qumix_k4v4', 'split': 'val'} n 1 states 192 gate 132 flip 65 % 49.242
+{'mode': 'dllm_kvq_k4v4', 'length_band': '0-4K'} n 7 states 696 gate 469 flip 161 % 34.328
+{'mode': 'dllm_kvq_k4v4', 'length_band': '16-24K'} n 1 states 196 gate 126 flip 41 % 32.54
+{'mode': 'dllm_kvq_k4v4', 'length_band': '4-8K'} n 7 states 1692 gate 1195 flip 458 % 38.326
+{'mode': 'dllm_kvq_k4v4', 'length_band': '8-16K'} n 5 states 2637 gate 1865 flip 663 % 35.55
+{'mode': 'qumix_k4v4', 'length_band': '0-4K'} n 7 states 760 gate 539 flip 220 % 40.816
+{'mode': 'qumix_k4v4', 'length_band': '16-24K'} n 1 states 238 gate 143 flip 73 % 51.049
+{'mode': 'qumix_k4v4', 'length_band': '4-8K'} n 5 states 1021 gate 706 flip 327 % 46.317
+{'mode': 'qumix_k4v4', 'length_band': '8-16K'} n 8 states 3722 gate 2690 flip 1271 % 47.249
+Layer 8 RMS 0.5109 candidate cos 0.8702 adjacent saved layer cos None
+Layer 17 RMS 0.8574 candidate cos 0.8674 adjacent saved layer cos 0.8615100526402203
+Layer 26 RMS 3.3764 candidate cos 0.7295 adjacent saved layer cos 0.8396669006097811
+Layer 35 RMS 22.9005 candidate cos 0.8256 adjacent saved layer cos 0.6480369679204945
+Layer 8 RMS 0.5116 candidate cos 0.8704 adjacent saved layer cos None
+Layer 17 RMS 0.8509 candidate cos 0.867 adjacent saved layer cos 0.8630363697728293
+Layer 26 RMS 3.3665 candidate cos 0.7302 adjacent saved layer cos 0.842101829569523
+Layer 35 RMS 22.787 candidate cos 0.8263 adjacent saved layer cos 0.6542047875386938
+{'mode': 'dllm_kvq_k4v4', 'group': 'gate', 'block_band': '0-4K'} 2387 flip % 35.149
+{'mode': 'dllm_kvq_k4v4', 'group': 'gate', 'block_band': '4-8K'} 1066 flip % 37.43
+{'mode': 'dllm_kvq_k4v4', 'group': 'gate', 'block_band': '8-16K'} 202 flip % 42.079
+{'mode': 'qumix_k4v4', 'group': 'gate', 'block_band': '0-4K'} 2568 flip % 43.731
+{'mode': 'qumix_k4v4', 'group': 'gate', 'block_band': '16-24K'} 3 flip % 100.0
+{'mode': 'qumix_k4v4', 'group': 'gate', 'block_band': '4-8K'} 1218 flip % 49.754
+{'mode': 'qumix_k4v4', 'group': 'gate', 'block_band': '8-16K'} 289 flip % 55.017
+
+Complete pairs 20 /100
+Paired {'n': 19, 'mean_Q_minus_K_pp': 9.620959619550167, 'lo': np.float64(5.77556955065278), 'hi': np.float64(13.38715492796264), 'cos_8': 0.9983021965351092, 'cos_17': 0.9963817201968341, 'cos_26': 0.9926063500547904, 'cos_35': 0.9862719575753564}
+Paired {'ds': 'code', 'n': 12, 'mean_Q_minus_K_pp': 12.206704018719355, 'lo': np.float64(8.538126105339007), 'hi': np.float64(15.442117666574804), 'cos_8': 0.9984850149154733, 'cos_17': 0.996784249462141, 'cos_26': 0.9934995805761453, 'cos_35': 0.9863553317469708}
+Paired {'ds': 'math', 'n': 1, 'mean_Q_minus_K_pp': 17.249602543720194, 'cos_8': 0.9957970067497012, 'cos_17': 0.9928469424023744, 'cos_26': 0.9842059707964603, 'cos_35': 0.980156444747926}
+Paired {'ds': 'omni', 'n': 6, 'mean_Q_minus_K_pp': 3.1780303338501206, 'cos_8': 0.9983540914052824, 'cos_17': 0.9961657912986306, 'cos_26': 0.9922199522218019, 'cos_35': 0.987124461370033}
+Paired {'split': 'train', 'n': 18, 'mean_Q_minus_K_pp': 8.84426856500303, 'lo': np.float64(5.065457236674275), 'hi': np.float64(12.604270328111978), 'cos_8': 0.9983778385577501, 'cos_17': 0.9965803508233182, 'cos_26': 0.9930735994331985, 'cos_35': 0.9871346853386029}
+Paired {'split': 'val', 'n': 1, 'mean_Q_minus_K_pp': 23.601398601398603, 'cos_8': 0.9969406401275724, 'cos_17': 0.9928063689201223, 'cos_26': 0.9841958612434427, 'cos_35': 0.9707428578369193}
+
+/data free GiB 52.16 available after 20 GiB reserve 32.16
+Disk {'tasks': 100, 'remaining': 159, 'missing_groups': [], 'small_groups': [['math', 'dllm_kvq_k4v4'], ['math', 'qumix_k4v4']], 'additional_GiB': 35.88, 'total_GiB': 46.61, 'stress_additional_GiB': 58.65, 'margin_after_reserve': -3.71}
+Disk {'tasks': 250, 'remaining': 459, 'missing_groups': [], 'small_groups': [['math', 'dllm_kvq_k4v4'], ['math', 'qumix_k4v4']], 'additional_GiB': 105.79, 'total_GiB': 116.52, 'stress_additional_GiB': 172.97, 'margin_after_reserve': -73.62}
+Disk {'tasks': 500, 'remaining': 959, 'missing_groups': [], 'small_groups': [['math', 'dllm_kvq_k4v4'], ['math', 'qumix_k4v4']], 'additional_GiB': 222.3, 'total_GiB': 233.03, 'stress_additional_GiB': 363.5, 'margin_after_reserve': -190.14}
+Disk {'tasks': 1000, 'remaining': 1959, 'missing_groups': [], 'small_groups': [['math', 'dllm_kvq_k4v4'], ['math', 'qumix_k4v4']], 'additional_GiB': 455.33, 'total_GiB': 466.06, 'stress_additional_GiB': 744.57, 'margin_after_reserve': -423.17}
+Verified 41 invalid 0 not published at snapshot 159
+Same-state BF16 rank disagreements only. No training, no accuracy claims.

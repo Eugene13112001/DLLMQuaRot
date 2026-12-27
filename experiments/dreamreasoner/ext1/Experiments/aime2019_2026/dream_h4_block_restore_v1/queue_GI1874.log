@@ -1,0 +1,62 @@
+2026-12-12T10:16:42+00:00 GPU 4 GPU-f09af96c-4a99-e9b3-2e01-4d03d1a959dd
+Checked 0 /60 | remaining 60
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 9063.73it/s]
+Starting 2050_qumix_k4v4_control block -999999
+Verified 1 /60 2050_qumix_k4v4_control 188 -> 188 correct False -> False first None
+Starting 2050_qumix_k4v4_local block 575
+Verified 2 /60 2050_qumix_k4v4_local 188 -> 188 correct False -> False first None
+Starting 2050_qumix_k4v4_early1 block 543
+Verified 3 /60 2050_qumix_k4v4_early1 188 -> 188 correct False -> False first None
+Starting 2050_qumix_k4v4_random block 383
+Verified 4 /60 2050_qumix_k4v4_random 188 -> 188 correct False -> False first None
+Starting 2050_dllm_kvq_k4v4_control block -999999
+Verified 5 /60 2050_dllm_kvq_k4v4_control 188 -> 188 correct False -> False first None
+Starting 2050_dllm_kvq_k4v4_local block 447
+Verified 6 /60 2050_dllm_kvq_k4v4_local 188 -> 188 correct False -> False first None
+Starting 2050_dllm_kvq_k4v4_early1 block 415
+Verified 7 /60 2050_dllm_kvq_k4v4_early1 188 -> 188 correct False -> False first None
+Starting 2050_dllm_kvq_k4v4_random block 255
+Verified 8 /60 2050_dllm_kvq_k4v4_random 188 -> 178 correct False -> True first 256
+Starting 2038_qumix_k4v4_control block -999999
+Verified 9 /60 2038_qumix_k4v4_control None -> None correct False -> False first None
+Starting 2038_qumix_k4v4_local block 2885
+Verified 10 /60 2038_qumix_k4v4_local None -> None correct False -> False first None
+Starting 2038_qumix_k4v4_early1 block 2853
+Verified 11 /60 2038_qumix_k4v4_early1 None -> 71 correct False -> False first 2875
+Starting 2038_qumix_k4v4_random block 2629
+Verified 12 /60 2038_qumix_k4v4_random None -> None correct False -> False first None
+Starting 2028_dllm_kvq_k4v4_control block -999999
+Verified 13 /60 2028_dllm_kvq_k4v4_control 139 -> 139 correct False -> False first None
+Starting 2028_dllm_kvq_k4v4_local block 1591
+Verified 14 /60 2028_dllm_kvq_k4v4_local 139 -> 139 correct False -> False first None
+Starting 2028_dllm_kvq_k4v4_early1 block 1559
+Verified 15 /60 2028_dllm_kvq_k4v4_early1 139 -> 149 correct False -> True first 1559
+Starting 2028_dllm_kvq_k4v4_random block 1399
+Verified 16 /60 2028_dllm_kvq_k4v4_random 139 -> 139 correct False -> False first None
+Starting 2041_qumix_k4v4_control block -999999
+Verified 17 /60 2041_qumix_k4v4_control 396 -> 396 correct True -> True first None
+Starting 2041_qumix_k4v4_local block 902
+Verified 18 /60 2041_qumix_k4v4_local 396 -> 376 correct True -> False first 931
+Starting 2041_qumix_k4v4_early1 block 870
+Verified 19 /60 2041_qumix_k4v4_early1 396 -> 456 correct True -> False first 881
+Starting 2041_qumix_k4v4_random block 774
+Verified 20 /60 2041_qumix_k4v4_random 396 -> 396 correct True -> True first None
+Starting 2041_dllm_kvq_k4v4_control block -999999
+Verified 21 /60 2041_dllm_kvq_k4v4_control 396 -> 396 correct True -> True first None
+Starting 2041_dllm_kvq_k4v4_local block 1574
+Verified 22 /60 2041_dllm_kvq_k4v4_local 396 -> None correct True -> False first 1584
+Starting 2041_dllm_kvq_k4v4_early1 block 1542
+Verified 23 /60 2041_dllm_kvq_k4v4_early1 396 -> 396 correct True -> True first None
+Starting 2041_dllm_kvq_k4v4_random block 1446
+Verified 24 /60 2041_dllm_kvq_k4v4_random 396 -> 396 correct True -> True first None
+Starting 85_qumix_k4v4_control block -999999
+Verified 25 /60 85_qumix_k4v4_control None -> None correct False -> False first None
+Starting 85_qumix_k4v4_local block 5642
+Verified 26 /60 85_qumix_k4v4_local None -> None correct False -> False first 5654
+Starting 85_qumix_k4v4_early1 block 5610
+Verified 27 /60 85_qumix_k4v4_early1 None -> None correct False -> False first None
+Starting 85_qumix_k4v4_random block 5418
+Verified 28 /60 85_qumix_k4v4_random None -> None correct False -> False first None
+Starting 2012_dllm_kvq_k4v4_control block -999999
+Verified 29 /60 2012_dllm_kvq_k4v4_control None -> None correct False -> False first None
+Starting 2012_dllm_kvq_k4v4_local block 2033

@@ -1,0 +1,82 @@
+H51 CPU 2026-12-25T13:28:58Z 3.11.18 2.4.6
+omni /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/dream_omni30_k4v4_h17_h21_24576_v1
+lcb /tmp/evgeniystep-dream-1043-v1/dream_h23_lcb_v6_175_k4v4_24576_v1
+math /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/dream_h43_math500_h17_h34d_24576_v1
+h44 /tmp/evgeniystep-dream-1043-v1/dream_h44_math500_native_24576_v1
+h45 /tmp/evgeniystep-dream-1043-v1/dream_h45_omni201_k4v4_h17_h34d_24576_v1
+h37 /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/dream_h37_native_rewind_24576_v2
+Snapshot 1950 task/quantizer pairs
+Tokenizer SHA256 b2f85729378b484c6e835481e4a21c887aa3e53139070d5efea962c2f9ab2866
+BF audits 226 tokenizer True
+H48 snapshots [{'path': '/data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/h48_cpu_20261225_115802_08lyTM/per_id.csv', 'sha': '7f1cf4e3d9fda412202bb6d5b21bdbf8a9569eca226281edbc1fc2c601e82aba', 'finished': 1}]
+Checked 100 / 1950 issues 0
+Checked 200 / 1950 issues 0
+Checked 300 / 1950 issues 0
+Checked 400 / 1950 issues 0
+Checked 500 / 1950 issues 0
+Checked 600 / 1950 issues 0
+Checked 700 / 1950 issues 0
+Checked 800 / 1950 issues 0
+Checked 900 / 1950 issues 0
+Checked 1000 / 1950 issues 0
+Checked 1100 / 1950 issues 0
+Checked 1200 / 1950 issues 0
+Checked 1300 / 1950 issues 0
+Checked 1400 / 1950 issues 0
+Checked 1500 / 1950 issues 0
+Checked 1600 / 1950 issues 0
+Checked 1700 / 1950 issues 0
+Checked 1800 / 1950 issues 0
+Checked 1900 / 1950 issues 0
+Trace diagnostics 1558 BF35 226 issues 0
+Q=QuMix K=dLLM-KVQ. Positive interaction favors QuMix. D applied to BOTH arms in rewind.
+AIME83 plain common 83 / 83 Q 47 -> 50 3.6145 pp K 44 -> 49 6.0241 pp
+ Q-K -2.4096 pp CI [-14.4578, 9.6386] p 0.83882 Holm8 1.0 Q/K/tie 11 13 59
+AIME83 rewind common 83 / 83 Q 49 -> 53 4.8193 pp K 48 -> 51 3.6145 pp
+ Q-K 1.2048 pp CI [-10.8434, 13.253] p 1.0 Holm8 1.0 Q/K/tie 11 11 61
+Omni201 plain common 31 / 201 Q 12 -> 17 16.129 pp K 14 -> 11 -9.6774 pp
+ Q-K 25.8065 pp CI [3.2258, 48.3871] p 0.076172 Holm8 0.533203125 Q/K/tie 10 3 18
+Omni201 rewind common 28 / 201 Q 10 -> 15 17.8571 pp K 16 -> 12 -14.2857 pp
+ Q-K 32.1429 pp CI [7.1429, 57.1429] p 0.047852 Holm8 0.3828125 Q/K/tie 11 3 14
+MATH500 plain common 500 / 500 Q 398 -> 406 1.6 pp K 410 -> 415 1.0 pp
+ Q-K 0.6 pp CI [-2.2, 3.4] p 0.785011 Holm8 1.0 Q/K/tie 20 18 462
+MATH500 rewind common 486 / 500 Q 397 -> 403 1.2346 pp K 405 -> 406 0.2058 pp
+ Q-K 1.0288 pp CI [-1.6461, 3.7037] p 0.544863 Holm8 1.0 Q/K/tie 17 14 455
+LCB175 plain common 141 / 175 Q 65 -> 71 4.2553 pp K 75 -> 71 -2.8369 pp
+ Q-K 7.0922 pp CI [-2.1277, 16.3121] p 0.185017 Holm8 0.9295698255300522 Q/K/tie 21 13 107
+LCB175 rewind common 113 / 175 Q 61 -> 66 4.4248 pp K 71 -> 66 -4.4248 pp
+ Q-K 8.8496 pp CI [-1.7699, 19.469] p 0.154928 Holm8 0.9295698255300522 Q/K/tie 18 10 85
+Suite plain common 755 / 959 Q 522 -> 544 2.9139 pp K 543 -> 546 0.3974 pp
+ Q-K 2.5166 pp CI [-0.5298, 5.5629] p 0.126655 Holm8 exploratory Q/K/tie 62 47 646
+Suite rewind common 710 / 959 Q 517 -> 537 2.8169 pp K 540 -> 535 -0.7042 pp
+ Q-K 3.5211 pp CI [0.5634, 6.6197] p 0.031223 Holm8 exploratory Q/K/tie 57 38 615
+Suite plain same_wrong 177 Q W/L 17 0 K W/L 16 0
+Suite plain same_right 487 Q W/L 0 20 K W/L 0 17
+Suite plain four_each 710 Q W/L 43 26 K W/L 26 29
+Suite rewind same_wrong 143 Q W/L 13 0 K W/L 11 0
+Suite rewind same_right 490 Q W/L 0 18 K W/L 0 17
+Suite rewind four_each 710 Q W/L 44 24 K W/L 24 29
+length paired 769 Q/K 3748.84265 3543.56827 sign Holm 1.0
+checks paired 769 Q/K 74.47724 66.14174 sign Holm 1.0
+swaps paired 769 Q/K 20.08973 12.61769 sign Holm 0.0
+per1k paired 769 Q/K 3.94778 3.15635 sign Holm 0.0
+accepted_checks paired 715 Q/K 23.666 20.87757 sign Holm 0.0
+accepted_proposals paired 615 Q/K 65.22311 57.26441 sign Holm 0.0
+top paired 548 Q/K 0.46354 0.46751 sign Holm 0.535593
+gap paired 548 Q/K 0.00841 0.00794 sign Holm 0.000323
+margin paired 548 Q/K 0.03028 0.02357 sign Holm 0.0
+distance paired 548 Q/K 2.88491 2.97283 sign Holm 1.0
+changed_later paired 548 Q/K 0.34359 0.32393 sign Holm 0.206763
+math_proxy paired 548 Q/K 0.30106 0.32001 sign Holm 1.0
+first_block paired 548 Q/K 204.5438 200.68978 sign Holm 1.0
+early paired 769 Q/K 10.97659 8.17945 sign Holm 0.0
+late paired 769 Q/K 9.11313 4.43823 sign Holm 0.028453
+loop paired 769 Q/K 0.03771 0.04031 sign Holm 1.0
+bf_fixed paired 103 Q/K 19.68932 15.8932 sign Holm 1.0
+bf_spoiled paired 103 Q/K 11.84466 9.87379 sign Holm 1.0
+bf_net paired 103 Q/K 7.84466 6.01942 sign Holm 1.0
+bf_gain_pp paired 103 Q/K 6.48326 3.91648 sign Holm 0.356187
+bf_per100 paired 103 Q/K 23.02379 21.7938 sign Holm 1.0
+Unique branches Counter({'reuse': 3045, 'missing_base': 760, 'replay': 62, 'grade_needed': 19, 'outside_H17': 12, 'review_missing_trace': 1, 'pending_D_existing_queue': 1})
+IDs 975 issues 0 diagnostic issues 0 first divergences 1076
+Exploratory only. Incomplete D coverage and H48 exclusions may bias results. No code execution of solutions, no GPU.

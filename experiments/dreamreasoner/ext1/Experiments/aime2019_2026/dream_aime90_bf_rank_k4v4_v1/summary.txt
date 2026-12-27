@@ -1,0 +1,9 @@
+Verified 180/180 | pilot 62 excluded below
+qumix_k4v4 n=89 BF16=57 original=48
+bf_rank vs control: wins=[70, 77, 2006, 2016, 2028, 2038, 2048, 2058, 2061] losses=[64, 68, 78, 86, 2024, 2031, 2045, 2046, 2057] McNemar p=1
+BF-rank changed passes=29475, BF calls=283459, ties=5118
+bf_rank correct=48 recovered=8/17
+dllm_kvq_k4v4 n=89 BF16=57 original=49
+bf_rank vs control: wins=[64, 70, 2022, 2023, 2028, 2031, 2043, 2047, 2052, 2056, 2058, 2060] losses=[89, 2006, 2016, 2033, 2041, 2057, 2062] McNemar p=0.35928
+BF-rank changed passes=12703, BF calls=266675, ties=3577
+bf_rank correct=54 recovered=10/17

@@ -1,0 +1,46 @@
+H35 SHA256 0694b473b1c8b857f25a4367cb5aa12ffe1a3fc397fae9aa949e6df86f9f6253 BF lengths SHA256 6ca97c174a119813c85909319c51ccd9968c11702d1034eb4bc0b1183bc0f253 seed 20261222 bootstrap 50000 permutations 100000 3.11.18 (main, Oct 26 2026, 15:28:55) [GCC 13.3.0] 2.4.6 Linux-5.15.0-160-generic-x86_64-with-glibc2.39
+Verified 20 /226
+Verified 40 /226
+Verified 60 /226
+Verified 80 /226
+Verified 100 /226
+Verified 120 /226
+Verified 140 /226
+Verified 160 /226
+Verified 180 /226
+Verified 200 /226
+Verified 220 /226
+Verified 226/226 | passes 756531 gate 31138
+primary qumix_k4v4 all agreement n=113 delta=+6.440 pp CI95=[+5.114,+7.800] p=9.9999e-06 Holm=1.99998e-05
+accuracy qumix_k4v4 all accuracy n=113 delta=+6.195 pp CI95=[-1.770,+14.159] p=0.21004 Holm=1
+sensitivity qumix_k4v4 all strict n=113 delta=+7.426 pp CI95=[+6.037,+8.853] p=9.9999e-06 Holm=9.9999e-05
+sensitivity qumix_k4v4 all same n=113 delta=+5.709 pp CI95=[+4.422,+7.032] p=9.9999e-06 Holm=9.9999e-05
+sensitivity qumix_k4v4 all strict_same n=113 delta=+6.686 pp CI95=[+5.364,+8.060] p=9.9999e-06 Holm=9.9999e-05
+sensitivity qumix_k4v4 all same_count n=113 delta=+6.441 pp CI95=[+5.131,+7.800] p=9.9999e-06 Holm=9.9999e-05
+sensitivity qumix_k4v4 all no_loop n=105 delta=+5.918 pp CI95=[+4.616,+7.250] p=9.9999e-06 Holm=9.9999e-05
+datasets qumix_k4v4 aime agreement n=83 delta=+6.656 pp CI95=[+5.140,+8.216] p=9.9999e-06 Holm=3.99996e-05
+accuracy qumix_k4v4 aime accuracy n=83 delta=+3.614 pp CI95=[-4.819,+12.048] p=0.581055 Holm=1
+datasets qumix_k4v4 omni agreement n=30 delta=+5.839 pp CI95=[+3.381,+8.667] p=3.99996e-05 Holm=7.99992e-05
+accuracy qumix_k4v4 omni accuracy n=30 delta=+13.333 pp CI95=[-6.667,+33.333] p=0.34375 Holm=1
+associations qumix_k4v4 stratified BF_length_long_minus_short n=aime=46/37 omni=19/11 delta=-0.353 pp CI95=[-3.153,+2.445] p=0.798022 Holm=1
+associations qumix_k4v4 stratified recovered_minus_lost n=aime=8/5 omni=7/3 delta=-4.563 pp CI95=[-7.967,-1.248] p=0.0284797 Holm=0.170878
+associations qumix_k4v4 all late_minus_early n=53 delta=-2.065 pp CI95=[-4.926,+0.263] p=0.121999 Holm=0.609994
+primary dllm_kvq_k4v4 all agreement n=113 delta=+3.708 pp CI95=[+2.159,+5.080] p=9.9999e-06 Holm=1.99998e-05
+accuracy dllm_kvq_k4v4 all accuracy n=113 delta=+4.425 pp CI95=[-3.540,+12.389] p=0.38331 Holm=1
+sensitivity dllm_kvq_k4v4 all strict n=113 delta=+4.718 pp CI95=[+3.127,+6.127] p=9.9999e-06 Holm=9.9999e-05
+sensitivity dllm_kvq_k4v4 all same n=113 delta=+3.590 pp CI95=[+2.062,+4.915] p=9.9999e-06 Holm=9.9999e-05
+sensitivity dllm_kvq_k4v4 all strict_same n=113 delta=+4.542 pp CI95=[+2.971,+5.924] p=9.9999e-06 Holm=9.9999e-05
+sensitivity dllm_kvq_k4v4 all same_count n=113 delta=+3.708 pp CI95=[+2.170,+5.075] p=9.9999e-06 Holm=9.9999e-05
+sensitivity dllm_kvq_k4v4 all no_loop n=102 delta=+4.677 pp CI95=[+3.570,+5.791] p=9.9999e-06 Holm=9.9999e-05
+datasets dllm_kvq_k4v4 aime agreement n=83 delta=+4.518 pp CI95=[+3.134,+5.907] p=9.9999e-06 Holm=3.99996e-05
+accuracy dllm_kvq_k4v4 aime accuracy n=83 delta=+6.024 pp CI95=[-2.410,+15.663] p=0.301758 Holm=1
+datasets dllm_kvq_k4v4 omni agreement n=30 delta=+1.465 pp CI95=[-2.863,+4.532] p=0.575184 Holm=0.575184
+accuracy dllm_kvq_k4v4 omni accuracy n=30 delta=+0.000 pp CI95=[-16.667,+16.667] p=1 Holm=1
+associations dllm_kvq_k4v4 stratified BF_length_long_minus_short n=aime=46/37 omni=19/11 delta=-1.710 pp CI95=[-4.480,+0.914] p=0.263647 Holm=1
+associations dllm_kvq_k4v4 stratified recovered_minus_lost n=aime=10/5 omni=3/3 delta=-2.166 pp CI95=[-6.042,+1.416] p=0.280697 Holm=1
+associations dllm_kvq_k4v4 all late_minus_early n=60 delta=-1.008 pp CI95=[-4.330,+1.750] p=0.590414 Holm=1
+Primary: equal task weights, H17 minus Q agreement with BF16 rank at fixed Q count on H17 states, percentage points per eligible check. Zero-check tasks excluded from agreement only.
+Two-sided tests; Holm within each family. Pointwise task bootstrap CIs. Exploratory, previously inspected data. No independent pass assumption.
+Length: BF16 output >=4096 vs shorter. Phase: block start >=4096 minus earlier, only traces with both. Outcome: recovered vs lost. Stratified contrasts weighted by n1*n2/(n1+n2); no causal inference.
+Same tokens: BF16 and Q at compared positions. Accuracy: saved grades, including automatic Omni grades. No live speed measurement.
+COMPLETE

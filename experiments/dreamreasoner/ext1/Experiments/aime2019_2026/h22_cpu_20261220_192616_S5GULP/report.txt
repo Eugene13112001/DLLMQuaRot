@@ -1,0 +1,282 @@
+H22 CPU ONLY
+AIME 83 IDs x 2
+Omni-MATH ['1074', '1364', '2234', '2592', '2656']
+Omni-MATH pilot | cap 24576 | H21 offline | last boxed answer
+bf16 4/5 review=0 mean_length=7423.2
+dllm_kvq_k4v4_control 2/5 review=1 mean_length=10470.6
+dllm_kvq_k4v4_h17 3/5 review=1 mean_length=9831.6
+dllm_kvq_k4v4_h21_offline 3/5 review=1 mean_length=9496.2
+qumix_k4v4_control 3/5 review=1 mean_length=10240.2
+qumix_k4v4_h17 2/5 review=1 mean_length=8173.0
+qumix_k4v4_h21_offline 1/5 review=2 mean_length=12324.8
+
+Tokenizer OK /data/hf_cache/hub/models--Dream-org--DreamReasoner-8B/snapshots/ed62b1d2c82ccd234b05ed2463b4c0ee640f2068/tokenizer.json
+
+======================================================================
+OMNI-MATH FULL TRACE ANALYSIS
+======================================================================
+
+OMNI 1074 gold 45360
+qumix_k4v4 C/H17/H21 45360 2520 2520 len 2858 1774 swaps 10 /1K 5.64 first512 5 same 1 diff 50
+  Control: ' of size 4, and pairwise intersections each of size 2. No condition on triple intersection? Not given; could be 0,1,2? But constraints may restrict.\n\nLet’s denote the ground set size n=8. We have three 4-element subsets with pairwise intersections size 2. Let’s denote:\n\nLet x = |A∩B∩C| (triple intersection). Then each pairwise intersection siz
+  H17:     " of size 4, and pairwise intersections each of size 2. No condition on triple intersection? Not given; could be 0,1,2? Let's analyze constraints.\n\nLet’s denote the ground set size n=8. Each set size 4. Pairwise intersections size 2. Let x = |A∩B∩C| = t. Then each pairwise intersection includes t plus possibly other elements that are in exactly t
+dllm_kvq_k4v4 C/H17/H21 45360 ? 45360 len 2623 24576 swaps 6 /1K 0.24 first512 1 same 1 diff 899
+  Control: ' of size (2 - x) each (AB, BC, CA). And three categories of size x each (A, B, C). And one category N of size (2 - x). So total categories: 1 (T) + 3 (pairwise) + 3 (exclusive) + 1 (N) = 8 categories.\n\nThus denominator: x! * (2 - x)!^3 * x!^3 * (2 - x'
+  H17:     ' of size (2 - x) each (AB, BC, CA). And three categories of size x each (A, B, C). And one category of size x (T). Actually T also size x. So we have four categories of size x: T, A, B, C. And three categories of size (2 - x): AB, BC, CA. And one category of size (2 - x): N? Wait N size is 2 -'
+
+OMNI 1364 gold 1005
+qumix_k4v4 C/H17/H21 2009 1005 1005 len 6087 7645 swaps 34 /1K 4.45 first512 3 same 1 diff 91
+  Control: ' Constant term is either +1 or -1? The expression says ... ± x ± 1, so constant term can be ±1. So all coefficients are ±1, with leading coefficient +1.\n\nWe need polynomial with no real roots. Maximize number of -1 coefficients.\n\nWe need to consider sign pattern such that p(x) >0 for all real x (since leading coefficient positive, as x→∞, p→∞;
+  H17:     ' Constant term is either +1 or -1? The expression says ... ± x ± 1, so constant term can be ±1. So all coefficients are either +1 or -1, with leading coefficient fixed +1. The polynomial has no real roots. Need to maximize number of -1 coefficients.\n\nWe need to consider sign pattern such that p(x) >0 for all real x (since leading coefficient pos
+dllm_kvq_k4v4 C/H17/H21 1005 1005 1005 len 7089 5825 swaps 39 /1K 6.7 first512 5 same 1 diff 92
+  Control: '1). The constant term is also ±1? The expression says ... ± x ± 1, so constant term can be +1 or -1. So total coefficients = 2011 (degree 0 to 2010). Leading coefficient is +1 fixed. Others can be ±1.\n\nWe need polynomial with no real roots. Determine maximum number of -1 coefficients possible.\n\nWe need to consider sign pattern such that p(x) >
+  H17:     "1). The constant term is also ±1? The expression says ... ± x ± 1, so constant term can be +1 or -1. So we have 2011 coefficients (degree 0 to 2010). The leading coefficient is +1 (must be +1). Others can be ±1. We need polynomial with no real roots. Maximize number of -1 coefficients.\n\nWe need to find maximum count of -1's such"
+
+OMNI 2234 gold 314
+qumix_k4v4 C/H17/H21 314 313 313 len 4794 3887 swaps 24 /1K 6.17 first512 4 same 1 diff 407
+  Control: " corresponds to k = n-1. So the 200th solution corresponds to k = 199.\n\nThus we need to find solution x in interval (kπ - π/2, kπ + π/2) with k=199. So interval: (199π - π/2, 199π + π/2). That's roughly (199π - 0.5π, 1"
+  H17:     ' corresponds to k = n-1. So the 200th solution corresponds to k = 199.\n\nThus we need to find solution x_k in interval (kπ - π/2, kπ + π/2) for k=199.\n\nWe need approximate x_k. For large k, tan x ≈ x - kπ (since near asymptote). But we can use expansion: Let x = kπ + δ, where'
+dllm_kvq_k4v4 C/H17/H21 159 313 313 len 4913 7242 swaps 28 /1K 3.87 first512 2 same 1 diff 263
+  Control: '2) is before first asymptote. In (0, π/2), tan x increases from 0 to +∞. RHS x - π/2 increases from -π/2 to 0. So tan x > RHS for all x? At x=0, tan0=0, RHS = -π/2, so tan > RHS. At x→π/2-, tan→+∞, RHS→0. So tan > RHS. So f'
+  H17:     '2) is before first asymptote. In (0, π/2), tan x increases from 0 to +∞. RHS x - π/2 ranges from -π/2 to 0. So tan x > RHS? At x=0, tan0=0, RHS = -π/2, so tan > RHS. At x→π/2-, tan→+∞, RHS→0. So tan > RHS throughout? Need to see if'
+
+OMNI 2592 gold 255
+qumix_k4v4 C/H17/H21 255 ? ? len 12886 23742 swaps 166 /1K 6.99 first512 1 same 1 diff 557
+  Control: ' sqrt(2) AP = BP + CP.\n\nWe also have triangle ABC: equilateral, side s. Maybe we can use vectors or law of cosines for triangles APB, APC, etc.\n\nLet’s denote a = AP, b = BP, c = CP. Unknowns a,b,c.\n\nWe have:\n\n(1) b^2 + c^2 + b c = s^2.\n\n(2) sqrt(2) a = b + c.\n\n'
+  H17:     ' sqrt(2) AP = BP + CP.\n\nWe also have triangle ABC: equilateral, side s. Maybe we can use vectors or law of cosines in triangles APB, APC, etc.\n\nLet’s denote a = AP, b = BP, c = CP.\n\nWe have:\n\n(1) b^2 + c^2 + b c = s^2.\n\n(2) sqrt(2) a = b + c.\n\nWe also have geometry constraints linking'
+dllm_kvq_k4v4 C/H17/H21 163 255 255 len 13152 7215 swaps 22 /1K 3.05 first512 4 same 1 diff 855
+  Control: ' law of cosines for differences:\n\n|u - w|^2 = b^2 + a^2 - 2 u·w = s^2. (Eq A)\n\n|v - w|^2 = c^2 + a^2 - 2 v·w = s^2. (Eq B)\n\n|u - v|^2 = b^2 + c^2 - 2 u·v = s^2. (Eq C)\n\nWe know'
+  H17:     ' law of cosines for differences:\n\n|u - w|^2 = b^2 + a^2 - 2 u·w = s^2. So u·w = (b^2 + a^2 - s^2)/2. (Eq A)\n\nSimilarly, v·w = (c^2 + a^2 - s^2)/2. (Eq B)\n\nAlso |u - v|^2 = b^2 + c^2'
+
+OMNI 2656 gold 11
+qumix_k4v4 C/H17/H21 ? 11 ? len 24576 3817 swaps 8 /1K 2.1 first512 1 same 1 diff 653
+  Control: "003) negative. That's 5 negatives => product negative. So not allowed.\n\nBetween 2001 and 2002: (n-1001) positive, (n-2001) positive small, (n-2002) negative, others negative => total negatives = 4? Let's count: (n-2002) negative, (n-3001) negative,"
+  H17:     "003) negative. That's 5 negatives => product negative. So not allowed.\n\nBetween 2001 and 2002: factors: (n-1001) positive, (n-2001) positive small, (n-2002) negative, (n-3001) negative, (n-3002) negative, (n-3003) negative. That"
+dllm_kvq_k4v4 C/H17/H21 ? 11 ? len 24576 4300 swaps 9 /1K 2.09 first512 2 same 1 diff 226
+  Control: ' these numbers to make factors small. The product will be small when n is close to one of the a_i, making one factor small (maybe zero). But if n equals any a_i, product zero, not positive. So we need n not equal to any a_i, but close.\n\nWe need to find integer n that yields minimal positive product.\n\nObservation: The factors are spaced roughly
+  H17:     " these numbers to make factors small. The product will be small when n is close to one of the a_i, making one factor small (maybe zero). But n cannot equal any a_i because then m=0 not positive. So we need n adjacent to one of them, making factor = ±1, ±2, etc.\n\nWe need to consider sign pattern: If n is between two consecutive a_i, then some fac
+
+======================================================================
+AIME FULL H17 ANALYSIS
+======================================================================
+AIME qumix_k4v4 70 fixed rate 7.12 first512 4
+AIME qumix_k4v4 77 fixed rate 4.79 first512 1
+AIME qumix_k4v4 78 spoiled rate 6.23 first512 1
+Verified 20 /166
+AIME qumix_k4v4 88 fixed rate 8.89 first512 4
+AIME qumix_k4v4 2016 fixed rate 7.61 first512 1
+Verified 40 /166
+AIME qumix_k4v4 2022 fixed rate 4.66 first512 2
+AIME qumix_k4v4 2027 fixed rate 7.16 first512 3
+AIME qumix_k4v4 2033 spoiled rate 4.51 first512 4
+AIME qumix_k4v4 2041 spoiled rate 2.79 first512 2
+Verified 60 /166
+AIME qumix_k4v4 2044 fixed rate 2.60 first512 3
+AIME qumix_k4v4 2046 spoiled rate 0.53 first512 0
+AIME qumix_k4v4 2055 spoiled rate 6.63 first512 3
+AIME qumix_k4v4 2060 fixed rate 6.38 first512 3
+Verified 80 /166
+AIME dllm_kvq_k4v4 64 fixed rate 4.69 first512 3
+AIME dllm_kvq_k4v4 70 fixed rate 5.60 first512 2
+AIME dllm_kvq_k4v4 71 spoiled rate 4.15 first512 1
+AIME dllm_kvq_k4v4 79 spoiled rate 2.94 first512 2
+Verified 100 /166
+AIME dllm_kvq_k4v4 89 spoiled rate 1.18 first512 3
+AIME dllm_kvq_k4v4 2011 fixed rate 6.71 first512 5
+Verified 120 /166
+AIME dllm_kvq_k4v4 2030 fixed rate 7.27 first512 7
+AIME dllm_kvq_k4v4 2031 fixed rate 4.07 first512 2
+AIME dllm_kvq_k4v4 2038 spoiled rate 5.38 first512 3
+Verified 140 /166
+AIME dllm_kvq_k4v4 2045 fixed rate 5.70 first512 4
+AIME dllm_kvq_k4v4 2054 fixed rate 2.54 first512 2
+AIME dllm_kvq_k4v4 2056 fixed rate 2.92 first512 3
+AIME dllm_kvq_k4v4 2058 fixed rate 1.94 first512 0
+Verified 160 /166
+AIME dllm_kvq_k4v4 2060 fixed rate 4.80 first512 1
+AIME dllm_kvq_k4v4 2062 spoiled rate 7.99 first512 5
+Verified 166 AIME + 25 Omni traces
+
+=================================================================
+qumix_k4v4 C/H17 47 50
+=================================================================
+
+ fixed n= 8
+  length         mean=7686.1250 median=8310.5000
+  swaps          mean=48.0000 median=44.0000
+  rate           mean=6.1521 median=6.7515
+  checks         mean=187.1250 median=174.5000
+  acceptance     mean=0.2513 median=0.2586
+  s128           mean=0.5000 median=0.0000
+  s256           mean=1.6250 median=1.5000
+  s512           mean=2.6250 median=3.0000
+  s1024          mean=6.1250 median=6.0000
+  s4096          mean=26.8750 median=27.0000
+  first          mean=166.6250 median=173.0000
+  top            mean=0.4529 median=0.4570
+  gap            mean=0.0083 median=0.0083
+  margin         mean=0.0344 median=0.0351
+  distance       mean=2.7304 median=2.4525
+  wait           mean=1.7774 median=1.7882
+  revised        mean=0.3077 median=0.3085
+  near           mean=24.7500 median=21.0000
+
+ wrong n= 28
+  length         mean=13933.7500 median=12892.0000
+  swaps          mean=58.0357 median=46.5000
+  rate           mean=5.2848 median=4.9038
+  checks         mean=217.9286 median=199.0000
+  acceptance     mean=0.2510 median=0.2618
+  s128           mean=0.6071 median=0.0000
+  s256           mean=1.3214 median=1.0000
+  s512           mean=3.2857 median=3.0000
+  s1024          mean=7.3571 median=7.5000
+  s4096          mean=24.9643 median=23.0000
+  first          mean=221.6429 median=136.5000
+  top            mean=0.4526 median=0.4443
+  gap            mean=0.0085 median=0.0087
+  margin         mean=0.0323 median=0.0319
+  distance       mean=2.7966 median=2.6257
+  wait           mean=1.9174 median=1.9076
+  revised        mean=0.3031 median=0.3350
+  near           mean=29.5714 median=23.5000
+
+ spoiled n= 5
+  length         mean=12368.8000 median=8430.0000
+  swaps          mean=44.8000 median=14.0000
+  rate           mean=4.1367 median=4.5077
+  checks         mean=154.2000 median=48.0000
+  acceptance     mean=0.2846 median=0.2708
+  s128           mean=0.6000 median=0.0000
+  s256           mean=1.4000 median=1.0000
+  s512           mean=2.0000 median=2.0000
+  s1024          mean=5.2000 median=6.0000
+  s4096          mean=16.0000 median=14.0000
+  first          mean=321.6000 median=222.0000
+  top            mean=0.4597 median=0.4648
+  gap            mean=0.0084 median=0.0081
+  margin         mean=0.0318 median=0.0284
+  distance       mean=2.6249 median=2.6923
+  wait           mean=2.0676 median=1.8333
+  revised        mean=0.3920 median=0.3203
+  near           mean=21.0000 median=9.0000
+
+ right n= 42
+  length         mean=3323.9286 median=2996.5000
+  swaps          mean=16.2381 median=13.0000
+  rate           mean=4.5262 median=4.3308
+  checks         mean=65.4524 median=55.5000
+  acceptance     mean=0.2513 median=0.2442
+  s128           mean=0.3810 median=0.0000
+  s256           mean=1.2381 median=1.0000
+  s512           mean=2.5000 median=2.0000
+  s1024          mean=5.6190 median=5.0000
+  s4096          mean=14.2857 median=13.0000
+  first          mean=197.1429 median=175.5000
+  top            mean=0.4640 median=0.4630
+  gap            mean=0.0085 median=0.0083
+  margin         mean=0.0299 median=0.0282
+  distance       mean=2.5652 median=2.5414
+  wait           mean=1.8936 median=1.7071
+  revised        mean=0.3144 median=0.3038
+  near           mean=8.0952 median=6.5000
+
+=================================================================
+dllm_kvq_k4v4 C/H17 44 49
+=================================================================
+
+ fixed n= 10
+  length         mean=6107.7000 median=4644.0000
+  swaps          mean=27.5000 median=24.5000
+  rate           mean=4.6246 median=4.7428
+  checks         mean=140.1000 median=117.5000
+  acceptance     mean=0.2057 median=0.1958
+  s128           mean=0.6000 median=0.5000
+  s256           mean=1.3000 median=1.0000
+  s512           mean=2.9000 median=2.5000
+  s1024          mean=7.8000 median=8.0000
+  s4096          mean=20.0000 median=21.0000
+  first          mean=185.6000 median=132.0000
+  top            mean=0.4553 median=0.4523
+  gap            mean=0.0072 median=0.0075
+  margin         mean=0.0235 median=0.0234
+  distance       mean=2.5605 median=2.4604
+  wait           mean=1.9895 median=1.7083
+  revised        mean=0.2981 median=0.2712
+  near           mean=14.6000 median=15.0000
+
+ wrong n= 29
+  length         mean=13546.4138 median=14063.0000
+  swaps          mean=41.1034 median=38.0000
+  rate           mean=3.7738 median=4.1340
+  checks         mean=221.4138 median=213.0000
+  acceptance     mean=0.1909 median=0.1863
+  s128           mean=0.2414 median=0.0000
+  s256           mean=0.8621 median=1.0000
+  s512           mean=2.6552 median=2.0000
+  s1024          mean=5.8621 median=6.0000
+  s4096          mean=18.2414 median=16.0000
+  first          mean=255.7241 median=220.0000
+  top            mean=0.4535 median=0.4506
+  gap            mean=0.0077 median=0.0077
+  margin         mean=0.0229 median=0.0235
+  distance       mean=2.6484 median=2.3939
+  wait           mean=1.8561 median=1.8687
+  revised        mean=0.2865 median=0.2895
+  near           mean=21.8621 median=24.0000
+
+ spoiled n= 5
+  length         mean=10074.0000 median=2719.0000
+  swaps          mean=42.0000 median=12.0000
+  rate           mean=4.3286 median=4.1494
+  checks         mean=209.8000 median=53.0000
+  acceptance     mean=0.2068 median=0.1995
+  s128           mean=1.0000 median=1.0000
+  s256           mean=1.4000 median=1.0000
+  s512           mean=2.8000 median=3.0000
+  s1024          mean=5.8000 median=4.0000
+  s4096          mean=17.4000 median=12.0000
+  first          mean=116.4000 median=68.0000
+  top            mean=0.4778 median=0.4675
+  gap            mean=0.0087 median=0.0093
+  margin         mean=0.0241 median=0.0235
+  distance       mean=2.5093 median=2.7500
+  wait           mean=1.9184 median=1.7241
+  revised        mean=0.3717 median=0.4138
+  near           mean=19.8000 median=5.0000
+
+ right n= 39
+  length         mean=3945.2308 median=2857.0000
+  swaps          mean=14.6154 median=13.0000
+  rate           mean=3.7367 median=3.5995
+  checks         mean=70.4359 median=55.0000
+  acceptance     mean=0.2125 median=0.2045
+  s128           mean=0.5897 median=0.0000
+  s256           mean=1.2308 median=1.0000
+  s512           mean=2.1282 median=2.0000
+  s1024          mean=4.9744 median=5.0000
+  s4096          mean=11.5641 median=12.0000
+  first          mean=259.3590 median=175.0000
+  top            mean=0.4768 median=0.4758
+  gap            mean=0.0083 median=0.0081
+  margin         mean=0.0247 median=0.0237
+  distance       mean=2.7844 median=2.8667
+  wait           mean=2.0152 median=1.9167
+  revised        mean=0.2813 median=0.3200
+  near           mean=7.0769 median=5.0000
+
+======================================================================
+STATISTICAL TESTS | 20000 permutations | Holm
+======================================================================
+dllm_kvq_k4v4 fixed-wrong rate delta 0.851 p 0.06660 Holm 0.53277
+dllm_kvq_k4v4 spoiled-right rate delta 0.592 p 0.30058 Holm 1.00000
+qumix_k4v4 fixed-wrong rate delta 0.867 p 0.31833 Holm 1.00000
+qumix_k4v4 fixed-wrong s512 delta -0.661 p 0.32638 Holm 1.00000
+dllm_kvq_k4v4 spoiled-right s512 delta 0.672 p 0.37398 Holm 1.00000
+qumix_k4v4 spoiled-right rate delta -0.389 p 0.62407 Holm 1.00000
+dllm_kvq_k4v4 fixed-wrong s512 delta 0.245 p 0.75831 Holm 1.00000
+qumix_k4v4 spoiled-right s512 delta -0.500 p 1.00000 Holm 1.00000
+
+COMPLETE H22 CPU
+Total swap events 5508
+Results /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/h22_cpu_20261220_192616_S5GULP

@@ -1,0 +1,75 @@
+H57 CPU 2026-12-25T18:43:43Z 3.11.18 2.4.6
+omni /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/dream_omni30_k4v4_h17_h21_24576_v1
+lcb /tmp/evgeniystep-dream-1043-v1/dream_h23_lcb_v6_175_k4v4_24576_v1
+math /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/dream_h43_math500_h17_h34d_24576_v1
+h44 /tmp/evgeniystep-dream-1043-v1/dream_h44_math500_native_24576_v1
+h45 /tmp/evgeniystep-dream-1043-v1/dream_h45_omni201_k4v4_h17_h34d_24576_v1
+h37 /data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/dream_h37_native_rewind_24576_v2
+Snapshot 1950 task/quantizer pairs
+Tokenizer SHA256 b2f85729378b484c6e835481e4a21c887aa3e53139070d5efea962c2f9ab2866
+BF audits 226 tokenizer True
+H48 snapshots [{'path': '/data/users/evgeniystep/quantization/DLLMQuaRot/out/aime2019_2026/h48_cpu_20261225_115802_08lyTM/per_id.csv', 'sha': '7f1cf4e3d9fda412202bb6d5b21bdbf8a9569eca226281edbc1fc2c601e82aba', 'finished': 1}]
+Checked 100 / 1950 issues 0
+Checked 200 / 1950 issues 0
+Checked 300 / 1950 issues 0
+Checked 400 / 1950 issues 0
+Checked 500 / 1950 issues 0
+Checked 600 / 1950 issues 0
+Checked 700 / 1950 issues 0
+Checked 800 / 1950 issues 0
+Checked 900 / 1950 issues 0
+Checked 1000 / 1950 issues 0
+Checked 1100 / 1950 issues 0
+Checked 1200 / 1950 issues 0
+Checked 1300 / 1950 issues 0
+Checked 1400 / 1950 issues 0
+Checked 1500 / 1950 issues 0
+Checked 1600 / 1950 issues 0
+Checked 1700 / 1950 issues 0
+Checked 1800 / 1950 issues 0
+Checked 1900 / 1950 issues 0
+Trace diagnostics 1574 BF35 226 issues 0
+AIME83 plain matched 83 BF graded 83 Q/K net 3 5
+AIME83 rewind matched 83 BF graded 83 Q/K net 4 3
+Omni201 plain matched 38 BF graded 38 Q/K net 4 -2
+Omni201 rewind matched 33 BF graded 33 Q/K net 4 -3
+MATH500 plain matched 500 BF graded 489 Q/K net 8 5
+MATH500 rewind matched 486 BF graded 476 Q/K net 6 1
+LCB175 plain matched 141 BF graded 140 Q/K net 6 -4
+LCB175 rewind matched 113 BF graded 112 Q/K net 5 -5
+Suite plain matched 762 BF graded 750 Q/K net 21 4
+plain BF/Q0/K0 000 n 146 Q + / - 6 0 K + / - 4 0
+plain BF/Q0/K0 001 n 22 Q + / - 7 0 K + / - 0 7
+plain BF/Q0/K0 010 n 15 Q + / - 0 7 K + / - 6 0
+plain BF/Q0/K0 011 n 20 Q + / - 0 6 K + / - 0 5
+plain BF/Q0/K0 100 n 32 Q + / - 11 0 K + / - 11 0
+plain BF/Q0/K0 101 n 33 Q + / - 27 0 K + / - 0 6
+plain BF/Q0/K0 110 n 21 Q + / - 0 3 K + / - 12 0
+plain BF/Q0/K0 111 n 461 Q + / - 0 12 K + / - 0 12
+Suite rewind matched 715 BF graded 704 Q/K net 19 -4
+rewind BF/Q0/K0 000 n 120 Q + / - 5 0 K + / - 4 0
+rewind BF/Q0/K0 001 n 17 Q + / - 4 0 K + / - 0 5
+rewind BF/Q0/K0 010 n 11 Q + / - 0 5 K + / - 5 0
+rewind BF/Q0/K0 011 n 22 Q + / - 0 6 K + / - 0 5
+rewind BF/Q0/K0 100 n 22 Q + / - 8 0 K + / - 6 0
+rewind BF/Q0/K0 101 n 33 Q + / - 27 0 K + / - 0 7
+rewind BF/Q0/K0 110 n 17 Q + / - 0 2 K + / - 9 0
+rewind BF/Q0/K0 111 n 462 Q + / - 0 10 K + / - 0 12
+AllAvailable plain matched 772 BF graded 760 Q/K net 20 6
+AllAvailable rewind matched 725 BF graded 714 Q/K net 18 -4
+Common opportunity plain 011 spoil n 20 Q only 3 K only 2 both 3 p 1.0 Holm 1.0
+Common opportunity plain 100 fix n 32 Q only 4 K only 4 both 7 p 1.0 Holm 1.0
+Common opportunity rewind 011 spoil n 22 Q only 3 K only 2 both 3 p 1.0 Holm 1.0
+Common opportunity rewind 100 fix n 22 Q only 4 K only 2 both 4 p 0.6875 Holm 1.0
+Local agreement qumix_k4v4 positive n 94 restored/broken 2127 1216 answers fixed/spoiled 13 8
+Local agreement qumix_k4v4 negative n 12 restored/broken 47 72 answers fixed/spoiled 2 0
+Local agreement qumix_k4v4 zero n 7 restored/broken 42 42 answers fixed/spoiled 0 0
+Local agreement qumix_k4v4 all n 113 restored/broken 2216 1330 answers fixed/spoiled 15 8
+Local agreement dllm_kvq_k4v4 positive n 85 restored/broken 1576 871 answers fixed/spoiled 9 7
+Local agreement dllm_kvq_k4v4 negative n 17 restored/broken 95 140 answers fixed/spoiled 0 1
+Local agreement dllm_kvq_k4v4 zero n 11 restored/broken 87 87 answers fixed/spoiled 4 0
+Local agreement dllm_kvq_k4v4 all n 113 restored/broken 1758 1098 answers fixed/spoiled 13 8
+H35 linked graded checks 31138 of 31138. See diagnostic_errors.csv and coverage.csv.
+Read issues 0 diagnostic issues 0 H48 preliminary. No missing grade counted as failure.
+Exploratory. Local agreement is not a causal label per edit. Suite excludes extra AIME6 and Omni10. Standardized descriptive weights=min(nQ,nK) by dataset, BF length band, BF and baseline grades.
+strict_same: unique BF leader and unchanged proposed token IDs at relevant positions. Early/late split by block start at 4096. Counts clustered by task, descriptive only.

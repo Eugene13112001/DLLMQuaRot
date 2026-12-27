@@ -1,0 +1,12 @@
+H82-A Full BF16 | MULTI GPU 3,4,5,6,7
+Checked 98/610 | remaining 512
+Complete pairs 10/305
+Active GPUs [3, 4, 6, 7]
+Checks 13614
+Swaps 4151
+Hidden GiB 4.077
+Free disk GiB 408.97
+Reserve 20 GiB | GPU 7 ALLOWED
+qumix_k4v4 55/305 checks=7607 swaps=2738 Pure=2818 Mixed=699
+dllm_kvq_k4v4 43/305 checks=6007 swaps=1413 Pure=2014 Mixed=184
+Projected hidden total GiB 25.38

@@ -1,0 +1,28 @@
+id,mode,pos,reference_digit,gold,delta,q_first_token,q_first_commit_step,q_first_pred,q_first_correct,q_first_length,q_first_nfe,q_first_context,q_first_trace,bf_first_token,bf_first_commit_step,bf_first_pred,bf_first_correct,bf_first_length,bf_first_nfe,bf_first_context,bf_first_trace
+64,dllm_kvq_k4v4,2031,4,[110],0,0,2,110,True,9768,4437,"0^4 = 8^4 = 4096. Reduce mod 289: 289*14 = 4046 (since 289*10=2890, *4=1156, sum=",64_dllm_kvq_k4v4_q_first.jsonl.gz,4,3,110,True,4598,2354,"0^4 = 8^4 = 4096. Reduce mod 289: 289*14=4046, remainder 50. So a0^4 ≡ 50. a0^3 = 512",64_dllm_kvq_k4v4_bf_first.jsonl.gz
+64,qumix_k4v4,4734,1,[110],0,4,5,134,False,6156,2880,"37600001 not.
+
+m=81: 39032401+1=39032402 not.
+
+m=82: 40449696+1=404496",64_qumix_k4v4_q_first.jsonl.gz,1,11,134,False,6135,2909,"37600001 not.
+
+m=81: 39036101+1=39036102 not.
+
+m=82: 40449696+1=404496",64_qumix_k4v4_bf_first.jsonl.gz
+2053,qumix_k4v4,2953,9,[279],0,7,18,279,True,2969,1954,"Add the eight one‑digit numbers \(1,\dots ,8\) (they were not counted above):
+
+\[
+271 + 8 = 279 .
+\]
+
+\[
+\boxed{279}
+\]",2053_qumix_k4v4_q_first.jsonl.gz,9,19,279,True,2968,1954,"Add the eight one‑digit numbers \(1,\dots ,8\) (they were not counted above):
+
+\[
+271+8 = 279 .
+\]
+
+\[
+\boxed{279}
+\]",2053_qumix_k4v4_bf_first.jsonl.gz

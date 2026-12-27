@@ -1,0 +1,11 @@
+Checked 166/166 | position agreement vs BF16, not answer accuracy
+qumix_k4v4 H17 events=67496 calls=11149 swaps=2856 fixed=1581 spoiled=907 other=368 net=674
+qumix_k4v4 A events=67496 calls=11149 swaps=4230 fixed=2166 spoiled=1493 other=571 net=673
+qumix_k4v4 B events=67496 calls=67496 swaps=6901 fixed=3393 spoiled=2681 other=827 net=712
+qumix_k4v4 C events=67496 calls=67496 swaps=7768 fixed=4263 spoiled=2648 other=857 net=1615
+qumix_k4v4 D events=67496 calls=67496 swaps=8083 fixed=4547 spoiled=2703 other=833 net=1844
+dllm_kvq_k4v4 H17 events=62704 calls=10330 swaps=1981 fixed=1174 spoiled=686 other=121 net=488
+dllm_kvq_k4v4 A events=62704 calls=10330 swaps=3332 fixed=1706 spoiled=1389 other=237 net=317
+dllm_kvq_k4v4 B events=62704 calls=62704 swaps=4341 fixed=2093 spoiled=1970 other=278 net=123
+dllm_kvq_k4v4 C events=62704 calls=62704 swaps=4500 fixed=2294 spoiled=1941 other=265 net=353
+dllm_kvq_k4v4 D events=62704 calls=62704 swaps=4543 fixed=2331 spoiled=1970 other=242 net=361

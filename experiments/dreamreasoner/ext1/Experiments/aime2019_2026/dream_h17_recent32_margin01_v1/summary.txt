@@ -1,0 +1,5 @@
+Checked 166/166
+qumix_k4v4 83/83 control=44 H17=50 BF16=52 fixed=[70, 77, 88, 2016, 2022, 2027, 2038, 2044, 2048, 2060, 2061] spoiled=[78, 2033, 2041, 2046, 2055]
+checks=10480 proposed=4064 accepted=2751 native_nfe=273690 control_nfe=321582 cycles=8->7
+dllm_kvq_k4v4 83/83 control=43 H17=48 BF16=52 fixed=[64, 70, 2011, 2024, 2030, 2045, 2054, 2056, 2058, 2060] spoiled=[71, 79, 89, 2038, 2062]
+checks=11143 proposed=3668 accepted=2141 native_nfe=285729 control_nfe=284856 cycles=10->8

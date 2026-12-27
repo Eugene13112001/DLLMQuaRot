@@ -1,0 +1,65 @@
+H55 CPU 1950 rows. Verified H54 21e808b5d25780baf3e16aee8871f47f2919848964cb85c5df59cb80652adea2
+Scanned 100 issues 0 H54 mismatches 0
+Scanned 200 issues 0 H54 mismatches 0
+Scanned 300 issues 0 H54 mismatches 0
+Scanned 400 issues 0 H54 mismatches 0
+Scanned 500 issues 0 H54 mismatches 0
+Scanned 600 issues 0 H54 mismatches 0
+Scanned 700 issues 0 H54 mismatches 0
+Scanned 800 issues 0 H54 mismatches 0
+Scanned 900 issues 0 H54 mismatches 0
+Scanned 1000 issues 0 H54 mismatches 0
+Scanned 1100 issues 0 H54 mismatches 0
+Scanned 1200 issues 0 H54 mismatches 0
+Scanned 1300 issues 0 H54 mismatches 0
+Scanned 1400 issues 0 H54 mismatches 0
+Scanned 1500 issues 0 H54 mismatches 0
+Scanned 1600 issues 0 H54 mismatches 0
+Scanned 1700 issues 0 H54 mismatches 0
+Scanned 1800 issues 0 H54 mismatches 0
+Scanned 1900 issues 0 H54 mismatches 0
+Scanned 1950 issues 0 H54 mismatches 0
+Separate H17/BF Q {'single_swap': 197, 'count': 61, 'token': 22}
+Separate H17/BF K {'single_swap': 188, 'count': 58, 'token': 32, 'multi_swap': 2}
+Q coverage {'split': 286, 'missing_native': 2, 'missing_bf16_native': 675, 'missing_bf16': 12} H54 reproduced 285 of 285
+Q ALL 286 {'count': 63, 'single_swap': 201, 'token': 22} strict 68 strict no tie 54
+Q strict pass/block/step 7.5 -10.0 7.0 top/gap 0.626953125 0.0078125 lost/BF right 9 30
+Q count pass/block/step 13.0 8.0 6.0 top/gap 0.98828125 0.015625 lost/BF right 9 36
+Q single_swap pass/block/step 9.0 -1.0 6.0 top/gap 0.6015625 0.01171875 lost/BF right 29 109
+Q single_swap primary_gate {'prefix_lt32': 187, 'gap_gt002': 4, 'top_gt060': 4, 'eligible': 6}
+Q single_swap blocked_by {'prefix_lt32': 187, 'top_gt060': 101, 'gap_gt002': 57, 'eligible': 6}
+Q single_swap h17_reason {'unverified': 4, 'prefix_lt32': 183, 'gap_gt002': 4, 'top_gt060': 4, 'restored': 2, 'other_change': 2, 'local_kept': 1, 'margin_lt001': 1}
+Q AIME 89 {'count': 28, 'single_swap': 57, 'token': 4} strict 21 strict no tie 16
+Q LCB 154 {'token': 18, 'count': 26, 'single_swap': 110} strict 29 strict no tie 24
+Q Omni 43 {'single_swap': 34, 'count': 9} strict 18 strict no tie 14
+Q position pass10 loss early-late pp -3.38 bootstrap [-17.23,10.67]
+Q position first_block loss early-late pp -9.45 bootstrap [-23.93,5.02]
+Q single_swap pass10 loss early-late pp -4.30 bootstrap [-21.12,12.16]
+Q single_swap first_block loss early-late pp -6.66 bootstrap [-23.15,10.19]
+Q strict pass10 loss early-late pp 3.13 bootstrap [-27.52,33.60]
+Q strict first_block loss early-late pp 6.75 bootstrap [-28.35,41.86]
+K coverage {'split': 286, 'missing_native': 2, 'missing_bf16_native': 187, 'missing_bf16': 500} H54 reproduced 285 of 285
+K ALL 286 {'single_swap': 196, 'count': 56, 'token': 32, 'multi_swap': 2} strict 78 strict no tie 69
+K strict pass/block/step 11.0 -9.0 9.0 top/gap 0.57421875 0.01171875 lost/BF right 9 42
+K count pass/block/step 11.0 3.5 5.0 top/gap 0.978515625 0.01953125 lost/BF right 8 35
+K single_swap pass/block/step 11.0 1.0 7.0 top/gap 0.5859375 0.009765625 lost/BF right 28 103
+K single_swap primary_gate {'prefix_lt32': 183, 'eligible': 9, 'top_gt060': 4}
+K single_swap blocked_by {'prefix_lt32': 183, 'top_gt060': 94, 'gap_gt002': 45, 'eligible': 9}
+K single_swap h17_reason {'unverified': 6, 'prefix_lt32': 177, 'local_kept': 4, 'restored': 4, 'margin_lt001': 1, 'top_gt060': 4}
+K AIME 89 {'single_swap': 63, 'count': 21, 'token': 5} strict 28 strict no tie 25
+K LCB 154 {'token': 24, 'count': 27, 'single_swap': 102, 'multi_swap': 1} strict 38 strict no tie 35
+K Omni 43 {'single_swap': 31, 'count': 8, 'token': 3, 'multi_swap': 1} strict 12 strict no tie 9
+K position pass10 loss early-late pp -0.38 bootstrap [-14.87,14.17]
+K position first_block loss early-late pp -4.47 bootstrap [-18.74,9.69]
+K single_swap pass10 loss early-late pp -3.55 bootstrap [-21.18,14.22]
+K single_swap first_block loss early-late pp -5.81 bootstrap [-22.78,11.25]
+K strict pass10 loss early-late pp -2.57 bootstrap [-26.13,21.19]
+K strict first_block loss early-late pp -18.16 bootstrap [-45.66,7.07]
+Paired {'dataset': 'ALL', 'metric': 'early_position', 'n': 286, 'Qonly': 55, 'Konly': 38, 'p': 0.09656519729770464, 'holm': 0.5793911837862279}
+Paired {'dataset': 'ALL', 'metric': 'strict_notie', 'n': 286, 'Qonly': 32, 'Konly': 47, 'p': 0.11466035574580126, 'holm': 0.5793911837862279}
+Paired {'dataset': 'ALL', 'metric': 'token', 'n': 286, 'Qonly': 13, 'Konly': 23, 'p': 0.13249816396273673, 'holm': 0.5793911837862279}
+Paired {'dataset': 'ALL', 'metric': 'strict', 'n': 286, 'Qonly': 38, 'Konly': 48, 'p': 0.3318343545999156, 'holm': 0.9955030637997468}
+Paired {'dataset': 'ALL', 'metric': 'count', 'n': 286, 'Qonly': 33, 'Konly': 26, 'p': 0.4349928051221534, 'holm': 0.9955030637997468}
+Paired {'dataset': 'ALL', 'metric': 'single', 'n': 286, 'Qonly': 46, 'Konly': 41, 'p': 0.6682849967188074, 'holm': 0.9955030637997468}
+Exploratory; no causal claims. Missing traces and ungraded answers are never counted as failures.
+COMPLETE errors 0 mismatches 0 paired 286

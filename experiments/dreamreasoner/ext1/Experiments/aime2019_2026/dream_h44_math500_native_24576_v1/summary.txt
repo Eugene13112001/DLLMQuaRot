@@ -1,0 +1,9 @@
+New verified 512/512 | remaining 0 | reuse 488 conditional on unchanged decoding
+qumix_k4v4 n=500/500 control=398 H17=406 hybrid=411
+QuMix 24K reruns 12/12 correct=0 prefix matches=12 review=[]
+dllm_kvq_k4v4 n=500/500 control=410 H17=415 hybrid=415
+{'mode': 'qumix_k4v4', 'arm': 'hybrid', 'control': 398, 'target': 411, 'fixed': 23, 'spoiled': 10, 'delta_pp': 2.6, 'lo95': np.float64(0.4), 'hi95': np.float64(4.8), 'p': 0.03508203336969018, 'holm2': 0.07016406673938036}
+{'mode': 'dllm_kvq_k4v4', 'arm': 'hybrid', 'control': 410, 'target': 415, 'fixed': 12, 'spoiled': 7, 'delta_pp': 1.0, 'lo95': np.float64(-0.6), 'hi95': np.float64(2.8), 'p': 0.359283447265625, 'holm2': 0.359283447265625}
+{'mode': 'qumix_k4v4', 'arm': 'h17', 'control': 398, 'target': 406, 'fixed': 20, 'spoiled': 12, 'delta_pp': 1.6, 'lo95': np.float64(-0.6), 'hi95': np.float64(3.8), 'p': 0.21532714972272515, 'holm2': 0.4306542994454503}
+{'mode': 'dllm_kvq_k4v4', 'arm': 'h17', 'control': 410, 'target': 415, 'fixed': 12, 'spoiled': 7, 'delta_pp': 1.0, 'lo95': np.float64(-0.6), 'hi95': np.float64(2.8), 'p': 0.359283447265625, 'holm2': 0.4306542994454503}
+Exploratory paired exact McNemar, unadjusted bootstrap CI. Holm across two quantizers per endpoint once complete. Check prefix drift before pooling.

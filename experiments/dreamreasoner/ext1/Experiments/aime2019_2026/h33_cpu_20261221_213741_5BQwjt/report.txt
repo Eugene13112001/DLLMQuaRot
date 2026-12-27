@@ -1,0 +1,67 @@
+H 29 planned 60 98cce761ec34549cff336f2a6aa4e492cfaad71dd0784cb15a9b876634f5a5db
+Checked 30 / 60
+Checked 60 / 60
+H 30 planned 180 8dc042911d865619e391475f5b2effa47fcaa67c85667791139b4173c6e3a5cb
+Checked 30 / 180
+Checked 60 / 180
+Checked 90 / 180
+Checked 120 / 180
+Checked 150 / 180
+Checked 180 / 180
+H 31 planned 28 d9bf1c6f7b6876c2af5571d9deb0ecbe12580a71a4fed99c400054ac15a85a83
+Checked 28 / 28
+H 32 planned 95 20f7ecb65ee00c839d75e89ee4c4bdbafdafb888eb6d8793d594d028534f8e86
+Checked 30 / 95
+Checked 60 / 95
+Checked 90 / 95
+Checked 95 / 95
+Verified 363 errors 0 no edit 40 conflicting groups 0
+Unique actions 168 action-budget records 168 by kind {'single': 155, 'multi': 13}
+
+ all
+all all {'n': 168, 'cases': 19, 'correct': 26, 'loops': 106, 'same_cycle': 87, 'escape': 58, 'cut_clear': 7, 'wrong': 29, 'no_answer': 7}
+all single {'n': 155, 'cases': 19, 'correct': 20, 'loops': 101, 'same_cycle': 82, 'escape': 50, 'cut_clear': 7, 'wrong': 27, 'no_answer': 7}
+all multi {'n': 13, 'cases': 9, 'correct': 6, 'loops': 5, 'same_cycle': 5, 'escape': 8, 'cut_clear': 0, 'wrong': 2, 'no_answer': 0}
+aime all {'n': 151, 'cases': 15, 'correct': 17, 'loops': 98, 'same_cycle': 81, 'escape': 49, 'cut_clear': 7, 'wrong': 29, 'no_answer': 7}
+omni all {'n': 17, 'cases': 4, 'correct': 9, 'loops': 8, 'same_cycle': 6, 'escape': 9, 'cut_clear': 0, 'wrong': 0, 'no_answer': 0}
+single loop 101 {'rank': 5, 'distance': 5, 'prob': 0.2178, 'hidden': 22, 'changed_next32': 0, 'delta_speed128': 0.0}
+single wrong 27 {'rank': 16, 'distance': 15, 'prob': 0.1138, 'hidden': 24, 'changed_next32': 32, 'delta_speed128': 0.1737}
+single correct 20 {'rank': 10.0, 'distance': 12.5, 'prob': 0.1606, 'hidden': 24.5, 'changed_next32': 30.0, 'delta_speed128': -0.1193}
+single no_answer 7 {'rank': 12, 'distance': 8, 'prob': 0.0708, 'hidden': 24, 'changed_next32': 25, 'delta_speed128': -0.0554}
+Position pairs 358 cases 18 different correctness 63
+
+ qumix_k4v4
+all all {'n': 71, 'cases': 8, 'correct': 11, 'loops': 46, 'same_cycle': 40, 'escape': 25, 'cut_clear': 0, 'wrong': 13, 'no_answer': 1}
+all single {'n': 64, 'cases': 8, 'correct': 9, 'loops': 42, 'same_cycle': 36, 'escape': 22, 'cut_clear': 0, 'wrong': 12, 'no_answer': 1}
+all multi {'n': 7, 'cases': 5, 'correct': 2, 'loops': 4, 'same_cycle': 4, 'escape': 3, 'cut_clear': 0, 'wrong': 1, 'no_answer': 0}
+aime all {'n': 70, 'cases': 7, 'correct': 11, 'loops': 45, 'same_cycle': 40, 'escape': 25, 'cut_clear': 0, 'wrong': 13, 'no_answer': 1}
+omni all {'n': 1, 'cases': 1, 'correct': 0, 'loops': 1, 'same_cycle': 0, 'escape': 0, 'cut_clear': 0, 'wrong': 0, 'no_answer': 0}
+single loop 42 {'rank': 4.0, 'distance': 4.0, 'prob': 0.1963, 'hidden': 25.0, 'changed_next32': 0.0, 'delta_speed128': 0.0}
+single wrong 12 {'rank': 16.5, 'distance': 17.0, 'prob': 0.1067, 'hidden': 24.0, 'changed_next32': 31.0, 'delta_speed128': 0.2882}
+single correct 9 {'rank': 10, 'distance': 13, 'prob': 0.1021, 'hidden': 25, 'changed_next32': 31, 'delta_speed128': 0.1264}
+single no_answer 1 {'rank': 20, 'distance': 20, 'prob': 0.0603, 'hidden': 32, 'changed_next32': 25, 'delta_speed128': -0.0554}
+Position pairs 155 cases 7 different correctness 36
+
+ dllm_kvq_k4v4
+all all {'n': 97, 'cases': 11, 'correct': 15, 'loops': 60, 'same_cycle': 47, 'escape': 33, 'cut_clear': 7, 'wrong': 16, 'no_answer': 6}
+all single {'n': 91, 'cases': 11, 'correct': 11, 'loops': 59, 'same_cycle': 46, 'escape': 28, 'cut_clear': 7, 'wrong': 15, 'no_answer': 6}
+all multi {'n': 6, 'cases': 4, 'correct': 4, 'loops': 1, 'same_cycle': 1, 'escape': 5, 'cut_clear': 0, 'wrong': 1, 'no_answer': 0}
+aime all {'n': 81, 'cases': 8, 'correct': 6, 'loops': 53, 'same_cycle': 41, 'escape': 24, 'cut_clear': 7, 'wrong': 16, 'no_answer': 6}
+omni all {'n': 16, 'cases': 3, 'correct': 9, 'loops': 7, 'same_cycle': 6, 'escape': 9, 'cut_clear': 0, 'wrong': 0, 'no_answer': 0}
+single loop 59 {'rank': 6, 'distance': 6, 'prob': 0.2422, 'hidden': 21, 'changed_next32': 0, 'delta_speed128': 0.0}
+single wrong 15 {'rank': 16, 'distance': 12, 'prob': 0.1387, 'hidden': 32, 'changed_next32': 32, 'delta_speed128': -0.0598}
+single correct 11 {'rank': 11, 'distance': 9, 'prob': 0.2031, 'hidden': 24, 'changed_next32': 30, 'delta_speed128': -0.3048}
+single no_answer 6 {'rank': 9.0, 'distance': 6.5, 'prob': 0.0825, 'hidden': 16.0, 'changed_next32': 26.0, 'delta_speed128': -0.153}
+Position pairs 203 cases 11 different correctness 27
+Within state {'mode': 'all', 'target': 'escape', 'feature': 'distance', 'phase': 'pre', 'ids': 14, 'positive': 11, 'negative': 1, 'delta': 5.531547619047619, 'sign_p': 0.00634765625, 'holm': 0.7236328125}
+Within state {'mode': 'all', 'target': 'escape', 'feature': 'rank', 'phase': 'pre', 'ids': 14, 'positive': 12, 'negative': 2, 'delta': 4.000595238095238, 'sign_p': 0.012939453125, 'holm': 1.0}
+Within state {'mode': 'all', 'target': 'correct', 'feature': 'distance', 'phase': 'pre', 'ids': 9, 'positive': 6, 'negative': 1, 'delta': 5.100925925925925, 'sign_p': 0.125, 'holm': 1.0}
+Within state {'mode': 'all', 'target': 'escape', 'feature': 'prob', 'phase': 'pre', 'ids': 14, 'positive': 5, 'negative': 9, 'delta': -0.044605073474702384, 'sign_p': 0.4239501953125, 'holm': 1.0}
+Within state {'mode': 'all', 'target': 'correct', 'feature': 'rank', 'phase': 'pre', 'ids': 9, 'positive': 6, 'negative': 3, 'delta': 2.2817460317460316, 'sign_p': 0.5078125, 'holm': 1.0}
+Within state {'mode': 'all', 'target': 'correct', 'feature': 'prob', 'phase': 'pre', 'ids': 9, 'positive': 3, 'negative': 6, 'delta': -0.04536161876860119, 'sign_p': 0.5078125, 'holm': 1.0}
+Correct cases ['aime_2015_qumix_k4v4', 'aime_2023_dllm_kvq_k4v4', 'aime_2043_qumix_k4v4', 'aime_2046_qumix_k4v4', 'aime_2047_qumix_k4v4', 'aime_2058_qumix_k4v4', 'aime_82_dllm_kvq_k4v4', 'aime_89_dllm_kvq_k4v4', 'omni_1074_dllm_kvq_k4v4', 'omni_1650_dllm_kvq_k4v4']
+Exploratory selected H17 loops. Correctness from saved grades. Metadata and post-edit features are not online predictors.
+Speeds = tokens per pass over complete blocks. Next windows start after intervention block. Missing windows omitted.
+Escape requires terminal repetition in equal-budget H17 and none in edited output. Same cycle compares exact periodic tails modulo phase.
+Sign tests: success minus failure averaged within state, then dataset/ID. Holm over all reported tests. Pairs are dependent.
+No general benchmark accuracy or timing claims.

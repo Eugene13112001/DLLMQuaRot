@@ -1,0 +1,5 @@
+Checked 166/166
+qumix_k4v4 83/83 control=47 H17=50 BF16=55 fixed=[70, 77, 88, 2016, 2022, 2027, 2044, 2060] spoiled=[2033, 2041, 2055, 78, 2046]
+extended=14/14 cap24=11 fixed_by_extension=[] lost_by_extension=[]
+dllm_kvq_k4v4 83/83 control=44 H17=49 BF16=55 fixed=[64, 70, 2011, 2030, 2045, 2054, 2056, 2058, 2060, 2031] spoiled=[71, 79, 2038, 89, 2062]
+extended=15/15 cap24=8 fixed_by_extension=[2031] lost_by_extension=[]

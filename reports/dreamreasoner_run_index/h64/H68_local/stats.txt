@@ -1,0 +1,89 @@
+Q 25 22
+checks passes extra ef 6939 111935 2013 186
+flip 2264 0.4596021112464474
+second 1804 0.36622005684125053
+strict 1778 0.3609419407226959
+tie 295 0.05988631749898498
+bftie 123 0.024969549330085262
+time 0 25 3195 0.4404
+time 1 18 1433 0.4836
+time 2 10 295 0.5458
+time 3 1 3 1.0
+gap 0 24 295 0.522
+gap 1 25 1004 0.506
+gap 2 25 1255 0.4717
+gap 3 25 954 0.4486
+gap 4 25 1418 0.4104
+hidden 0 25 482 0.4253
+hidden 1 25 779 0.4685
+hidden 2 25 1665 0.4517
+hidden 3 25 2000 0.471
+later-early
+pairs 16 [ 0.03944 -0.01501  0.09657] positive 11 neg 5 sign 0.21011
+ties-wide
+pairs 19 [0.11712 0.04329 0.18838] positive 15 neg 4 sign 0.01921
+tie,second
+295 0.4067796610169492
+K 26 23
+checks passes extra ef 6891 111871 2077 69
+flip 1731 0.35957623597839633
+second 1538 0.31948483589530535
+strict 1605 0.33340257582052346
+tie 314 0.06522642293311176
+bftie 197 0.040922309929372666
+time 0 26 3140 0.3522
+time 1 19 1265 0.3684
+time 2 5 409 0.3888
+gap 0 25 314 0.4745
+gap 1 25 971 0.4449
+gap 2 26 1222 0.4043
+gap 3 25 960 0.3219
+gap 4 25 1347 0.2576
+hidden 0 25 471 0.3673
+hidden 1 25 792 0.3384
+hidden 2 25 1600 0.3581
+hidden 3 26 1951 0.3675
+later-early
+pairs 16 [ 0.0353  -0.00553  0.08513] positive 9 neg 6 sign 0.60724
+ties-wide
+pairs 22 [0.19962 0.12627 0.27986] positive 19 neg 3 sign 0.00086
+tie,second
+314 0.4140127388535032
+Q-K
+flip
+pairs 25 [0.0915  0.0584  0.12449] positive 20 neg 5 sign 0.00408
+strict
+pairs 25 [ 0.02419 -0.00667  0.0546 ] positive 15 neg 10 sign 0.42436
+tie
+pairs 25 [-0.0096  -0.02049  0.00146] positive 9 neg 16 sign 0.22952
+other
+pairs 25 [0.06731 0.04923 0.08704] positive 23 neg 2 sign 2e-05
+by domain
+code
+pairs 14 [0.12246 0.08567 0.15578] positive 13 neg 1 sign 0.00183
+omni
+pairs 10 [ 0.04006 -0.00462  0.0924 ] positive 6 neg 4 sign 0.75391
+math
+pairs 1 [0.1725 0.1725 0.1725] positive 1 neg 0 sign 1.0
+Q raw geometry AUC [('cos8', 0.499), ('cos17', 0.478), ('cos26', 0.478), ('cos35', 0.5), ('ddiff35', 0.45)]
+self gap 0.5382 0.5374 0.24763
+self native 0.6225 0.6208 0.23754
+self geom 0.5798 0.5658 0.24421
+self all 0.62 0.6121 0.23793
+macro AUC diff [-0.00874 -0.02075  0.00249]
+transfer gap 0.5468 0.5374 0.25588
+transfer native 0.5561 0.5522 0.26003
+transfer geom 0.5162 0.5107 0.26044
+transfer all 0.5672 0.5606 0.25902
+macro AUC diff [ 0.00841 -0.00243  0.01967]
+K raw geometry AUC [('cos8', 0.497), ('cos17', 0.496), ('cos26', 0.488), ('cos35', 0.499), ('ddiff35', 0.47)]
+self gap 0.5935 0.5883 0.22509
+self native 0.5966 0.5917 0.22621
+self geom 0.5038 0.5178 0.23651
+self all 0.5862 0.587 0.22873
+macro AUC diff [-0.00462 -0.02125  0.01335]
+transfer gap 0.5999 0.5883 0.23395
+transfer native 0.5839 0.5911 0.23575
+transfer geom 0.5254 0.541 0.24069
+transfer all 0.5715 0.5827 0.23901
+macro AUC diff [-0.00847 -0.01758  0.00088]

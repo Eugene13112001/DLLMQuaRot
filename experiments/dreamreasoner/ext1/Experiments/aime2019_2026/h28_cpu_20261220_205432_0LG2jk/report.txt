@@ -1,0 +1,71 @@
+Traces 1651 excluded by H27 0
+Read 50 / 1651
+Read 100 / 1651
+Read 150 / 1651
+Read 200 / 1651
+Read 250 / 1651
+Read 300 / 1651
+Read 350 / 1651
+Read 400 / 1651
+Read 450 / 1651
+Read 500 / 1651
+Read 550 / 1651
+Read 600 / 1651
+Read 650 / 1651
+Read 700 / 1651
+Read 750 / 1651
+Read 800 / 1651
+Read 850 / 1651
+Read 900 / 1651
+Read 950 / 1651
+Read 1000 / 1651
+Read 1050 / 1651
+Read 1100 / 1651
+Read 1150 / 1651
+Read 1200 / 1651
+Read 1250 / 1651
+Read 1300 / 1651
+Read 1350 / 1651
+Read 1400 / 1651
+Read 1450 / 1651
+Read 1500 / 1651
+Read 1550 / 1651
+Read 1600 / 1651
+Read 1650 / 1651
+aime dllm_kvq_k4v4 old AP 0.0091 first 14 / 76 any 33 FP 332 / 597
+aime qumix_k4v4 old AP 0.0089 first 8 / 75 any 31 FP 352 / 600
+lcb dllm_kvq_k4v4 old AP 0 first 0 / 0 any 0 FP 5 / 15
+lcb qumix_k4v4 old AP 0.0322 first 0 / 2 any 1 FP 6 / 16
+omni dllm_kvq_k4v4 old AP 0.0063 first 1 / 6 any 2 FP 33 / 46
+omni qumix_k4v4 old AP 0.0044 first 2 / 3 any 3 FP 36 / 54
+aime dllm_kvq_k4v4 position AP 0.007 first 0 / 76 any 0 FP 47 / 597
+aime qumix_k4v4 position AP 0.0078 first 0 / 75 any 0 FP 50 / 600
+lcb dllm_kvq_k4v4 position AP 0 first 0 / 0 any 0 FP 0 / 15
+lcb qumix_k4v4 position AP 0.0045 first 0 / 2 any 0 FP 0 / 16
+omni dllm_kvq_k4v4 position AP 0.0121 first 0 / 6 any 0 FP 5 / 46
+omni qumix_k4v4 position AP 0.0037 first 0 / 3 any 0 FP 6 / 54
+aime dllm_kvq_k4v4 repeat AP 0.0106 first 5 / 76 any 7 FP 68 / 597
+aime qumix_k4v4 repeat AP 0.0095 first 7 / 75 any 10 FP 67 / 600
+lcb dllm_kvq_k4v4 repeat AP 0 first 0 / 0 any 0 FP 0 / 15
+lcb qumix_k4v4 repeat AP 0.413 first 1 / 2 any 1 FP 1 / 16
+omni dllm_kvq_k4v4 repeat AP 0.0069 first 0 / 6 any 0 FP 5 / 46
+omni qumix_k4v4 repeat AP 0.0031 first 0 / 3 any 0 FP 10 / 54
+aime dllm_kvq_k4v4 static AP 0.0198 first 5 / 76 any 12 FP 60 / 597
+aime qumix_k4v4 static AP 0.0427 first 7 / 75 any 9 FP 71 / 600
+lcb dllm_kvq_k4v4 static AP 0 first 0 / 0 any 0 FP 0 / 15
+lcb qumix_k4v4 static AP 0.4758 first 0 / 2 any 1 FP 1 / 16
+omni dllm_kvq_k4v4 static AP 0.0085 first 0 / 6 any 0 FP 4 / 46
+omni qumix_k4v4 static AP 0.0047 first 0 / 3 any 0 FP 9 / 54
+aime dllm_kvq_k4v4 dynamic AP 0.0197 first 5 / 76 any 12 FP 55 / 597
+aime qumix_k4v4 dynamic AP 0.0411 first 7 / 75 any 9 FP 71 / 600
+lcb dllm_kvq_k4v4 dynamic AP 0 first 0 / 0 any 0 FP 0 / 15
+lcb qumix_k4v4 dynamic AP 0.4758 first 0 / 2 any 1 FP 1 / 16
+omni dllm_kvq_k4v4 dynamic AP 0.0084 first 0 / 6 any 0 FP 4 / 46
+omni qumix_k4v4 dynamic AP 0.0048 first 0 / 3 any 0 FP 11 / 54
+aime dllm_kvq_k4v4 extended AP 0.0158 first 4 / 76 any 10 FP 62 / 597
+aime qumix_k4v4 extended AP 0.0351 first 8 / 75 any 10 FP 76 / 600
+lcb dllm_kvq_k4v4 extended AP 0 first 0 / 0 any 0 FP 0 / 15
+lcb qumix_k4v4 extended AP 0.4757 first 0 / 2 any 1 FP 1 / 16
+omni dllm_kvq_k4v4 extended AP 0.0081 first 0 / 6 any 0 FP 5 / 46
+omni qumix_k4v4 extended AP 0.0058 first 0 / 3 any 0 FP 9 / 54
+COMPLETE 1651 298021 positive windows 1670

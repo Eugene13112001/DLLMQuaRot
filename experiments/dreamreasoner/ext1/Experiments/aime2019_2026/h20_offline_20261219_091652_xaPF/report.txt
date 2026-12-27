@@ -1,0 +1,25 @@
+qumix_k4v4 verified 83
+dllm_kvq_k4v4 verified 166
+
+ qumix_k4v4
+early of 83 deducible 49 {'run': 34, 'reuse': 49}
+late of 83 deducible 35 {'run': 48, 'reuse': 35}
+fixed 8 early only / late only / both / none 1 0 7 0
+spoiled 5 early only / late only / both / none 3 0 2 0
+both_right 42 early only / late only / both / none 33 0 9 0
+both_wrong 28 early only / late only / both / none 12 0 16 0
+
+ dllm_kvq_k4v4
+early of 83 deducible 47 {'run': 36, 'reuse': 47}
+late of 83 deducible 37 {'run': 46, 'reuse': 37}
+fixed 10 early only / late only / both / none 5 0 5 0
+spoiled 5 early only / late only / both / none 4 0 1 0
+both_right 39 early only / late only / both / none 27 0 12 0
+both_wrong 29 early only / late only / both / none 11 0 18 0
+
+Deducible out of 332: 168
+Already saved: 0
+Can skip among unsaved: 168
+Need new generation: 164
+Avoidable native NFE (not GPU hours): 252611
+Rules: {'no_late_swaps': 96, 'no_late_opportunity': 72}

@@ -1,0 +1,38 @@
+H35 SHA256 0694b473b1c8b857f25a4367cb5aa12ffe1a3fc397fae9aa949e6df86f9f6253 BF lengths SHA256 6ca97c174a119813c85909319c51ccd9968c11702d1034eb4bc0b1183bc0f253 seed 59001 bootstrap 5000 3.11.18 (main, Oct 26 2026, 15:28:55) [GCC 13.3.0] 2.4.6 Linux-5.15.0-160-generic-x86_64-with-glibc2.39
+Verified 20 /226
+Verified 40 /226
+Verified 60 /226
+Verified 80 /226
+Verified 100 /226
+Verified 120 /226
+Verified 140 /226
+Verified 160 /226
+Verified 180 /226
+Verified 200 /226
+Verified 220 /226
+Verified 226/226 | passes 756531 gate 31138
+within qumix_k4v4 A net 0 H17 886 vs H17 pp -5.7469 CI -6.4451 -5.0428
+cross_quant dllm_kvq_k4v4 A net 0 H17 660 vs H17 pp -4.1982 CI -4.8787 -3.5262
+within qumix_k4v4 B net 0 H17 886 vs H17 pp -5.7469 CI -6.4837 -5.0467
+cross_quant dllm_kvq_k4v4 B net 0 H17 660 vs H17 pp -4.1982 CI -4.8549 -3.506
+within qumix_k4v4 C net 876 H17 886 vs H17 pp -0.0649 CI -0.5544 0.4759
+cross_quant dllm_kvq_k4v4 C net 606 H17 660 vs H17 pp -0.3435 CI -0.784 0.1524
+cross_bench qumix_k4v4 A net 0 H17 886 vs H17 pp -5.7469 CI -6.4771 -5.0632
+both dllm_kvq_k4v4 A net 0 H17 660 vs H17 pp -4.1982 CI -4.8219 -3.4988
+cross_bench qumix_k4v4 B net 0 H17 886 vs H17 pp -5.7469 CI -6.4702 -5.0707
+both dllm_kvq_k4v4 B net 0 H17 660 vs H17 pp -4.1982 CI -4.8478 -3.4852
+cross_bench qumix_k4v4 C net 883 H17 886 vs H17 pp -0.0195 CI -0.4403 0.4422
+both dllm_kvq_k4v4 C net 638 H17 660 vs H17 pp -0.1399 CI -0.5687 0.3317
+cross_quant qumix_k4v4 A net 0 H17 886 vs H17 pp -5.7469 CI -6.5306 -5.0736
+within dllm_kvq_k4v4 A net 0 H17 660 vs H17 pp -4.1982 CI -4.8489 -3.509
+cross_quant qumix_k4v4 B net 0 H17 886 vs H17 pp -5.7469 CI -6.4642 -5.057
+within dllm_kvq_k4v4 B net 0 H17 660 vs H17 pp -4.1982 CI -4.8737 -3.5098
+cross_quant qumix_k4v4 C net 932 H17 886 vs H17 pp 0.2984 CI 0.081 0.5383
+within dllm_kvq_k4v4 C net 691 H17 660 vs H17 pp 0.1972 CI -0.0398 0.4497
+both qumix_k4v4 A net 0 H17 886 vs H17 pp -5.7469 CI -6.4894 -5.078
+cross_bench dllm_kvq_k4v4 A net 0 H17 660 vs H17 pp -4.1982 CI -4.8618 -3.4932
+both qumix_k4v4 B net 0 H17 886 vs H17 pp -5.7469 CI -6.4729 -5.0665
+cross_bench dllm_kvq_k4v4 B net 0 H17 660 vs H17 pp -4.1982 CI -4.8752 -3.5186
+both qumix_k4v4 C net 932 H17 886 vs H17 pp 0.2984 CI 0.0716 0.5254
+cross_bench dllm_kvq_k4v4 C net 657 H17 660 vs H17 pp -0.0191 CI -0.2589 0.2189
+COMPLETE: 31138 checks x 12 predictions. No generation. Local top-position agreement only.

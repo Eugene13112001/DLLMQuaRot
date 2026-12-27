@@ -1,0 +1,85 @@
+Correctness only {'dataset': 'All', 'n': 710, 'before': 77, 'after': 78, 'resolved': 42, 'created': 43, 'both_correct': 34, 'both_wrong': 8, 'switched': 10, 'p': 1.0}
+Correctness only {'dataset': 'AIME', 'n': 83, 'before': 15, 'after': 18, 'resolved': 9, 'created': 12, 'both_correct': 8, 'both_wrong': 1, 'switched': 1, 'p': 0.6636238098144531}
+Correctness only {'dataset': 'Omni', 'n': 28, 'before': 8, 'after': 7, 'resolved': 7, 'created': 6, 'both_correct': 5, 'both_wrong': 2, 'switched': 1, 'p': 1.0}
+Correctness only {'dataset': 'MATH', 'n': 486, 'before': 34, 'after': 27, 'resolved': 17, 'created': 10, 'both_correct': 15, 'both_wrong': 2, 'switched': 4, 'p': 0.24778856337070465}
+Correctness only {'dataset': 'LCB', 'n': 113, 'before': 20, 'after': 26, 'resolved': 9, 'created': 15, 'both_correct': 6, 'both_wrong': 3, 'switched': 4, 'p': 0.30745625495910645}
+Tokenizer SHA256 b2f85729378b484c6e835481e4a21c887aa3e53139070d5efea962c2f9ab2866
+H53 IDs 755 plain 755 rewind 710
+Checked 25 / 755 missing endpoints 0 issues 0
+Checked 50 / 755 missing endpoints 0 issues 0
+Checked 75 / 755 missing endpoints 0 issues 0
+Checked 100 / 755 missing endpoints 0 issues 0
+Checked 125 / 755 missing endpoints 0 issues 0
+Checked 150 / 755 missing endpoints 0 issues 0
+Checked 175 / 755 missing endpoints 0 issues 0
+Checked 200 / 755 missing endpoints 0 issues 0
+Checked 225 / 755 missing endpoints 0 issues 0
+Checked 250 / 755 missing endpoints 0 issues 0
+Checked 275 / 755 missing endpoints 0 issues 0
+Checked 300 / 755 missing endpoints 0 issues 0
+Checked 325 / 755 missing endpoints 0 issues 0
+Checked 350 / 755 missing endpoints 0 issues 0
+Checked 375 / 755 missing endpoints 4 issues 0
+Checked 400 / 755 missing endpoints 6 issues 0
+Checked 425 / 755 missing endpoints 6 issues 0
+Checked 450 / 755 missing endpoints 8 issues 0
+Checked 475 / 755 missing endpoints 8 issues 0
+Checked 500 / 755 missing endpoints 12 issues 0
+Checked 525 / 755 missing endpoints 16 issues 0
+Checked 550 / 755 missing endpoints 18 issues 0
+Checked 575 / 755 missing endpoints 18 issues 0
+Checked 600 / 755 missing endpoints 18 issues 0
+Checked 625 / 755 missing endpoints 19 issues 0
+Checked 650 / 755 missing endpoints 19 issues 0
+Checked 675 / 755 missing endpoints 19 issues 0
+Checked 700 / 755 missing endpoints 21 issues 0
+Checked 725 / 755 missing endpoints 21 issues 0
+Checked 750 / 755 missing endpoints 21 issues 0
+Checked 755 / 755 missing endpoints 21 issues 0
+Q first edit before/at/after Q-K split 0 0 250 eligible 250
+K first edit before/at/after Q-K split 0 0 250 eligible 250
+rewind usable 700 of 710
+rewind All full 700 Q 0.4687 -> 0.4723 K 0.4862 -> 0.4915 diff -0.00177 CI [-0.00957,0.00590] p 0.64947
+rewind All equal 700 Q 0.4577 -> 0.4589 K 0.4747 -> 0.4821 diff -0.00611 CI [-0.01358,0.00149] p 0.11449
+rewind All body 414 Q 0.3778 -> 0.3791 K 0.3909 -> 0.3973 diff -0.00505 CI [-0.01467,0.00437] p 0.30768
+rewind AIME full 83 Q 0.2018 -> 0.2170 K 0.2043 -> 0.2013 diff +0.01818 CI [-0.00288,0.04007] p 0.10198
+rewind Omni full 28 Q 0.1637 -> 0.1980 K 0.1825 -> 0.1886 diff +0.02820 CI [-0.00989,0.06989] p 0.18356
+rewind MATH full 476 Q 0.5860 -> 0.5845 K 0.6007 -> 0.6087 diff -0.00942 CI [-0.01896,0.00009] p 0.04959
+rewind LCB full 113 Q 0.2465 -> 0.2548 K 0.2858 -> 0.2857 diff +0.00836 CI [-0.00858,0.02578] p 0.35573
+rewind both_wrong full 140 Q 0.2937 -> 0.3020 K 0.2962 -> 0.3049 diff -0.00038 CI [-0.01650,0.01498] p 0.96081
+rewind both_right full 483 Q 0.5560 -> 0.5529 K 0.5755 -> 0.5807 diff -0.00823 CI [-0.01703,0.00083] p 0.072985
+rewind Q_only full 27 Q 0.2701 -> 0.2995 K 0.2461 -> 0.2427 diff +0.03269 CI [-0.01107,0.07682] p 0.17437
+rewind K_only full 50 Q 0.2230 -> 0.2627 K 0.2845 -> 0.2862 diff +0.03806 CI [0.00251,0.07453] p 0.05079
+rewind selected77 full 77 Q 0.2395 -> 0.2756 K 0.2710 -> 0.2709 diff +0.03618 CI [0.00909,0.06545] p 0.018396
+rewind remaining_rewind full 623 Q 0.4971 -> 0.4966 K 0.5127 -> 0.5187 diff -0.00646 CI [-0.01424,0.00092] p 0.10998
+rewind no_repeat full 671 Q 0.4838 -> 0.4857 K 0.5021 -> 0.5082 diff -0.00418 CI [-0.01180,0.00374] p 0.29154
+rewind BF_right full 533 Q 0.5229 -> 0.5258 K 0.5427 -> 0.5488 diff -0.00324 CI [-0.01210,0.00561] p 0.47251
+rewind BF_wrong full 166 Q 0.2970 -> 0.3026 K 0.3070 -> 0.3097 diff +0.00295 CI [-0.01234,0.01726] p 0.71206
+rewind BF_short full 573 Q 0.5469 -> 0.5489 K 0.5671 -> 0.5743 diff -0.00524 CI [-0.01399,0.00366] p 0.25355
+rewind BF_long full 127 Q 0.1158 -> 0.1265 K 0.1210 -> 0.1178 diff +0.01385 CI [0.00251,0.02581] p 0.023595
+rewind common full 700 Q 0.4687 -> 0.4723 K 0.4862 -> 0.4915 diff -0.00177 CI [-0.00937,0.00595] p 0.65627
+rewind no_legacy full 224 Q 0.2196 -> 0.2337 K 0.2427 -> 0.2423 diff +0.01448 CI [0.00183,0.02707] p 0.030794
+plain usable 744 of 755
+plain All full 744 Q 0.4450 -> 0.4491 K 0.4621 -> 0.4684 diff -0.00211 CI [-0.01004,0.00579] p 0.59847
+plain All equal 744 Q 0.4373 -> 0.4388 K 0.4530 -> 0.4604 diff -0.00598 CI [-0.01319,0.00107] p 0.10584
+plain All body 403 Q 0.3822 -> 0.3839 K 0.3961 -> 0.4017 diff -0.00386 CI [-0.01333,0.00551] p 0.43093
+plain All post 237 Q 0.1756 -> 0.1747 K 0.1980 -> 0.2100 diff -0.01294 CI [-0.03427,0.00750] p 0.23214
+plain AIME full 83 Q 0.1982 -> 0.2121 K 0.2049 -> 0.1991 diff +0.01988 CI [-0.00815,0.05157] p 0.22615
+plain Omni full 31 Q 0.1680 -> 0.2080 K 0.1640 -> 0.1712 diff +0.03278 CI [-0.00038,0.06604] p 0.070586
+plain MATH full 489 Q 0.5725 -> 0.5715 K 0.5877 -> 0.5970 diff -0.01023 CI [-0.02016,-0.00059] p 0.038592
+plain LCB full 141 Q 0.2089 -> 0.2171 K 0.2435 -> 0.2462 diff +0.00546 CI [-0.00987,0.02128] p 0.4929
+plain both_wrong full 174 Q 0.2479 -> 0.2581 K 0.2507 -> 0.2657 diff -0.00479 CI [-0.01963,0.00917] p 0.53869
+plain both_right full 480 Q 0.5587 -> 0.5550 K 0.5783 -> 0.5828 diff -0.00815 CI [-0.01724,0.00095] p 0.081784
+plain Q_only full 35 Q 0.2465 -> 0.2633 K 0.2192 -> 0.2076 diff +0.02840 CI [-0.03084,0.09356] p 0.47011
+plain K_only full 55 Q 0.2019 -> 0.2469 K 0.2715 -> 0.2767 diff +0.03973 CI [0.00765,0.07194] p 0.022595
+plain selected77 full 77 Q 0.2353 -> 0.2695 K 0.2636 -> 0.2709 diff +0.02689 CI [0.00042,0.05504] p 0.066787
+plain remaining_rewind full 623 Q 0.4969 -> 0.4959 K 0.5132 -> 0.5178 diff -0.00560 CI [-0.01398,0.00269] p 0.19456
+plain no_repeat full 658 Q 0.4899 -> 0.4915 K 0.5085 -> 0.5142 diff -0.00418 CI [-0.01198,0.00349] p 0.29414
+plain BF_right full 546 Q 0.5120 -> 0.5152 K 0.5309 -> 0.5395 diff -0.00541 CI [-0.01445,0.00385] p 0.25055
+plain BF_wrong full 197 Q 0.2610 -> 0.2677 K 0.2736 -> 0.2732 diff +0.00706 CI [-0.00877,0.02273] p 0.40392
+plain BF_short full 589 Q 0.5345 -> 0.5368 K 0.5541 -> 0.5625 diff -0.00626 CI [-0.01550,0.00284] p 0.18496
+plain BF_long full 155 Q 0.1045 -> 0.1158 K 0.1128 -> 0.1104 diff +0.01368 CI [0.00024,0.03078] p 0.064787
+plain common full 700 Q 0.4681 -> 0.4710 K 0.4858 -> 0.4906 diff -0.00203 CI [-0.01013,0.00598] p 0.62627
+plain no_legacy full 255 Q 0.2004 -> 0.2144 K 0.2213 -> 0.2217 diff +0.01348 CI [0.00030,0.02745] p 0.058188
+Positive diff favors QuMix in similarity change, not accuracy. Unadjusted exploratory tests. No candidate execution.
+STATUS PARTIAL_REVIEW see missing.csv and errors.csv

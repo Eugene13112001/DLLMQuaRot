@@ -1,0 +1,92 @@
+H66 CPU 2026-12-26T15:23:50Z 3.11.18 2.4.6 published 46 /200 c07d1aadf80f4d314b865d89a5b78a33d8405ef2ed49c9c9c596f445b9adab26
+Verified 1 / 46 code035_qumix_k4v4 states 469 total 469
+Verified 2 / 46 code035_dllm_kvq_k4v4 states 113 total 582
+Verified 3 / 46 omni008_qumix_k4v4 states 85 total 667
+Verified 4 / 46 omni008_dllm_kvq_k4v4 states 181 total 848
+Verified 5 / 46 math016_qumix_k4v4 states 66 total 914
+Verified 6 / 46 math016_dllm_kvq_k4v4 states 45 total 959
+Verified 7 / 46 omni016_qumix_k4v4 states 128 total 1087
+Verified 8 / 46 omni016_dllm_kvq_k4v4 states 183 total 1270
+Verified 9 / 46 math013_qumix_k4v4 states 1 total 1271
+Verified 10 / 46 math013_dllm_kvq_k4v4 states 2 total 1273
+Verified 11 / 46 code014_qumix_k4v4 states 223 total 1496
+Verified 12 / 46 code014_dllm_kvq_k4v4 states 640 total 2136
+Verified 13 / 46 omni001_qumix_k4v4 states 355 total 2491
+Verified 14 / 46 omni001_dllm_kvq_k4v4 states 183 total 2674
+Verified 15 / 46 code006_qumix_k4v4 states 92 total 2766
+Verified 16 / 46 code006_dllm_kvq_k4v4 states 88 total 2854
+Verified 17 / 46 code048_qumix_k4v4 states 186 total 3040
+Verified 18 / 46 code048_dllm_kvq_k4v4 states 147 total 3187
+Verified 19 / 46 code004_qumix_k4v4 states 195 total 3382
+Verified 20 / 46 code004_dllm_kvq_k4v4 states 253 total 3635
+Verified 21 / 46 omni004_qumix_k4v4 states 202 total 3837
+Verified 22 / 46 omni004_dllm_kvq_k4v4 states 384 total 4221
+Verified 23 / 46 code024_qumix_k4v4 states 478 total 4699
+Verified 24 / 46 code024_dllm_kvq_k4v4 states 482 total 5181
+Verified 25 / 46 code025_qumix_k4v4 states 217 total 5398
+Verified 26 / 46 code025_dllm_kvq_k4v4 states 162 total 5560
+Verified 27 / 46 code047_qumix_k4v4 states 430 total 5990
+Verified 28 / 46 code047_dllm_kvq_k4v4 states 572 total 6562
+Verified 29 / 46 omni029_qumix_k4v4 states 192 total 6754
+Verified 30 / 46 omni029_dllm_kvq_k4v4 states 118 total 6872
+Verified 31 / 46 code010_qumix_k4v4 states 398 total 7270
+Verified 32 / 46 code010_dllm_kvq_k4v4 states 288 total 7558
+Verified 33 / 46 code028_qumix_k4v4 states 503 total 8061
+Verified 34 / 46 code028_dllm_kvq_k4v4 states 416 total 8477
+Verified 35 / 46 code041_qumix_k4v4 states 238 total 8715
+Verified 36 / 46 code041_dllm_kvq_k4v4 states 196 total 8911
+Verified 37 / 46 omni012_qumix_k4v4 states 194 total 9105
+Verified 38 / 46 omni012_dllm_kvq_k4v4 states 241 total 9346
+Verified 39 / 46 code012_qumix_k4v4 states 530 total 9876
+Verified 40 / 46 code012_dllm_kvq_k4v4 states 527 total 10403
+Verified 41 / 46 omni006_qumix_k4v4 states 559 total 10962
+Verified 42 / 46 omni006_dllm_kvq_k4v4 states 635 total 11597
+Verified 43 / 46 code000_qumix_k4v4 states 223 total 11820
+Verified 44 / 46 code000_dllm_kvq_k4v4 states 189 total 12009
+Verified 45 / 46 code029_qumix_k4v4 states 121 total 12130
+Verified 46 / 46 code029_dllm_kvq_k4v4 states 189 total 12319
+Folds 5 train tasks 21 val tasks 2 states 12319 gate 8696 extra 3623
+A qumix_k4v4 -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 60.461 fixed 227 spoiled 379 macro pp -4.0637
+A qumix_k4v4 -> qumix_k4v4 OOF gate 4107 base 53.445 model 52.106 fixed 284 spoiled 339 macro pp -2.6073
+A dllm_kvq_k4v4 -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 62.956 fixed 142 spoiled 190 macro pp -1.7651
+A dllm_kvq_k4v4 -> qumix_k4v4 OOF gate 4107 base 53.445 model 53.056 fixed 139 spoiled 155 macro pp -1.1684
+A both -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 63.148 fixed 126 spoiled 166 macro pp -1.4755
+A both -> qumix_k4v4 OOF gate 4107 base 53.445 model 52.715 fixed 136 spoiled 166 macro pp -1.722
+B qumix_k4v4 -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 58.901 fixed 237 spoiled 454 macro pp -5.8023
+B qumix_k4v4 -> qumix_k4v4 OOF gate 4107 base 53.445 model 52.934 fixed 336 spoiled 357 macro pp -1.536
+B dllm_kvq_k4v4 -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 62.884 fixed 107 spoiled 158 macro pp -1.5648
+B dllm_kvq_k4v4 -> qumix_k4v4 OOF gate 4107 base 53.445 model 52.715 fixed 114 spoiled 144 macro pp -1.8698
+B both -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 62.428 fixed 103 spoiled 173 macro pp -2.0113
+B both -> qumix_k4v4 OOF gate 4107 base 53.445 model 53.348 fixed 139 spoiled 143 macro pp -1.2272
+C qumix_k4v4 -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 59.909 fixed 286 spoiled 461 macro pp -4.2517
+C qumix_k4v4 -> qumix_k4v4 OOF gate 4107 base 53.445 model 52.837 fixed 338 spoiled 363 macro pp -1.4657
+C dllm_kvq_k4v4 -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 62.668 fixed 137 spoiled 197 macro pp -1.7373
+C dllm_kvq_k4v4 -> qumix_k4v4 OOF gate 4107 base 53.445 model 53.348 fixed 143 spoiled 147 macro pp -0.8461
+C both -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 62.668 fixed 142 spoiled 202 macro pp -1.8928
+C both -> qumix_k4v4 OOF gate 4107 base 53.445 model 52.642 fixed 128 spoiled 161 macro pp -1.1214
+D qumix_k4v4 -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 59.669 fixed 263 spoiled 448 macro pp -4.7566
+D qumix_k4v4 -> qumix_k4v4 OOF gate 4107 base 53.445 model 51.814 fixed 318 spoiled 385 macro pp -2.6744
+D dllm_kvq_k4v4 -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 62.74 fixed 122 spoiled 179 macro pp -2.1719
+D dllm_kvq_k4v4 -> qumix_k4v4 OOF gate 4107 base 53.445 model 52.715 fixed 131 spoiled 161 macro pp -0.997
+D both -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 62.356 fixed 126 spoiled 199 macro pp -2.037
+D both -> qumix_k4v4 OOF gate 4107 base 53.445 model 53.226 fixed 166 spoiled 175 macro pp -0.5978
+E qumix_k4v4 -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 57.917 fixed 345 spoiled 603 macro pp -6.8361
+E qumix_k4v4 -> qumix_k4v4 OOF gate 4107 base 53.445 model 52.471 fixed 431 spoiled 471 macro pp -1.5607
+E dllm_kvq_k4v4 -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 60.988 fixed 179 spoiled 309 macro pp -3.8783
+E dllm_kvq_k4v4 -> qumix_k4v4 OOF gate 4107 base 53.445 model 52.593 fixed 206 spoiled 241 macro pp -1.2643
+E both -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 61.036 fixed 179 spoiled 307 macro pp -3.6013
+E both -> qumix_k4v4 OOF gate 4107 base 53.445 model 52.934 fixed 221 spoiled 242 macro pp -1.1681
+F qumix_k4v4 -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 55.974 fixed 400 spoiled 739 macro pp -8.3082
+F qumix_k4v4 -> qumix_k4v4 OOF gate 4107 base 53.445 model 50.475 fixed 486 spoiled 608 macro pp -5.0533
+F dllm_kvq_k4v4 -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 60.317 fixed 246 spoiled 404 macro pp -4.0588
+F dllm_kvq_k4v4 -> qumix_k4v4 OOF gate 4107 base 53.445 model 51.984 fixed 252 spoiled 312 macro pp -2.2434
+F both -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 59.573 fixed 247 spoiled 436 macro pp -5.5019
+F both -> qumix_k4v4 OOF gate 4107 base 53.445 model 52.52 fixed 319 spoiled 357 macro pp -2.1139
+CTL qumix_k4v4 -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 64.107 fixed 0 spoiled 0 macro pp 0.0
+CTL qumix_k4v4 -> qumix_k4v4 OOF gate 4107 base 53.445 model 53.445 fixed 0 spoiled 0 macro pp 0.0
+CTL dllm_kvq_k4v4 -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 64.107 fixed 0 spoiled 0 macro pp 0.0
+CTL dllm_kvq_k4v4 -> qumix_k4v4 OOF gate 4107 base 53.445 model 53.445 fixed 0 spoiled 0 macro pp 0.0
+CTL both -> dllm_kvq_k4v4 OOF gate 4168 base 64.107 model 64.107 fixed 0 spoiled 0 macro pp 0.0
+CTL both -> qumix_k4v4 OOF gate 4107 base 53.445 model 53.445 fixed 0 spoiled 0 macro pp 0.0
+Saved models 126 final 21 paired task folds 5 invalid jobs 0
+Frozen BF16 rank agreement only. Validation results in summary.csv.

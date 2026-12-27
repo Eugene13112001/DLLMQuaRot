@@ -1,0 +1,27 @@
+Cases 19 arms 57 snapshot FINISHED True
+Verified 57 pending 0 errors 0
+Pending []
+
+ Random vs RandomBefore | position@pass
+aime_89_dllm_kvq_k4v4 position_only 4383@2834 LOOP(None) -> 4380@2834 LOOP(None) first token diff 4380 limit 23840 23840
+Ready pairs 19 different absolute positions 1
+position_only 1 output changed 1 answer changed 0 correct L/R 0 0 right wins/losses 0 0 loops L/R 1 1
+same_choice 18 output changed 0 answer changed 0 correct L/R 5 5 right wins/losses 0 0 loops L/R 9 9
+
+ Random vs EarlyRewind | position@pass
+aime_2014_dllm_kvq_k4v4 different_state 6161@4563 LOOP(None) -> 5954@4459 LOOP(None) first token diff 6152 limit 24224 24064
+aime_2027_dllm_kvq_k4v4 different_state 2493@1831 LOOP(None) -> 2394@1755 LOOP(None) first token diff 2390 limit 24224 24128
+aime_89_dllm_kvq_k4v4 different_state 4383@2834 LOOP(None) -> 2694@2341 LOOP(None) first token diff 2692 limit 23840 22240
+Ready pairs 19 different absolute positions 3
+different_state 3 output changed 3 answer changed 0 correct L/R 0 0 right wins/losses 0 0 loops L/R 3 3
+same_choice 16 output changed 0 answer changed 0 correct L/R 5 5 right wins/losses 0 0 loops L/R 7 7
+
+ RandomBefore vs EarlyRewind | position@pass
+aime_2014_dllm_kvq_k4v4 different_state 6161@4563 LOOP(None) -> 5954@4459 LOOP(None) first token diff 6152 limit 24224 24064
+aime_2027_dllm_kvq_k4v4 different_state 2493@1831 LOOP(None) -> 2394@1755 LOOP(None) first token diff 2390 limit 24224 24128
+aime_89_dllm_kvq_k4v4 different_state 4380@2834 LOOP(None) -> 2694@2341 LOOP(None) first token diff 2692 limit 23840 22240
+Ready pairs 19 different absolute positions 3
+different_state 3 output changed 3 answer changed 0 correct L/R 0 0 right wins/losses 0 0 loops L/R 3 3
+same_choice 16 output changed 0 answer changed 0 correct L/R 5 5 right wins/losses 0 0 loops L/R 7 7
+Complete triples 19 / 19
+Token offsets are zero-based. Only position_only isolates a position switch at equal state and budget.

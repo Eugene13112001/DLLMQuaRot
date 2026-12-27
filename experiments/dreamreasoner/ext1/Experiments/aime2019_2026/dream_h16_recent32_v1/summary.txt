@@ -1,0 +1,3 @@
+Checked 12/12
+qumix_k4v4 events=285 fixed=46 spoiled=36 other_change=17 net=10
+dllm_kvq_k4v4 events=257 fixed=44 spoiled=40 other_change=4 net=4
