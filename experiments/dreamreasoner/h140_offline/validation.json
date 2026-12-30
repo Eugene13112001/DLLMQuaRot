@@ -1,0 +1,17 @@
+{
+  "verified": true,
+  "traces": 572,
+  "bytes": 36413112320,
+  "captures": 82455,
+  "gate": 78365,
+  "task_auc_checked": 96,
+  "h17_auc_checked": 80,
+  "matched_states": 112,
+  "matched_H95": true,
+  "python": "3.13.11 (tags/v3.13.11:6278944, Dec  5 2025, 16:26:58) [MSC v.1944 64 bit (AMD64)]",
+  "system": "Windows-10-10.0.19045-SP0",
+  "pandas": "3.0.2",
+  "numpy": "2.4.4",
+  "scipy": "1.18.1",
+  "orjson": "3.11.9"
+}

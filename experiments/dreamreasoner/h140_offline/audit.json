@@ -1,0 +1,12 @@
+{
+  "verified": true,
+  "h115_rows": 127987,
+  "native_rows": 127157,
+  "native": 1132,
+  "matched_dynamics": 9,
+  "verified_lag_auc": 65,
+  "matched_moves": 2064,
+  "h82_pure_adjacent": 554,
+  "stable_new": 177,
+  "routes_checked": 36
+}
