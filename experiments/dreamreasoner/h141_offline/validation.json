@@ -1,0 +1,33 @@
+{
+  "verified": true,
+  "native": 171953,
+  "native_traces": 1412,
+  "intervention_traces": 1333,
+  "edits": 87131,
+  "single_edits": 76064,
+  "hidden": 20634,
+  "branches": 3670,
+  "distinct": 1944,
+  "leader": 1651,
+  "leader_tasks": 311,
+  "H17": 32290,
+  "tests": {
+    "competition_tests.csv": 24,
+    "forced_tests.csv": 6,
+    "fork_tests.csv": 238,
+    "h17_tests.csv": 12,
+    "hidden_tests.csv": 76,
+    "merge_tests.csv": 20,
+    "native_tests.csv": 328,
+    "replicate_tests.csv": 199
+  },
+  "versions": {
+    "python": "3.13.11",
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "scipy": "1.18.1",
+    "orjson": "3.11.9",
+    "tokenizers": "0.20.3",
+    "platform": "Windows"
+  }
+}

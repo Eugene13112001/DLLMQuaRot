@@ -1,0 +1,17 @@
+mode,subset,flag,value,tasks,edits,wins,losses
+K,all,same,False,660,11147,47,35
+K,all,same,True,253,512,27,20
+K,all,changed,0.0,621,7979,46,35
+K,all,changed,1.0,519,3679,47,35
+K,first,same,False,629,629,45,31
+K,first,same,True,34,34,2,4
+K,first,changed,0.0,449,449,27,21
+K,first,changed,1.0,214,214,20,14
+Q,all,same,False,678,17183,59,35
+Q,all,same,True,285,790,40,19
+Q,all,changed,0.0,629,11718,58,35
+Q,all,changed,1.0,540,6252,59,35
+Q,first,same,False,652,652,56,33
+Q,first,same,True,31,31,3,2
+Q,first,changed,0.0,455,455,34,21
+Q,first,changed,1.0,228,228,25,14
