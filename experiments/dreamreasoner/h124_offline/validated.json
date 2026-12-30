@@ -1,0 +1,11 @@
+{
+  "models": 234,
+  "replayed_models": 228,
+  "prediction_rows": 61345,
+  "uid_overlap": 0,
+  "graded_primary": 1308,
+  "direct_auc": 0.48965080259081945,
+  "blind_forks": 192,
+  "blind_tasks": 24,
+  "frozen_sha256": "6927ce247f0717b4406d70fa2605d06b62863772d8ca5a5a9b24549535a57122"
+}
