@@ -1,0 +1,15 @@
+{
+  "python": "3.13.11",
+  "pandas": "3.0.2",
+  "numpy": "2.4.4",
+  "scipy": "1.18.1",
+  "total": 1412,
+  "native": 1159,
+  "total_checks": 171953,
+  "native_checks": 126141,
+  "blocks": 277164,
+  "passes": 4123763,
+  "history_rechecked": 250,
+  "answer_tests": 190,
+  "significant_after_holm": 0
+}
