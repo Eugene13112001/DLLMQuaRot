@@ -1,0 +1,23 @@
+{
+  "input_count": 59,
+  "recorded": 64,
+  "paired": 5,
+  "extra_for_cross": 54,
+  "model_executed": false,
+  "python": "3.13.11",
+  "numpy": "2.4.4",
+  "input_files": {
+    "inventory.csv": "3539528c00ce8be1d8ba3d2b25f02eb1068d538568e6d4e8b93aba8b1f1069f3",
+    "pilot64.csv": "9baf18d27dcf959ba6884b5c9cf0114eee00c11228e66231803fab37b38afad6",
+    "anchors.csv": "5d1b82299e8102d4333e8467adef32f5d5179b310b555833169b87c66ddae6c1",
+    "replay64.jsonl.gz": "16f000e2959d4396118adcb48c1cf46cebc606ac97805ab70c36cbb778e112d3",
+    "anchors_bf16.npz": "726267900768ae13f699d7dd9bf90cb19c37044d0c2627bbc367282ca5cb16a4",
+    "protocol.json": "437f6c26e0fe147d34c1c46b14e34f34d16b3d76118e52360b5a56325cbb6692",
+    "matched_inputs.csv": "cfc0eed1b1607b7c8e31f29bce35c6d8f440ec18787bad0fb2148926621dd346",
+    "agreement.csv": "4321e95ffc98b3c0f6201d784093144d3ddbfe25cc480a2f87d8cb4760f97461",
+    "coverage.csv": "58e0cda6f78a4c5045f5681ff267130b65ef528665b15fb05734923711651a24",
+    "classes.csv": "721cdcc2beefa2a3c512d04205ec9b6c486aca0d03e100fecae0b944af1674f6",
+    "gates.csv.gz": "0456e38ac356510e62d3a4a30556589c4f1129cdbcc2b83afc2a699dcfc1dbca",
+    "eligible.csv.gz": "a779ef4f8d110fa2d032c992c95d8b4b03b0a6737a8bb17b0c243c0b1d7ff4db"
+  }
+}

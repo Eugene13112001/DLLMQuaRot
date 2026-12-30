@@ -1,0 +1,9 @@
+channel,subset,groups,inconsistent
+K4V4_K,multi_source,20509,0
+K4V4_K,distinct_path_and_source,6699,0
+K4V4_Q,multi_source,20735,0
+K4V4_Q,distinct_path_and_source,5999,0
+BF16,multi_source,6758,0
+BF16,distinct_path_and_source,6722,0
+BF16_no_inherited,multi_source,1827,0
+BF16_no_inherited,distinct_path_and_source,1827,0
