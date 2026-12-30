@@ -1,0 +1,12 @@
+{
+  "fits": 7025,
+  "models": 20755,
+  "scores_replayed": 2374372,
+  "maxerr": 3.0753177782116836e-14,
+  "max_H129_difference": 2.568598681529366e-07,
+  "metrics": 74160,
+  "bootstrap": 175,
+  "inputs": "OK",
+  "nested": "OK",
+  "task_overlap": 0
+}

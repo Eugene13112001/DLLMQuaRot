@@ -1,0 +1,8 @@
+{
+  "dataset.csv.gz": "932c1826adaa7a2dfee21ae22be087c8cbaff61e746a554ca08371012d4f0b7f",
+  "single.csv.gz": "e2e6e415880b15497c38f16b895162d7362a954eab3a0b066c79daa9c0c66190",
+  "pairs_bf16.npy": "219a10c63314a4783da388fc44cb2c3ebfa9641ac1856236e5158fb81f1cf332",
+  "predictions.csv.gz": "f6cc6e0d006937aeca7a5a0d9b412ecc8abaf21b0537e79497ecfc07a73c6858",
+  "strict_predictions.csv": "6e0c4d00f6a1b02276b3e79444a30b3293756fd8f67ef7c89befbd13724e2832",
+  "fit.py": "1f2711563b628f326c20a1dec90224aa2ad0c143a71e5f179f165fc3e65406e5"
+}
