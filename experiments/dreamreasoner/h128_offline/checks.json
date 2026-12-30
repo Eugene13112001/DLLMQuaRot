@@ -1,0 +1,23 @@
+{
+  "inputs": {
+    "forks.csv.gz": "94810e14fc387076aff4f7896b1fb20ff609ffa3ad586a32c0c2eb8556986ffb",
+    "two_risks.csv": "ec08e21c4f315889696c4f1ebd99218704b6def2c9846c31b2c14b37669a9615",
+    "all_contrasts.csv.gz": "b2ae06901d949522c80afb0e1c3d7573b7a08dfd5db951d0bf7fa29b7f3a8f11",
+    "blocks.jsonl.gz": "37dfb52799039735faa896dbf586984b3585994f95e66c565818a6dc75193559",
+    "checks.json": "f2daa88852cad2a675088139dd588739c628b42e7574ea9c3350d19096a9a118",
+    "h123a.zip": "80e8083acc7a88203663ed2e5e5b8120fbeb64fa893657f1642c547797d5b0e7",
+    "four_arms.csv": "dcb1812a0781285d914387a04c78a1c61d2c13223e4732e2561cfccce61df977"
+  },
+  "python": "3.13.11",
+  "scipy": "1.18.1",
+  "pandas": "3.0.2",
+  "numpy": "2.4.4",
+  "orjson": "3.11.9",
+  "seed": 12801,
+  "comparisons": 3586,
+  "direct": 3401,
+  "controlled_arms": 148,
+  "primary": 1308,
+  "tasks": 107,
+  "bootstrap": 20000
+}
