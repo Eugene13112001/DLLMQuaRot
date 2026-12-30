@@ -1,0 +1,9 @@
+{
+  "traces": 572,
+  "models": 384,
+  "replayed": 320,
+  "checked_scores": 1046913,
+  "task_overlap": 0,
+  "cross_auc": 0.6913434208170451,
+  "raw_samples": 140
+}
