@@ -1,0 +1,26 @@
+{
+  "rows": 3670,
+  "states": 1944,
+  "tasks": 311,
+  "graded": 2640,
+  "graded_states": 1492,
+  "multiple_outcomes": 152,
+  "main": 1604,
+  "graded_main": 1199,
+  "graded_main_tasks": 208,
+  "hashes": {
+    "H141/forks.csv.gz": "8f86aaab1a62849f914dc225a671254e91932449148dfa8edd3c4b7551f88366",
+    "H142/branches.csv.gz": "53cd6446fefbbae2d326c34510bdc6448faa4d7d4c0d38fb5b97d588e35d7094",
+    "H142/scores.csv.gz": "680d21edc90537d470d6baf55b970822c9abba6861c37a05961d1fdc83de0bea",
+    "H142/averages.csv.gz": "0741c573f94b655fadb73ca21526c02bc279eea162e4c9a8720ffda7c740a190",
+    "H142/features.csv.gz": "b90cf6261c8a144c8b2c851c5568b95b57ceb3713fc8bad935cc9ac506af2d57",
+    "H142/splits.csv.gz": "70e5d2d4af22f7798b75142090c239d2664af49db8f91b7c308343224380efe8",
+    "H142/transfer.csv.gz": "7d162551f0df1f7f91f503deca7d2e19093c2cfb4b3899898e6b738e51443bee",
+    "H141/forced.csv": "1c5e1e6a3a0c88f8d9460c17bd83482937d4a023903a4ddcda0f4331bc52a132"
+  },
+  "versions": {
+    "python": "3.13.11",
+    "pandas": "3.0.2",
+    "numpy": "2.4.4"
+  }
+}

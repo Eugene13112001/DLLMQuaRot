@@ -1,0 +1,13 @@
+mode,kind,subset,rows,graded,unknown,net,net_min,net_max
+K,Mixed,high,27,18,9,1,-8,10
+K,Mixed,rest,29,18,11,0,-10,11
+K,Mixed,all,56,36,20,1,-18,21
+K,Pure,high,160,118,42,9,-31,49
+K,Pure,rest,599,474,125,7,-114,130
+K,Pure,all,759,592,167,16,-145,179
+Q,Mixed,high,29,14,15,2,-12,15
+Q,Mixed,rest,46,28,18,-3,-21,15
+Q,Mixed,all,75,42,33,-1,-33,30
+Q,Pure,high,118,77,41,3,-36,40
+Q,Pure,rest,596,452,144,-3,-140,127
+Q,Pure,all,714,529,185,0,-176,167

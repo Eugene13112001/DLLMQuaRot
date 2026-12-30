@@ -1,0 +1,17 @@
+scope,mode,kind,metric,family,tasks,high_1,high_0,rest_1,rest_0,p,holm
+primary,K,Mixed,fix,one_per_uid,13,1,6,1,5,1,1
+primary,K,Mixed,harm,one_per_uid,16,0,9,1,6,0.4375,1
+primary,K,Mixed,flip,one_per_uid,29,1,15,2,11,0.57307060755337,1
+primary,K,Mixed,sign,one_per_uid,3,1,0,1,1,1,1
+primary,K,Pure,fix,one_per_uid,84,6,16,20,42,0.79111937000705,1
+primary,K,Pure,harm,one_per_uid,110,2,16,18,74,0.51865560894066,1
+primary,K,Pure,flip,one_per_uid,181,7,32,28,114,1,1
+primary,K,Pure,sign,one_per_uid,44,6,2,17,19,0.24512531205668,1
+primary,Q,Mixed,fix,one_per_uid,14,3,4,2,5,1,1
+primary,Q,Mixed,harm,one_per_uid,22,1,4,5,12,1,1
+primary,Q,Mixed,flip,one_per_uid,34,3,8,6,17,1,1
+primary,Q,Mixed,sign,one_per_uid,9,2,1,1,5,0.22619047619048,1
+primary,Q,Pure,fix,one_per_uid,68,1,11,20,36,0.087590650343339,1
+primary,Q,Pure,harm,one_per_uid,77,5,2,18,52,0.022391811066324,0.35826897706118
+primary,Q,Pure,flip,one_per_uid,128,5,13,25,85,0.76422132984663,1
+primary,Q,Pure,sign,one_per_uid,36,1,5,17,13,0.17741935483871,1

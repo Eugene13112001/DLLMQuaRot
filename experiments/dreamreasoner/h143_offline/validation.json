@@ -1,0 +1,18 @@
+{
+  "verified": true,
+  "raw": 3670,
+  "graded": 2640,
+  "main": 1199,
+  "tasks": 208,
+  "fixed": 114,
+  "spoiled": 98,
+  "K_Pure_p": 0.0721435546875,
+  "tests": {
+    "policy": 145,
+    "associations": 296,
+    "paired_quantizers": 15,
+    "mechanism": 44,
+    "fisher": 32,
+    "one_per_task": 16
+  }
+}
