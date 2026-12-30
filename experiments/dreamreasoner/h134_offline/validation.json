@@ -1,0 +1,16 @@
+{
+  "pairs": 133,
+  "tasks": 62,
+  "unique_outputs": 84,
+  "branches": 158,
+  "flips": 68,
+  "losses": 65,
+  "checked_tests": 72,
+  "isolated": 0,
+  "local_only": 39,
+  "status": "OK",
+  "graded": 561,
+  "local_graded": 151,
+  "sequence_strata": 42,
+  "reference_strata": 56
+}
