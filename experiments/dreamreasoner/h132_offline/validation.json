@@ -1,0 +1,16 @@
+{
+  "rows": 745,
+  "signed": 564,
+  "tasks": 259,
+  "unseen_pairs": 255,
+  "bundles": 213,
+  "models": 1917,
+  "main_models": 1491,
+  "scores": 261117,
+  "max_score_error": 4.929390229335695e-14,
+  "max_reversal_error": 0.0,
+  "h130_max_error": 1.62231339473351e-14,
+  "auc_checked": 27,
+  "bootstrap_refit": 2500,
+  "task_leaks": 0
+}
