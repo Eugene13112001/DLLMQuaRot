@@ -1,0 +1,9 @@
+mode,dependent,first,n,tasks,unstable,gain,impossible
+K,0,left,3,3,1,1,1
+K,0,right,4,2,0,0,0
+K,1,left,80,24,31,30,11
+K,1,right,31,14,0,0,1
+Q,0,left,11,4,9,9,10
+Q,0,right,7,6,0,0,1
+Q,1,left,144,19,62,56,25
+Q,1,right,55,15,0,0,1

@@ -1,0 +1,42 @@
+{
+  "decode": [
+    "pL",
+    "pR",
+    "rankL",
+    "rankR",
+    "margin",
+    "masks",
+    "L",
+    "R",
+    "distance"
+  ],
+  "syntax": [
+    "mul",
+    "sub",
+    "digits1",
+    "digits2",
+    "missing_left",
+    "place",
+    "prefix",
+    "sign"
+  ],
+  "combined": [
+    "pL",
+    "pR",
+    "rankL",
+    "rankR",
+    "margin",
+    "masks",
+    "L",
+    "R",
+    "distance",
+    "mul",
+    "sub",
+    "digits1",
+    "digits2",
+    "missing_left",
+    "place",
+    "prefix",
+    "sign"
+  ]
+}

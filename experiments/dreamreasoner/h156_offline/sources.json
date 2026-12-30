@@ -1,0 +1,13 @@
+{
+  "refs": {
+    "155/cases.csv": "201ecdd24035d926c02b865f616e0275c9e9f15ed52dca4fa7fd8a2a187af4af",
+    "155/inventory.csv": "69fabca82661cee46699a68904622e9b7bb34a5583cc09db304472188c8296a5",
+    "154/inventory.csv": "26f2f0735af78e755909065e2880f21109eeb462be35d283abd084b7f5aba9cd",
+    "144/inventory.csv": "3539528c00ce8be1d8ba3d2b25f02eb1068d538568e6d4e8b93aba8b1f1069f3",
+    "155/dependence.csv": "a35cf53c336c928ca986697ce7f7cc4d497b39381e4102924212bb79bdca4aeb"
+  },
+  "checked": 102,
+  "candidate_traces": 48,
+  "compared_steps": 9797,
+  "uid": 40
+}

@@ -1,0 +1,5 @@
+sample,mode,tasks,higher,lower,tie,mean,p_sign
+left,K,7,7,0,0,1,0.015625
+left,Q,8,8,0,0,0.931944444444,0.0078125
+strict,K,4,4,0,0,1,0.125
+strict,Q,8,8,0,0,0.931944444444,0.0078125
