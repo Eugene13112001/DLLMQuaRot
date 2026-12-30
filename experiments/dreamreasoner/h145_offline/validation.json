@@ -1,0 +1,19 @@
+{
+  "tasks": 857,
+  "sources": 2459,
+  "usable": 1346,
+  "full": 1000,
+  "scores_checked": 92481,
+  "hidden_history": 382,
+  "versions": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "scipy": "1.18.1",
+    "python": "3.13.11 (tags/v3.13.11:6278944, Dec  5 2025, 16:26:58) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "min_holm": {
+    "associations": 1.0,
+    "transfer_tests": 0.7199560313,
+    "paired": 1.0
+  }
+}
