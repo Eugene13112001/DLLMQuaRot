@@ -1,0 +1,8 @@
+{
+  "..\\h160_offline\\branches.csv.gz": "7808c2db36ff20d8533e5942c310622370d19e89a1a9e90db822b946050843b9",
+  "..\\h160_offline\\controlled.csv": "2f1af3ce26e1278a02f3e52c473594ab1b97ed752152558d2f6e83d3ddab5ad6",
+  "..\\h160_offline\\catalog.csv": "08ce7b37e1da927cdcafa5d0edc28518bf4169ce31e3b8afed6ed0f81a80fc0e",
+  "..\\h155_offline\\inventory.csv": "69fabca82661cee46699a68904622e9b7bb34a5583cc09db304472188c8296a5",
+  "..\\h155_offline\\native.jsonl.gz": "735c7a63c881ba6514694bee00c28181c99b1b962aa19bb7ecdb5149b4a8f67a",
+  "..\\h155_offline\\edits.jsonl.gz": "e68eccef15cdaad2066e491379266eb22af9564549183007567ed66400f65748"
+}

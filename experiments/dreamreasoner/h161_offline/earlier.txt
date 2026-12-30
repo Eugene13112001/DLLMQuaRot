@@ -1,0 +1,56 @@
+0|DEGF is a parallelogram
+1|10/49 - 35/49 = -25/49
+6|C(5,5)/924
+7|5 * 5! = 5 * 120 = 600
+9|one third = 1014
+46|241+625-775 = 191
+17|256 -256 +96 -16 +2 = 88
+18|16 * 81 = 1296
+23|64/65) = 5/64
+25|39*5 =195
+26|for a=0:10
+28 30|-3,-2,-1,2,3,4,5,6 (11 values)
+29 31 32 33|each gives 10 solutions =>
+36|a_{2m}=F_{m+1}
+37|F_{m} + F_{m-1} = F_{m+1}
+38|a_m = F_{m+1}
+48|area(ABC) - area(ABK) - area(ACL)
+49|16 sqrt(3) * 2 = 8 sqrt(3)
+56|75 - 4 = 71
+57|That's 25 primes
+64 65|+45=380; +15=495
+68|480 * 6 * 6
+69|r_2 = 2, and
+77 78|9 odd => black
+79|values 15 to 32 inclusive
+80|32+15)/2 *18
+81|5588 - 1692 = 3996
+87|r = 444,...,501
+88|444 to 501
+94 95 96|(2025-9)/4
+98 99|8R = 5n -2
+109|2 or 15 mod 17
+110|solutions modulo 17 are 2 and 15
+117 118|V = (1/12) * sqrt(
+119|(80+89-41)/2 = (68)/2
+121|(1/210) / (23/210)
+124|since both rectangles on same side
+134|200 * 6 + 1
+142|4096. Sum = 8221
+125|Let's assume both rectangles are on same side
+146|A = {4,6,7,8,10,11}
+150|h = r - a
+155|1024 - 2 = 1022
+160|2*angle A = 124
+164|x/d1 = y/d2
+166|-a -2a = -1
+170|k=1: left (1,2) set {6}, right (2,3)
+172|area = r^2 = (2^{1/8})
+175|6 + x = 8
+180|only even powers
+193|a=7? Probably not
+195|There will be a solution in (0, π/2)
+198|8 mod 9 gave one root
+207|rank =1
+209|6-regular convex polyhedron
+210|4044+12)/4 = 4056/4 = 1014

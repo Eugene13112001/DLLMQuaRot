@@ -1,0 +1,10 @@
+{
+  "..\\h160_offline\\branches.csv.gz": "7808c2db36ff20d8533e5942c310622370d19e89a1a9e90db822b946050843b9",
+  "..\\h160_offline\\controlled.csv": "2f1af3ce26e1278a02f3e52c473594ab1b97ed752152558d2f6e83d3ddab5ad6",
+  "..\\h160_offline\\catalog.csv": "08ce7b37e1da927cdcafa5d0edc28518bf4169ce31e3b8afed6ed0f81a80fc0e",
+  "..\\h150_offline\\tokenizer.json": "b2f85729378b484c6e835481e4a21c887aa3e53139070d5efea962c2f9ab2866",
+  "..\\h160_offline\\sequences.jsonl.gz": "15c7927f1ccb5d12ddb71d70244e3c4807c8b8d65993588c63778420dbe34f8b",
+  "..\\h134_offline\\all_133.csv": "1ef47f08f8ee3b74431d54818155f58264c3d6cfa5bfdf54dea9a81161912755",
+  "..\\h150_offline\\traces.csv": "a80d54aef082b763f3e7b4593c546606c0c9b7d5db7ee9592142fc6b446d5413",
+  "..\\h151_offline\\anchors.tsv": "69e51ceda1959dc36301bd51d7991d3a51d988c29a2251b3f7c8fb39a7403b35"
+}
