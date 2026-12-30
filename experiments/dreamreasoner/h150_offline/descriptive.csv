@@ -1,0 +1,9 @@
+quant,condition,n,correct,accuracy,median_length,median_checks,depth,span
+K,censored_at_onset,14,8,0.5714285714,4540,126,3893.5,681.5
+K,none,183,87,0.4754098361,4913,99,,
+K,persistent,43,12,0.2790697674,10699,281,3106,412
+K,transient,43,11,0.2558139535,8641,285,2869,404
+Q,censored_at_onset,6,3,0.5,5954.5,177,5734.5,494
+Q,none,85,35,0.4117647059,4306,101,,
+Q,persistent,97,19,0.1958762887,10362,263,2657,417
+Q,transient,47,15,0.3191489362,10682,284,2793,433

@@ -1,0 +1,15 @@
+{
+  "traces": 1412,
+  "tokens": 8823048,
+  "checks": 171953,
+  "windows": 8304,
+  "windows_text": 8183,
+  "hits": 789,
+  "eligible": 518,
+  "eligible_checks": 108082,
+  "tasks": 319,
+  "paired": 199,
+  "ols_verified": 16,
+  "segments_verified": 512,
+  "tail_verified": 8304
+}

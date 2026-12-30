@@ -1,0 +1,7 @@
+q,stage,target,model,exposure,pos,neg
+K,duration,rev,train_H200,persist,4,7
+K,duration,cue,train_H200,persist,4,7
+K,duration,repeat,train_H200,persist,4,7
+Q,duration,rev,train_H200,persist,11,1
+Q,duration,cue,train_H200,persist,11,1
+Q,duration,repeat,train_H200,persist,11,1
