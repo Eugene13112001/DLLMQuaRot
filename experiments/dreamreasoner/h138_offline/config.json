@@ -1,0 +1,1 @@
+{"pre":["p0","old_rank","old_remaining_rank","distance","left","same","adjacent","masks"],"plus":["p0","old_rank","old_remaining_rank","distance","left","same","adjacent","masks","p1","dp","margin","rank","switch","shock"],"python":"3.13.11","scipy":"1.18.1","numpy":"2.4.4","pandas":"3.0.2","orjson":"3.11.9","ridge":20,"logistic":10,"n_splits":10,"folds":5,"sign_seed":138001}

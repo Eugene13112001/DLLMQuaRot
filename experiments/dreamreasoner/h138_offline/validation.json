@@ -1,0 +1,11 @@
+{
+  "verified": true,
+  "models": 600,
+  "predictions": 46000,
+  "replications": 80,
+  "pairs": 3670,
+  "shifted": 304,
+  "original": 846,
+  "after_block": 42,
+  "cards": 304
+}
