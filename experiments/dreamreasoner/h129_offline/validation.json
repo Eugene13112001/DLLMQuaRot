@@ -1,0 +1,21 @@
+{
+  "python": "3.13.11 (tags/v3.13.11:6278944, Dec  5 2025, 16:26:58) [MSC v.1944 64 bit (AMD64)]",
+  "pandas": "3.0.2",
+  "numpy": "2.4.4",
+  "scipy": "1.18.1",
+  "orjson": "3.11.9",
+  "folds": 25,
+  "oof": 1716,
+  "outputs": 34320,
+  "direct": 572,
+  "single": 81803,
+  "best_grade": 527,
+  "seed": 12901,
+  "data_sha": {
+    "inventory.csv": "26f2f0735af78e755909065e2880f21109eeb462be35d283abd084b7f5aba9cd",
+    "pairs_bf16.npy": "219a10c63314a4783da388fc44cb2c3ebfa9641ac1856236e5158fb81f1cf332",
+    "dataset.csv.gz": "932c1826adaa7a2dfee21ae22be087c8cbaff61e746a554ca08371012d4f0b7f",
+    "single.csv.gz": "e2e6e415880b15497c38f16b895162d7362a954eab3a0b066c79daa9c0c66190",
+    "predictions.csv.gz": "f6cc6e0d006937aeca7a5a0d9b412ecc8abaf21b0537e79497ecfc07a73c6858"
+  }
+}
