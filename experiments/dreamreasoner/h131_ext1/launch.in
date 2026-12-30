@@ -1,0 +1,49 @@
+(
+set -euo pipefail
+umask 077
+[[ $(hostname -s) == ext1 && $(id -un) == evgeniystep ]] || { echo 'Need evgeniystep@ext1'; exit 1; }
+cd "$HOME/quantization/DLLMQuaRot"
+b="$PWD/out/aime2019_2026"
+o="$b/dream_h131_pilot256_short_v1"
+py="$HOME/venvs/dreamreasoner-tom/bin/python"
+locks="$HOME/.cache/dream_aime/gpu_locks"
+test -x "$py" || { echo "Missing $py";exit 1; }
+df -hP "$b"
+(( $(df -B1 --output=avail "$b" | tail -1) >= 21480079360 )) || { echo 'STOP disk reserve 20 GiB';exit 75; }
+mkdir -p "$o" "$locks"
+exec 9>>"$o/queue.lock"
+flock -n 9 || { echo "H131 active $o"; if [[ -s "$o/summary.txt" ]]; then cat "$o/summary.txt"; fi; exit 0; }
+if [[ -f "$o/FINISHED" ]]; then (cd "$o"; sha256sum -c FINISHED; cat summary.txt); exit 0; fi
+unset PYTHONHOME PYTHONOPTIMIZE PYTHONPATH
+export CUDA_VISIBLE_DEVICES="" HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 PYTHONNOUSERSITE=1 TOKENIZERS_PARALLELISM=false
+export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+export PYTHONPATH="$b/dream_kvq4_trace_dreamreasoner_aime90_v1/src:$b/dream_star_kvq_paper_v2_9e7d697bfa96/python_deps:$PWD:$b/dream_qumix_decodecal64x512_g128_b32_aime8_v2:$b/dream_qumix_b32_t09_g16384_holdout7_v1"
+"$py" -I -B - "$o" <<'PY131'
+import base64,hashlib,io,os,sys,zipfile,tempfile
+from pathlib import Path
+o=Path(sys.argv[1])
+raw=base64.b64decode(b"""@PAYLOAD@""")
+assert hashlib.sha256(raw).hexdigest()=='@SHA@','Incomplete paste'
+with zipfile.ZipFile(io.BytesIO(raw)) as z:
+ for name in ('worker.py','queue.sh','engine64.py','prompts.json','protocol.json','plan.json'):
+  f=o/name;b=z.read(name)
+  if name.endswith('.py'):compile(b,name,'exec')
+  if f.exists():assert f.read_bytes()==b,('Input conflict',f)
+  else:
+   with tempfile.NamedTemporaryFile(dir=o,delete=False) as g:g.write(b)
+   os.replace(g.name,f)
+print('H131 package SHA256 OK')
+PY131
+bash -n "$o/queue.sh"
+log=$(mktemp "$o/queue_XXXXXX.log")
+nohup bash "$o/queue.sh" "$py" "$o" "$locks" </dev/null >"$log" 2>&1 9>&9 &
+pid=$!
+echo "H131 PID=$pid | 256 short branches | H200 GPU 3-6 one at a time | 40 GiB | disk reserve 20 GiB"
+echo "Monitor: tail -f $log"
+echo "Progress: cat $o/summary.txt"
+echo "Results: $o/per_id.csv | $o/results | $o/source"
+echo "Archive: $o/h131_pilot.zip | $o/h131_pilot.zip.sha256"
+sleep 8
+tail -n 15 "$log"
+if ! kill -0 "$pid" 2>/dev/null; then wait "$pid"; fi
+)
