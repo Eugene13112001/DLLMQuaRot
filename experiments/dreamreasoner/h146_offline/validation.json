@@ -1,0 +1,17 @@
+{
+  "python": "3.13.11",
+  "pandas": "3.0.2",
+  "numpy": "2.4.4",
+  "observed_A_gates": 171953,
+  "observed_B_gates": 139632,
+  "B_swaps": 32290,
+  "common_prefix_cases": 1144,
+  "matched_checks": 4717,
+  "h20_consistent": 166,
+  "ready_tasks_both": 369,
+  "slots": 13734,
+  "reused": 10460,
+  "unique_queue": 3268,
+  "main_first": 1852,
+  "main_conditional": 353
+}
