@@ -1,0 +1,48 @@
+{
+  "event": "Token-only or Mixed at a native H115 gate",
+  "primary": {
+    "window": 16,
+    "excess": 3,
+    "stratum": "exact gate number, alive without earlier alarm",
+    "controls": [
+      "benchmark",
+      "log1p depth before commit",
+      "prior rate through i-16",
+      "fraction through i"
+    ],
+    "endpoint": "native correctness, percentage points",
+    "inference": "task clusters; two-sided Holm over Q and K"
+  },
+  "alternative_windows": [
+    [
+      8,
+      2
+    ],
+    [
+      16,
+      2
+    ],
+    [
+      16,
+      4
+    ],
+    [
+      32,
+      5
+    ],
+    [
+      32,
+      7
+    ]
+  ],
+  "landmarks": [
+    1024,
+    2048,
+    4096,
+    8192,
+    16384
+  ],
+  "scan_shuffles": 1999,
+  "wild": 9999,
+  "seed": 14901
+}

@@ -1,0 +1,15 @@
+{
+  "python": "3.13.11",
+  "pandas": "3.0.2",
+  "numpy": "2.4.4",
+  "scipy": "1.18.1",
+  "catalog": 1412,
+  "gates": 171953,
+  "native": 1106,
+  "eligible": 594,
+  "scanned": 851,
+  "risksets": 162,
+  "refits": 2,
+  "comparisons": 69,
+  "placebos": 20000
+}
