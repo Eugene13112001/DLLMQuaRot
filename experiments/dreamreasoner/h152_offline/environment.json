@@ -1,0 +1,9 @@
+{
+  "hashes": {
+    "H142/vectors.npy": "66c4f194da92d27e3caa7e82b3f43b568d614dd8ca979d94d20a5587a9a56e8b"
+  },
+  "python": "3.13.11",
+  "scipy": "1.18.1",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2"
+}
