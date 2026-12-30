@@ -1,0 +1,16 @@
+{
+  "python": "3.13.11",
+  "pandas": "3.0.2",
+  "numpy": "2.4.4",
+  "scipy": "1.18.1",
+  "traces": 1412,
+  "checks": 171953,
+  "outcome_pairs": 857,
+  "paired_clean": 816,
+  "growth_pairs": 126,
+  "primary_refits": 504,
+  "models": 101,
+  "individual_models": 30,
+  "bootstrap_tasks": 20000,
+  "wild_samples": 9999
+}
