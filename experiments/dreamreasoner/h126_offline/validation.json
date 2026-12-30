@@ -1,0 +1,13 @@
+{
+  "files": 19,
+  "models": 342,
+  "heldout_columns": 285,
+  "predictions": 886926,
+  "task_overlap": 0,
+  "max_residual": 0.0060645557907451,
+  "python": "3.13.11",
+  "scipy": "1.18.1",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "orjson": "3.11.9"
+}
