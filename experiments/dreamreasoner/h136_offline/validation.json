@@ -1,0 +1,16 @@
+{
+  "verified": true,
+  "traces": 572,
+  "snapshots": 82455,
+  "local": 85562,
+  "paired": 636,
+  "decisive": 145,
+  "strict": 30,
+  "strict_decisive": 14,
+  "predictions_verified": 1051380,
+  "models": {
+    "local": 180,
+    "pair": 120,
+    "direct": 32
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "python": "3.13.11",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "orjson": "3.11.9",
+  "scipy": "1.18.1",
+  "folds": 5,
+  "ridge": 2,
+  "logistic": 20
+}
