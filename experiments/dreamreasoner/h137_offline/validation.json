@@ -1,0 +1,14 @@
+{
+  "verified": true,
+  "comparisons": 3670,
+  "additional": 185,
+  "primary": 1444,
+  "delays": 7340,
+  "third_positions": 56867,
+  "controls": 74,
+  "forced": 58,
+  "identical_noops": 16,
+  "cards": 74,
+  "paired_forks": 18,
+  "bootstrap_checks": 88
+}
