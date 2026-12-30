@@ -1,0 +1,13 @@
+first,mode,end,stable_operand,match_prior,match_post,match_written,n
+left,K,False,True,33,54,52,54
+left,K,True,True,22,32,32,33
+left,Q,False,True,52,95,96,98
+left,Q,True,True,40,71,71,73
+right,K,False,False,1,1,1,5
+right,K,False,True,13,13,13,13
+right,K,True,False,3,3,3,6
+right,K,True,True,9,9,9,11
+right,Q,False,False,6,6,6,18
+right,Q,False,True,25,25,25,30
+right,Q,True,False,4,4,4,9
+right,Q,True,True,14,14,14,16

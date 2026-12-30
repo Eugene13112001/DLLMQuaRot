@@ -1,0 +1,14 @@
+first,end,vary,supported,n,tasks,pre,improved,lost
+left,False,False,False,12,3,0,11,0
+left,False,False,True,4,3,4,0,0
+left,False,True,False,24,6,0,24,0
+left,False,True,True,112,24,81,31,2
+left,True,False,False,2,2,0,2,0
+left,True,True,False,15,3,0,14,0
+left,True,True,True,89,23,62,26,1
+right,False,False,False,2,1,0,0,0
+right,False,False,True,6,4,6,0,0
+right,False,True,True,58,19,39,0,0
+right,True,False,True,5,4,5,0,0
+right,True,True,False,2,2,0,0,0
+right,True,True,True,35,14,25,0,0
