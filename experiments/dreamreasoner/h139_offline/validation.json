@@ -1,0 +1,14 @@
+{
+  "verified": true,
+  "source_records": 3070,
+  "raw_paths": 1899,
+  "anchors": 4708,
+  "eligible_roles": 13623,
+  "unique_programs": 11425,
+  "reusable": 434,
+  "run": 7812,
+  "conditional": 3179,
+  "python": "3.13.11",
+  "pandas": "3.0.2",
+  "orjson": "3.11.9"
+}
