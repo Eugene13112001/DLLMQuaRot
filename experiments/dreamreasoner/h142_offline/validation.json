@@ -1,0 +1,11 @@
+{
+  "verified": true,
+  "raw": 3670,
+  "distinct": 1944,
+  "uids": 311,
+  "fits": 1188,
+  "scores": 106089,
+  "replay_max_error": 5.00155472593633e-14,
+  "full": 78,
+  "cli": 9
+}
