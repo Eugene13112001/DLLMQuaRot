@@ -1,0 +1,32 @@
+{
+  "inputs": {
+    "out/h123_offline/input/branches.csv.gz": "c6050495c06a577271ebbb6fd91a0fa343132392ebbb14d428091b9fb64964cc",
+    "out/h123_offline/results/observed.csv.gz": "3d5c675d233469f58e3f7c4e1f6e83eecabd84737a879621d8e6de88b0a4b916",
+    "out/h123_offline/results/path_audit.csv.gz": "a07fbb457fe26ac2cfc3bf044c233f3d26b8b9b573a6fa6669d8544a11ddf7f3",
+    "out/h123_offline/input/blocks.jsonl.gz": "37dfb52799039735faa896dbf586984b3585994f95e66c565818a6dc75193559",
+    "out/h100_offline/tokenizer.json": "b2f85729378b484c6e835481e4a21c887aa3e53139070d5efea962c2f9ab2866",
+    "out/h126_offline/leader.csv.gz": "33ebef0038e57a2bb4fad551998248b20df0b4848c124919c5fffb3bf60b8337",
+    "out/h126_offline/answer_detail.csv": "7bfd186040f78c2675ba0b252d77ecfbd29ff14feb7a082dce2da0f67b06d25b",
+    "out/h123a_analysis/forks.csv": "c04cc02224404fa054d7f7a4911bc3080d58e53e2ac7e8b088cd8b10ebc5d916",
+    "out/h126_offline/answer.csv.gz": "29972f53b19a44927fcd040918e0c3e1bcccde759082eea0fde5cab1c71cebb1"
+  },
+  "python": "3.13.11 (tags/v3.13.11:6278944, Dec  5 2025, 16:26:58) [MSC v.1944 64 bit (AMD64)]",
+  "scipy": "1.18.1",
+  "pandas": "3.0.2",
+  "numpy": "2.4.4",
+  "seed": 12701,
+  "bootstrap": 20000,
+  "comparisons": 3586,
+  "recomputed": 3401,
+  "unforced": 3273,
+  "main": 1308,
+  "best": 1333,
+  "tasks": 107,
+  "h123a": 37,
+  "hidden": 479,
+  "models": 10,
+  "h123a_sha256": "80e8083acc7a88203663ed2e5e5b8120fbeb64fa893657f1642c547797d5b0e7",
+  "verified_arms": 148,
+  "checked_matches": 4592,
+  "auc_seed": 12702
+}
