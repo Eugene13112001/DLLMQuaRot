@@ -79,6 +79,12 @@ def scan(a,ref):
     s=a['position_start'];n=min(s,a['true_prompt_length'])
     prev=max(n,s-32)
     mass=np.empty((36,32,32,4),np.float32)
+    # Before the choice: mass from each candidate R to earlier occurrences of its own forecast.
+    prefix=np.asarray(a['prompt_ids']+a['prefix_ids'])
+    check(len(prefix)==s,k,'prefix')
+    rp=sorted({r for _,_,r in a['indices']})
+    hits=[np.flatnonzero(prefix[n:]==a['tokens'][a['hidden'].index(t)])+n for t in rp]
+    copy=np.zeros((len(rp),36,32),np.float32)
     mx=0.
     with (d/'attention.npy.gz').open('rb') as f:
         reader=Reader(f)
@@ -93,6 +99,8 @@ def scan(a,ref):
                 x=(u.astype('<u4')<<16).view('<f4')
                 for j,(lo,hi) in enumerate(((0,n),(n,prev),(prev,s),(s,s+32))):
                     mass[i,:,:,j]=x[:,:,lo:hi].sum(-1)
+                for j,t in enumerate(rp):
+                    copy[j,i]=x[:,t,:][:,hits[j]].sum(1)
                 check(np.allclose(x[:,:,s:],w[i],rtol=.0041,atol=1e-38),k,'BF16 slice',i)
                 del x,u
             check(g.read(1)==b'',k,'trailing data')
@@ -108,7 +116,9 @@ def scan(a,ref):
         loc=np.flatnonzero((l==left)&(r==right))
         check(len(loc)==1 and np.allclose(z[loc[0]],ref[ix],atol=2e-6),k,'pair',ix)
     check(np.array_equal(sig,stamp(d)),k,'file changed')
-    save(p,stamp=sig,z=z,l=l,r=r,mass=mass,errors=np.array([mx,err]))
+    save(p,stamp=sig,z=z,l=l,r=r,mass=mass,errors=np.array([mx,err]),
+         copy=copy,rp=np.array(rp),freq=np.array([len(t)/max(1,s-n) for t in hits]),
+         log_rl=np.log(w[:,:,r,l]+1e-12).mean((0,1)))
     atomic(h,sha(p))
     return False
 
@@ -143,7 +153,7 @@ def extract(jobs,index):
     count=defaultdict(lambda:np.zeros(1024,np.int32))
     pool=defaultdict(list);audit=[]
     def aggregate(keys,collect):
-        val=np.zeros((1024,36,32),np.float64);num=np.zeros(1024,np.int32)
+        val=np.zeros((1024,36,32),np.float64);num=np.zeros(1024,np.int32);rl=np.zeros(1024)
         for k in keys:
             a=jobs[k]
             if not collect and a['status']!='PASS':continue
@@ -153,14 +163,17 @@ def extract(jobs,index):
                        max_norm_error=err[0],max_mass_error=err[1],attention_sha256=a['manifest']['attention.npy.gz']))
             if a['status']!='PASS':continue
             ix=l*32+r;val[ix]+=z;num[ix]+=1
+            with np.load(C/(k+'.npz'),allow_pickle=False) as t:rl[ix]+=t['log_rl']
             if collect:
                 probs=np.zeros(32);probs[a['hidden']]=a['probs']
                 ys=z.mean((1,2))
                 for j,g in enumerate(ix):
                     pool[a['mode'],int(g)].append((a['uid'],probs[l[j]],probs[r[j]],len(a['hidden']),math.log2(a['position_start']+32),float(ys[j])))
-        return val/np.maximum(num[:,None,None],1),num>0
+        return val/np.maximum(num[:,None,None],1),num>0,rl/np.maximum(num,1)
+    rl_total=defaultdict(lambda:np.zeros(1024))
     for (mode,uid),keys in groups.items():
-        v,mask=aggregate(keys,True)
+        v,mask,rl=aggregate(keys,True)
+        rl_total[mode]+=rl
         total[mode]+=v;count[mode]+=mask
     table('inventory',audit)
     bygeo={}
@@ -176,10 +189,14 @@ def extract(jobs,index):
             geo.append(dict(mode=mode,L=g//32,R=g%32,tasks=cnt[g],mean=total[mode][g].mean()/cnt[g]))
     table('geometry',geo)
     for (mode,uid),keys in groups.items():
-        own,has=aggregate(keys,False)
+        own,has,rl=aggregate(keys,False)
         for k in keys:
             a=jobs[k];l,r,z,m,err=data(k)
             probs=np.zeros(32);probs[a['hidden']]=a['probs']
+            with np.load(C/(k+'.npz'),allow_pickle=False) as arr:
+                rp,copy,freq,log_rl=[arr[key] for key in ('rp','copy','freq','log_rl')]
+            geoids=32*l+r
+            excess=log_rl-(rl_total[mode][geoids]-rl[geoids])/(count[mode][geoids]-has[geoids].astype(int))
             for ix,L,U in a['indices']:
                 g=L*32+U;size=count[mode][g]-int(has[g]);check(size>=5,k,size)
                 j=np.flatnonzero(l*32+r==g)[0]
@@ -211,6 +228,15 @@ def extract(jobs,index):
                 for j,name in enumerate(('prompt','older','recent32','current')):
                     row[name+'_L']=float(m[:,:,L,j].mean())
                     row[name+'_R']=float(m[:,:,U,j].mean())
+                right=list(rp).index(U)
+                pos=np.flatnonzero((l==L)&(r==U))[0]
+                other=excess[r==U]
+                rest=excess[(r==U)&(l!=L)]
+                row.update(weak_R=1-probs[U],rl_log=float(log_rl[pos]),rl_excess=excess[pos],
+                    left_candidates=len(other),left_rank=1+int((other>excess[pos]).sum()),
+                    max_left_excess=other.max(),specificity=excess[pos]-rest.mean() if len(rest) else None,
+                    past_copy=float(copy[right].mean()),past_freq=freq[right],
+                    copy_excess=float(copy[right].mean())-freq[right]*(row['older_R']+row['recent32_R']))
                 features[ix]=row
     check(all(features),'missing features')
     save(R/'heads.npz',raw=obs,task_baseline=base,residual=res)
@@ -243,6 +269,111 @@ def estimate(y,seed):
             p=(hits+1)/20001
     return dict(mean=diff,lo=ci[0],hi=ci[1],p=p)
 
+def focus(op,f):
+    with zipfile.ZipFile(B/'h162_summary.zip') as ar:
+        cases=list(csv.DictReader(io.StringIO(ar.read('input/cases.csv').decode('utf-8-sig'))))
+        blocks={str(i):(a,b) for i,a,b in map(json.loads,gzip.decompress(ar.read('input/blocks.jsonl.gz')).splitlines())}
+    def written(x,p):
+        return next(t[4][t[3].index(p)] for t in x if p in t[3])
+    for a in op:
+        r=cases[int(a['id'])]
+        check(all(str(a[k])==r[k] for k in ('uid','mode','pattern','first','L','R','truth','prior')),a['id'])
+        for k in ('operand','operand_end','result','visible','final_text','following','stable_operand','wait'):
+            a[k]=r[k]
+        a['error_before']=int(a['prior']!=a['truth'])
+        a['right_first']=int(a['first']=='right')
+        a['end']=int(a['R']>=24)
+        if not a['right_first']:
+            a['helped']=int(a['digit_gain']>0)
+            a['harmed']=int(a['digit_gain']<0)
+            a['persistent_harm']=int(a['written_gain']<0)
+    for a in f:
+        x,y=blocks[a['id']]
+        a['A_R']=written(x,a['R']);a['B_R']=written(y,a['R'])
+        a['A_L']=written(x,a['L']);a['B_L']=written(y,a['L'])
+        a['R_written_diff']=int(a['A_R']!=a['B_R'])
+        a['L_written_same']=int(a['A_L']==a['B_L'])
+        a['end']=int(a['R']>=24)
+        a['right_first']=int(a['first']=='right')
+        check(x[0][3]==[int(a['A'])] and y[0][3]==[int(a['B'])],a['id'])
+        if a['primary']=='True':
+            a['left_wins']=int(int(a['left_gain'])>0)
+            a['left_loses']=int(int(a['left_gain'])<0)
+    edge=[a for a in op if a['end']]
+    right=[a for a in edge if a['right_first'] and a['dependent']=='1']
+    stable=[a for a in right if a['stable_operand']=='True']
+    left=[a for a in op if not a['right_first']]
+    target=[a for a in f if a['end'] and a['right_first']]
+    rated=[a for a in target if a['primary']=='True']
+    changed=[a for a in rated if a['R_written_diff']]
+    check((len(stable),sum(a['error_before'] for a in stable))==(18,3),'stable subset')
+    check(len(rated)==140 and len(changed)==35,'fork subset',len(rated),len(changed))
+    table('edge_digits',edge);table('edge_stable_right',stable)
+    table('edge_right_first_forks',target);table('edge_graded',rated)
+    table('edge_written_changed',changed)
+    rows=[];screen=[];notes=[]
+    fields=['weak_R','pL','raw','residual','matched','rl_excess','max_left_excess',
+            'specificity','copy_excess','past_copy','recent32_R','older_R','hiddenR']
+    def auc(p,n):
+        if not len(p)*len(n):return None
+        b=np.sort(n)
+        return float((np.searchsorted(b,p,'left')+np.searchsorted(b,p,'right')).mean()/(2*len(n)))
+    def assess(name,part,label,split=False):
+        for mode in ('all','Q','K'):
+            for kind in (('all','Pure','Mixed') if split else ('all',)):
+                z=[a for a in part if mode in ('all',a['mode']) and kind in ('all',a['kind'])]
+                if not z:continue
+                for field in fields:
+                    v=[a for a in z if a[field]!=None]
+                    pos=[a for a in v if int(a[label])];neg=[a for a in v if not int(a[label])]
+                    x=group(pos,field);y=group(neg,field)
+                    paired=sorted(x.keys()&y.keys())
+                    A=auc([float(a[field]) for a in pos],[float(a[field]) for a in neg])
+                    rows.append(dict(target=name,mode=mode,kind=kind,feature=field,n=len(v),
+                                     positive=len(pos),negative=len(neg),tasks=len({a['uid'] for a in v}),
+                                     positive_tasks=len(x),negative_tasks=len(y),common=len(paired),
+                                     pos_mean=np.mean(list(x.values())) if x else None,
+                                     neg_mean=np.mean(list(y.values())) if y else None,
+                                     paired_gap=np.mean([x[u]-y[u] for u in paired]) if paired else None,
+                                     auc_higher_positive=A))
+                    if mode==kind=='all' and field in ('weak_R','residual','rl_excess','max_left_excess'):
+                        notes.append(f'{name} {field} positives={len(pos)}/{len(v)} on {len(x)} positive tasks, AUC={A}')
+    assess('premature_wrong_stable_operand',stable,'error_before')
+    assess('initial_conflict_all_dependent_right',right,'error_before')
+    for prefix,z in [('end', [a for a in left if a['end']]),('all',left)]:
+        assess(prefix+'_repair_if_wrong',[a for a in z if a['error_before']],'helped')
+        good=[a for a in z if not a['error_before']]
+        assess(prefix+'_harm_if_correct',good,'harmed')
+        assess(prefix+'_written_harm_if_correct',good,'persistent_harm')
+        assess(prefix+'_help_vs_harm',[a for a in z if a['digit_gain']],'helped')
+    assess('R_changes_next_step',target,'Lfirst_Rchanges',True)
+    assess('R_changes_written',target,'R_written_diff',True)
+    assess('L_better_among_different',[a for a in rated if int(a['delta'])],'left_wins',True)
+    assess('L_better_written_diff',[a for a in changed if int(a['delta'])],'left_wins',True)
+    for mode in ('all','Q','K'):
+        for kind in ('all','Pure','Mixed'):
+            for name,q in [('right_first',rated),('different_R',changed),
+                           ('different_R_same_L',[a for a in changed if a['L_written_same']]),
+                           ('strict',[a for a in rated if a['strict']=='True'])]:
+                sub=[a for a in q if mode in ('all',a['mode']) and kind in ('all',a['kind'])]
+                if not sub:continue
+                for field in ('always_L','raw','residual','matched','rl_excess','top_L'):
+                    picks=[a for a in sub if field=='always_L' or
+                         (a['left_rank']==1 and a['rl_excess']>0 if field=='top_L' else a[field]>0)]
+                    screen.append(dict(sample=name,mode=mode,kind=kind,field=field,n=len(sub),flagged=len(picks),
+                          tasks=len({a['uid'] for a in sub}),wins=sum(a['left_wins'] for a in picks),
+                          losses=sum(a['left_loses'] for a in picks)))
+    table('edge_screen',screen);table('edge_scores',rows)
+    notes[:0]=['H163 focus | End = R index 24-31; L<R masked before choice.',
+        'Arithmetic causal evidence limited: 3 wrong on 2 tasks out of 18 stable-operand, right-first dependent cases.',
+        'AUC is descriptive, higher score predicts named target. No tuning. See methods.txt.',
+        'Graded forks with native right first. Alternative = left first. Not all are logical consequences.']+[
+        '{sample} {field} n={n} flagged={flagged} fix={wins} regression={losses}'.format(**a)
+        for a in screen if a['mode']==a['kind']=='all' and a['sample'] in ('right_first','different_R')]
+    atomic(R/'edge_report.txt','\n'.join(notes)+'\n')
+    print('\n'.join(notes[:16]))
+
+
 def compare(op,forks,rated,records,features,heads):
     def join(r):
         t=features[int(r['index'])]
@@ -273,6 +404,7 @@ def compare(op,forks,rated,records,features,heads):
                 a[key+'_choose_B']=int(ori*a[key]>0)
                 a[key+'_gain']=int(a['delta'])*a[key+'_choose_B']
     check(Counter(a['raw_gain'] for a in s)=={1:33,-1:38,0:997},'raw policy')
+    focus(op,f)
     table('forks',f);table('graded',s)
     table('fixes_regressions',[a for a in s if int(a['delta'])])
     table('digit_changes',[a for a in left if a['digit_gain']])
@@ -380,6 +512,23 @@ def compare(op,forks,rated,records,features,heads):
 
 
 METHODS="""H163 Offline. Exploratory analysis of one frozen H162 snapshot.
+Focus: edge_report.txt, edge_scores.csv, edge_screen.csv and individual edge_* CSVs.
+R in 24..31, L masked somewhere to its left. Arithmetic dependence uses possible variants
+of a proposed operand under a visible output prefix. Stable operand is a post-hoc check.
+Its truth concerns an arithmetic digit, not the solution. Wrong forecasts conditional on L
+are separated from harm to a correct forecast. A later write can differ from the next step.
+For alternative branches A=native R first, B=L first in the edge_right_first set.
+These are positional candidates, not validated semantic dependencies. Different_R and same_L
+compare actual written IDs at these positions and are retrospective slices only. Later edits
+are possible. Screening is relative to A, with B chosen only when the rule fires.
+weak_R = 1-pR. rl_excess = mean log attention R to L minus same-geometry other-task mean;
+max_left_excess scans ALL currently hidden positions to the left without knowing which is L.
+top_L checks whether the proposed alternative is rank one and has positive excess.
+specificity subtracts the mean excess of other masked positions left of R (NA if none).
+past_copy is mean R attention to occurrences of its current forecast token in the generated
+prefix. copy_excess subtracts its frequency times generated history attention. Not semantic proof.
+The edge analyses are exploratory. AUC uses raw scores as specified, positive class as named,
+no sign optimization, no trained model. Do not select a winning head or rule using these labels.
 Every compressed stream is checked against the pinned H162 manifest, including all columns and all heads.
 All attention row sums and four-region masses are recomputed from BF16. The last 32 columns
 are checked against FP32 and FP32 is used for log ratios. Exact H162 pair scores are cross-checked.
