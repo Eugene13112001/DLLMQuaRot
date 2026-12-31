@@ -1,0 +1,63 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>H166 · Пересмотр предпосылок</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:3vw 5vw 6vw;background:#f6f7fa;color:#192838;font:17px/1.58 system-ui}
+article{max-width:970px;margin:auto}h1,h2,h3{line-height:1.2;color:#123952}h1{font-size:clamp(28px,4vw,47px)}h2{margin-top:42px}
+a{color:#006656}table{background:white;border-collapse:collapse;display:block;overflow:auto}td,th{padding:9px 13px;border-bottom:1px solid #dfe5ec;font-variant-numeric:tabular-nums}th{background:#e5edf2}
+nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px auto}
+button,input,select{border:1px solid #adbccd;border-radius:6px;padding:8px 11px;background:white;color:#18405e;font:inherit;max-width:100%}button{cursor:pointer}button:hover{background:#e2f6ef}#items{max-width:100%;width:680px}section{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+aside{min-width:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:62vh;min-height:120px;background:white;padding:16px;border:1px solid #ccd7e0;border-radius:7px;font:15px/1.52 Consolas,monospace}
+mark{background:#c9eee4}#panel{border-top:2px solid #144764;margin-top:45px}#notice{background:#e7edf5;padding:12px;white-space:pre-line}
+@media(max-width:800px){section{display:block}}@media print{#panel,nav{display:none}}
+</style>
+<article><nav><a href="#panel">К сравнению ветвей ↓</a></nav><!--REPORT--></article>
+<div id="panel"><h2>Проверка по текстам</h2>
+<p>Выберите событие по номеру или задаче. Кнопки под заголовками ведут к фрагментам всего текста, включая общий префикс. Номера токенов считаются с нуля. Слова модели могут содержать ошибки.</p>
+<nav><input id="find" placeholder="Например, 1425 или lcb/85"><select id="bench"><option value="">Все источники</option><option value="aime">AIME</option><option value="omni">Omni-MATH</option><option value="math">MATH-500</option><option value="lcb">LiveCodeBench</option><option value="train">Тренировочные</option></select>
+<select id="q"><option value="">Оба квантователя</option><option value="Q">QuMix</option><option value="K">dLLM-KVQ</option></select>
+<select id="kind"><option value="">Все классы</option><option>Pure</option><option>Mixed</option><option>unknown</option></select>
+<select id="scope"><option value="">Все сравнения</option><option value="before">Общая ошибка до блока в основном срезе</option><option value="shared">Общий ошибочный фрагмент</option><option value="one">Маркер с одной стороны в основном срезе</option><option value="main">Основной срез</option><option value="forced">Контроли</option></select></nav>
+<nav id="featured"></nav><nav><button id="prev">←</button><select id="items"></select><button id="next">→</button><span id="count"></span></nav>
+<div id="notice"></div><section id="pair"></section></div>
+<script>
+const [rows,texts]=/*DATA*/;
+const el=id=>document.getElementById(id),items=el('items'),qname=v=>v==='Q'?'QuMix':'dLLM-KVQ',fields=['find','bench','kind','scope','q'];
+function show(){
+ const a=el('pair');a.replaceChildren();
+ if(!items.value){el('notice').textContent='Нет сравнений';return}
+ const r=rows[Number(items.value)],p=r[14];
+ el('notice').textContent='Начало блока '+r[12]+' · первое отличие текста '+(r[13]<0?'отсутствует':r[13])+' · '+r[11]+(r[16]?' · основной срез':'')+
+ (p?'\nОбщий фрагмент до токена '+p[0]+' включительно — '+p[1]+'\nA. '+p[5]+'\nB. '+p[6]:'')+(r[15]?'\n'+r[15].join('\n'):'');
+ for(let i=0;i<2;i++){
+  const block=document.createElement('aside'),title=document.createElement('h3'),bar=document.createElement('nav'),box=document.createElement('pre'),note=document.createElement('div');
+  a.append(block);block.append(title,bar,note,box);
+  const [s,M]=texts[r[7+i]],arr=Array.from(s),g=r[9+i];
+  title.textContent='Ветвь '+r[5+i]+' · '+(g===null?'без оценки':g?'принята':'отклонена');
+  box.textContent=s;
+  M.forEach(([t,lo,hi,desc])=>{
+    const b=document.createElement('button');bar.append(b);b.textContent='↳ '+t;b.title=desc;
+    b.onclick=()=>{note.textContent=desc;const mark=document.createElement('mark');mark.textContent=arr.slice(lo,hi).join('');
+     box.replaceChildren(arr.slice(0,lo).join(''),mark,arr.slice(hi).join(''));
+     box.scrollTop+=mark.getBoundingClientRect().top-box.getBoundingClientRect().top-box.clientHeight/3}
+  })
+ }
+}
+function filter(){
+ const q=el('q').value,k=el('kind').value,f=el('find').value.trim().toLowerCase(),s=el('scope').value,d=el('bench').value;
+ items.replaceChildren();
+ rows.forEach((r,i)=>{
+  if(q&&q!==r[2]||k&&k!==r[3]||d&&d!==r[4]||f&&f!==r[0]&&!r[1].toLowerCase().includes(f))return;
+  if(s==='main'&&!r[16]||s==='shared'&&!r[14]||s==='before'&&!(r[16]&&r[14]&&r[14][4]==='before')||s==='one'&&!r[15]||s==='forced'&&r[17]!=='forced')return;
+  items.add(new Option([r[0],r[1],qname(r[2]),r[3],r[5]+' / '+r[6]].join(' · '),String(i)))
+ });el('count').textContent='Всего '+items.length;show()
+}
+for(const id of fields)el(id).oninput=filter;
+items.onchange=show;
+for(const [id,d] of [['prev',-1],['next',1]])el(id).onclick=()=>{if(items.length){items.selectedIndex=(items.selectedIndex+d+items.length)%items.length;show()}};
+for(const [id,title] of [['1425','Объём'],['2372','Корень'],['4604','Площади'],['4583','Минимум'],['4647','Идеалы'],['4559','Квадраты'],['4481','Перестановки'],['4714','Матрица'],['2127','Повтор']]){
+ const b=document.createElement('button');b.textContent=title;el('featured').append(b);
+ b.onclick=()=>{for(const x of fields)el(x).value='';el('find').value=id;filter()}
+}
+filter();items.value=String(rows.findIndex(r=>r[0]==='1425'));show();
+</script></html>
