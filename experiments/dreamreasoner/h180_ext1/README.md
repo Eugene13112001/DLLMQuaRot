@@ -15,6 +15,12 @@ CUDA_VISIBLE_DEVICES="" "$HOME/venvs/dreamreasoner-tom/bin/python" -I -B -u H180
 
 The independent queue in `dream_h180_ab_gpu7_v1` checks GPU 7 in Default mode every 45 seconds. Two readings five seconds apart must show at least 40 GiB free and utilization at or below 20%. Admission uses the existing per-UUID lock and selects only that UUID for CUDA. Up to six OOM retries with a 300-second cooldown. The disk guard checks for 20 GiB plus a safety margin during work. A disk stop needs manual resume. The queue lock and per-context hashes protect completed results on restart.
 
+## Parallel mode on ext1
+
+Copy `parallel34.py` into the existing `dream_h180_ab_gpu7_v1` directory. From that directory run `~/venvs/dreamreasoner-tom/bin/python -I -B -u parallel34.py manage` with the waiting GPU 7 queue PID as an optional final argument for the first handover. Use `check` instead of `manage` to validate the release and exercise two competing CPU workers in a temporary directory.
+
+The dispatcher accepts only GPU 3 and 4 in Default mode with at least 40960 MiB free, regardless of utilization. It holds the original queue lock and gives each process a UUID lock. Job locks protect each result until the checksum marker is published. Both workers share the first 40 jobs and wait for the pilot check. The manager verifies the results and runs the original packager. Each card gets up to six OOM retries with a 300-second cooldown. The disk reserve remains 20 GiB plus 64 MiB. Resume after a disk stop using `manage` without a PID. Check `gpu[34]_dual34_*.log` and `summary.txt` for progress.
+
 ## Reading results
 
 Monitor `queue_*.log`, `gpu7_*.log`, `summary.txt` and `results/*.done`. Each context has a gzipped JSON file. Source K4/V4 and BF16 replay must match recorded tokens, native confidence values and winning positions exactly for PASS. REVIEW is preserved separately in the status field. If either source mode has zero exact matches in the pilot, the queue exits before the rest. The other quantizer is evaluated at the identical input and need not agree with the source. Validate REVIEW rates before inference.
